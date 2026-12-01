@@ -8,16 +8,6 @@
       "source": "/hvac",
       "destination": "/hvac/",
       "permanent": true
-    },
-    {
-      "source": "/restoration",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/restoration/",
-      "destination": "/",
-      "permanent": false
     }
   ]
 }
