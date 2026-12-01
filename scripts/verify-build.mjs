@@ -5,14 +5,38 @@ import sharp from 'sharp';
 // Home page: the dental implant landing page copied from site-root/.
 const home = readFileSync(new URL('../dist/dental/index.html', import.meta.url), 'utf8');
 const restorationHome = readFileSync(new URL('../dist/restoration/index.html', import.meta.url), 'utf8');
-// Home page: the Enrollment Engine page for coaches, creators and educators.
+// Home page: SOVRN Growth, built for founders (Enrollment Engine for coaches, educators and entrepreneurs).
 const coachesHome = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
-assert.ok(coachesHome.includes('You change lives.'), 'verify-build: coaches home page missing from dist/index.html');
-assert.ok(coachesHome.includes('href="/privacy/"') && coachesHome.includes('href="/terms/"'), 'verify-build: coaches home must link the privacy policy and terms');
-for (const price of ['$5,000', '$12,000', '$5K', '$12K']) {
-  assert.ok(!coachesHome.includes(price), `verify-build: coaches home must not show the price ${price}`);
+assert.ok(coachesHome.includes('<span>Built for founders.</span><span>Engineered for growth.</span>'), 'verify-build: the founders home page is missing from dist/index.html');
+assert.ok(coachesHome.includes('href="/privacy/"') && coachesHome.includes('href="/terms/"'), 'verify-build: home must link the privacy policy and terms');
+// Prices and qualification thresholds stay on calls and in the plan, never on the site.
+for (const price of ['$3,000', '$5,000', '$12,000', '$20,000', '$60,000', '$5K', '$12K']) {
+  assert.ok(!coachesHome.includes(price), `verify-build: home must not show ${price}`);
 }
-assert.ok(existsSync(new URL('../dist/img/og-coaches.png', import.meta.url)), 'verify-build: dist/img/og-coaches.png is missing');
+assert.ok(!/Fifteen or more|15\+ new|five open call slots/i.test(coachesHome), 'verify-build: partner criteria on the home page stay qualitative');
+// Simulated interfaces and data are labeled, and the demo assistant says it is automated.
+assert.ok(
+  coachesHome.includes('Simulated interfaces. Names, messages and figures are illustrations, not forecasts.') &&
+    coachesHome.includes('Simulated conversation. Names and messages are illustrative.') &&
+    coachesHome.includes('Illustrative figures'),
+  'verify-build: simulated interfaces and figures must stay labeled'
+);
+assert.ok(coachesHome.includes('I’m the automated assistant for the team'), 'verify-build: the demo assistant must disclose that it is automated in its first message');
+// Claims match the agreement: no absolute speed, workload or follow-up promises.
+assert.ok(!/in seconds|within seconds|every keyword comment|anyone who goes quiet|runs without you|without adding work/i.test(coachesHome), 'verify-build: home must not make absolute speed, workload or follow-up claims');
+// No empty image placeholder in the founder section.
+assert.ok(!/Portrait of Elijah/i.test(coachesHome), 'verify-build: the founder section must not show an empty portrait placeholder');
+// Every booking button uses the Calendly walkthrough link.
+assert.ok((coachesHome.match(/https:\/\/calendly\.com\/elijah-sovrngrowth\/30-minute-intro-call-1/g) || []).length >= 4, 'verify-build: home booking buttons must use the Calendly walkthrough link');
+// Self-hosted fonts and the link-preview image ship with the page.
+for (const font of ['libre-caslon-display-latin-400-normal.woff2', 'schibsted-grotesk-latin-wght-normal.woff2']) {
+  assert.ok(existsSync(new URL(`../dist/fonts/${font}`, import.meta.url)), `verify-build: dist/fonts/${font} is missing`);
+}
+assert.ok(coachesHome.includes('https://www.sovrngrowth.com/img/og-founders.png'), 'verify-build: home must use the founders link-preview image');
+{
+  const foundersOg = await sharp(new URL('../dist/img/og-founders.png', import.meta.url).pathname).metadata();
+  assert.ok(foundersOg.width === 1200 && foundersOg.height === 630, 'verify-build: the founders link-preview image must be 1200x630');
+}
 assert.ok(restorationHome.includes("Stop renting software that doesn't fit your shop."), 'verify-build: restoration home page missing');
 assert.ok(restorationHome.includes('href="/privacy/"') && restorationHome.includes('href="/terms/"'), 'verify-build: restoration home must link the privacy policy and terms');
 // Checkout asks buyers to accept the installation agreement, so the agreement page ships with the home page.
