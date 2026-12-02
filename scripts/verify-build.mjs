@@ -24,6 +24,9 @@ assert.ok(
 assert.ok(coachesHome.includes('I’m the automated assistant for the team'), 'verify-build: the demo assistant must disclose that it is automated in its first message');
 // Claims match the agreement: no absolute speed, workload or follow-up promises.
 assert.ok(!/in seconds|within seconds|every keyword comment|anyone who goes quiet|runs without you|without adding work/i.test(coachesHome), 'verify-build: home must not make absolute speed, workload or follow-up claims');
+// No illustrative reply-speed figure, and the copy stays free of sales jargon.
+assert.ok(!/\d+\s*sec\b|Median first reply/i.test(coachesHome), 'verify-build: home must not show an illustrative reply-speed figure');
+assert.ok(!/\bsetter\b|\bFAQs?\b|\bEscalations?\b/i.test(coachesHome), 'verify-build: home copy must use plain words (assistant, common questions, handed to your team)');
 // No empty image placeholder in the founder section.
 assert.ok(!/Portrait of Elijah/i.test(coachesHome), 'verify-build: the founder section must not show an empty portrait placeholder');
 // Every booking button uses the Calendly walkthrough link.
