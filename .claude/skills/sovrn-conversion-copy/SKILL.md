@@ -87,6 +87,20 @@ Take the principle, never the wording.
 - **Candour about limits.** Saying what we don't do builds trust faster than another claim.
 - **Specific people, places and moments** beat categories.
 
+### From Ainara Almeida's site (Flowstate Collective), studied Dec 2 2026
+
+- **Several doors into recognition.** Open with three or four short situations, each a different version of the reader, so more founders find themselves before any offer. For us: the founder whose message requests pile up at night, the one whose last cohort filled slowly, the one still answering every reply personally.
+- **Validate, then name the real cause.** Say what already works (the program, the audience) before naming what leaks, so the reader feels seen rather than judged.
+- **Retire the fix they expect.** Name the remedy the reader would reach for next, such as posting more, hiring another assistant or adding a tool, and say plainly why it doesn't touch the cause.
+- **Quiet stakes.** Show the cost of waiting as slow drift, never as crisis: another month of the same unanswered requests, another cohort that fills a little short. No alarms, no countdowns.
+- **Milestones with a payoff.** Each step of a plan gets a short name, one concrete deliverable and one line on how the reader's week is different afterwards.
+- **Say who they'll talk to, and what the call gives them anyway.** Beside each booking button, name who is on the call. In the closing invitation, promise a useful takeaway whether or not they buy, and say we'll tell them if it isn't a fit.
+- **Say who it isn't for.** A short "not for you if" list, including the service people might mistake us for, filters better than another claim.
+- **Future-pace the week, not the result.** Describe what their week looks like once the work is in place. Never a revenue or enrollment outcome (see the claims register).
+- **Rhythm at the turns.** One-line paragraphs at the turning points, and at most one dry, human aside in small print.
+
+What we leave out, because our own rules forbid it: impact counters and commitment percentages that can't be verified, testimonials with income claims unless they are real, consented and substantiated, an email form before there is a real asset and somewhere for the emails to go, and a scolding tone toward the reader.
+
 ## Patterns we reject
 
 - Hype and urgency: "nobody's talking about this", gold rushes, "before it gets patched", countdowns, scarcity.
@@ -132,4 +146,4 @@ Take the principle, never the wording.
 
 - `references/claims-register.md`: approved promises, each tied to a section of the client agreement, plus what is excluded and what still needs founder approval.
 - Studied for principles: creator-business transcripts supplied between Nov 29 and Dec 1 2026 (content-team hiring order, Trial Reels, interest media, monthly goal planning, a founder story, agency team structure, an operator business model).
-- Founder-supplied reference: Ainara Almeida (@ainara_almeida), founder of Flowstate Collective. Not Inro, the Instagram messaging tool. Her site and posts haven't been reviewed yet: add the principles you take from them under "Principles borrowed", never her wording.
+- Founder-supplied reference: Ainara Almeida (@ainara_almeida), founder of Flowstate Collective. Not Inro, the Instagram messaging tool. Her site copy was studied on Dec 2 2026, and the principles taken from it are under "Principles borrowed". Her Instagram posts haven't been reviewed yet.

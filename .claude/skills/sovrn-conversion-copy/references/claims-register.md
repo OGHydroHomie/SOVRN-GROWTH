@@ -72,4 +72,3 @@ Six finished videos a week, five-business-day video delivery, video revisions, T
 |---|---|
 | Release 1 commercial terms: fees, brief scope and timing, the T references above | The founder approved the three services on Dec 2 2026. Their contract detail is a draft until he approves the terms, so the site describes the services without timings or quantities that only the draft contains. |
 | Qualified-call guarantee on the 90-day engagement, without its video conditions | Decision in the commercial terms. The site never mentions a guarantee. |
-| Principles from Ainara Almeida's material | Her site and posts haven't been reviewed yet. |
