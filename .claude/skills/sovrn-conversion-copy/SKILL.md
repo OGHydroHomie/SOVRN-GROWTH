@@ -1,0 +1,118 @@
+---
+name: sovrn-conversion-copy
+description: Write, edit or review SOVRN Growth website and sales-page copy so an established founder feels recognized first, sees the transformation, then sees the mechanism proven. Use for any sovrngrowth.com headline, section, CTA, demo label or copy review.
+---
+
+# SOVRN conversion copy
+
+Copy on sovrngrowth.com has one job: make an established founder understand, within seconds, why SOVRN Growth is worth a conversation. Every rule below serves that job.
+
+## The reader
+
+The founder of a creator-led education business: a coach, educator or entrepreneur with a proven premium program, an audience that already comments and messages, and a calendar full of clients. They have heard every agency pitch. They skim, look for the catch and decide quickly whether we understand their world.
+
+## The order of a page, and of every section
+
+1. **Recognition.** Their situation, in a moment they would recognize: the comment under Tuesday's video that never got a reply, the messages read at the end of a teaching day.
+2. **Transformation.** What their business and their week look like when this works: more of the right clients, more time for the work only they can do.
+3. **Mechanism.** What we do, named plainly.
+4. **Demonstration.** Show it working (the simulated demos, the video carousel, the journey) before claiming it works.
+5. **Commitments.** What is promised, in writing, with timelines, taken from the claims register.
+6. **Next action.** One clear step: Book a private walkthrough.
+
+Never open with the mechanism. Never put a claim where a demonstration could go.
+
+## The eleven rules, each with its test
+
+| Rule | Test |
+|---|---|
+| 1. Emotional recognition before technical explanation | Does the first line describe their world before ours? |
+| 2. The customer's transformation before our mechanism | Would the founder want the outcome even if they never learned how it works? |
+| 3. Concrete situations, not abstract marketing language | Could you film it? "A comment under Tuesday's video becomes Thursday's sales call", not "streamlined lead management". |
+| 4. One compelling idea per section | Can you state the section's point in one sentence? If it takes two, split or cut. |
+| 5. Demonstration before assertion | Is a demo, example or figure on screen before or beside the claim? |
+| 6. Short, confident headlines | 3 to 12 words. No question headlines unless it is the reader's own question. |
+| 7. Concise supporting copy | Sentences of about 15 to 35 words; at most two sentences under a headline before a demo, list or CTA. |
+| 8. Natural language | Read it aloud. If it sounds like an ad or a pitch deck, rewrite it. |
+| 9. Specific commercial value | Name the unit: booked calls, enrollments, hours, weeks. Never a vague "growth". |
+| 10. Truthful claims, supported by evidence | Every promise matches `references/claims-register.md`. Anything else is a labelled illustration or it is cut. |
+| 11. A clear, appropriate next action | At most one action per section. The primary CTA label stays "Book a private walkthrough". |
+
+## Length defaults
+
+- Headline: 3 to 12 words.
+- Supporting sentence: about 15 to 35 words. Go longer only when clarity needs it, for example to state a safeguard.
+- Section introduction: two sentences at most.
+- Card or step: one sentence plus one deliverable line.
+- Secondary detail (complete lists, contractual precision): move it into progressive disclosure (`<details>`). Never delete a safeguard to save space.
+
+## Voice
+
+Elegant, assured, warm, intelligent and commercially precise: one founder speaking to another. Calm confidence and no hype.
+
+Plain words, always:
+
+| Say | Not |
+|---|---|
+| automated assistant, assistant | setter, bot, AI agent |
+| opening line | hook |
+| common questions | FAQs |
+| handed to your team | escalation |
+| booked call | appointment, conversion |
+| people, future clients | leads, prospects (on public pages) |
+| enrollment | sale, when the subject is a program |
+
+## Principles borrowed from the studied material
+
+Take the principle, never the wording.
+
+- **Mirror first.** Open with a precise picture of the reader's current day, before any offer.
+- **Cost in lived terms.** Nights, weekends, the client who drifted away, rather than percentages.
+- **An ordered path.** Each step gives the reader something tangible back.
+- **Evidence on screen.** Show the demo, the scoreboard or the timeline instead of describing it.
+- **Candour about limits.** Saying what we don't do builds trust faster than another claim.
+- **Specific people, places and moments** beat categories.
+
+## Patterns we reject
+
+- Hype and urgency: "nobody's talking about this", gold rushes, "before it gets patched", countdowns, scarcity.
+- Income screenshots, revenue boasts or follower counts as proof of our service.
+- Virality language: "go viral", "millions of views", guaranteed reach.
+- Platform-gaming tactics such as dodging duplicate detection. We use Instagram features as intended.
+- Generic AI marketing: unlock, supercharge, seamless, leverage, game-changer, revolutionize, cutting-edge, next level, effortless, empower, skyrocket, 10x, "AI-powered" in a headline, "in today's fast-paced world".
+- Absolute speed or workload claims: "in seconds", "every keyword comment", "runs without you", "anyone who goes quiet".
+
+## Truth and labels
+
+- `references/claims-register.md` is the source of truth for promises. If a sentence promises something that isn't in it, cut the sentence or get founder approval and add the promise to the register first.
+- Never promise revenue, enrollments, views, followers or a return on investment.
+- Simulated interfaces carry "Simulated". Example figures carry "Illustrative figures". Proposed capabilities carry "In development" and "Synthetic data".
+- No fabricated testimonials, client logos, results, revenue figures or scarcity. No generated person is ever presented as a real person or a real client.
+- Partner criteria stay qualitative in public. Numeric thresholds stay internal.
+- Prices stay off the public page.
+- Placeholders appear only in previews and must never reach production.
+
+## Process
+
+1. Write the section's one idea as a single sentence.
+2. Write the headline that carries it, in 3 to 12 words.
+3. Add at most two supporting sentences that say what the headline can't.
+4. Attach the demonstration or the commitment.
+5. Check every promise against the claims register.
+6. Cut adjectives that carry no information, repeated ideas and jargon.
+7. Read it aloud at a natural pace and fix anything you stumble on.
+8. Run `npm run build`. `scripts/verify-build.mjs` blocks known banned phrases, jargon and missing disclosures.
+
+## Before and after, from this site
+
+- Before: "Between the two sit small steps: replying, answering questions, qualifying, sending the application, finding a time, sending reminders. Run by hand on top of serving clients, they're where interested people drift away."
+- After: "They watch your videos, comment and ask how to work with you. The replies, questions and reminders in between are easy to miss when your days belong to clients."
+
+- Before: "Record one 30-minute session a week, or send an hour of video you already have. Within five business days you get six vertical videos for approval, each with captions, an on-screen hook and your keyword call to action."
+- After: "One 30-minute recorded conversation with us each week becomes six finished videos, ready for your approval within five business days." The detail moves into a disclosure.
+
+## References
+
+- `references/claims-register.md`: approved promises, each tied to a section of the client agreement, plus what is excluded and what still needs founder approval.
+- Studied for principles: creator-business transcripts supplied between Nov 29 and Dec 1 2026 (content-team hiring order, Trial Reels, interest media, monthly goal planning, a founder story, agency team structure, an operator business model).
+- Inara website reference: not yet received. Add its principles under "Principles borrowed" when it arrives.
