@@ -4,7 +4,7 @@ The only promises sovrngrowth.com may make. Each line traces to the Enrollment E
 
 ## Customer Intelligence
 
-- A written customer intelligence brief: what your best buyers want, what stops the rest and where enrollments slip. It draws on sales-call recordings you share, plus your Instagram messages and comments. [T2]
+- A written customer intelligence brief: what your best buyers want, what stops the rest and where enrollments slip. It comes from an initial audit of up to 15 sales-call transcripts you're authorized to share, plus your Instagram messages and comments. More than that is separately scoped. [T2]
 - On the 90-day engagement, the brief is updated at each monthly review. [T2]
 - On the site it appears only as a concept with synthetic data, labelled "Concept" and "Synthetic data", with the line saying it is delivered today as a written brief and monthly recommendations. Never call it a platform, a live dashboard or real-time analysis. No timing for the brief on the site.
 
@@ -42,7 +42,7 @@ Delays on the client's side extend each timing day for day. [A3, T3]
 
 ## Your responsibilities
 
-- Share your offer details, your qualifying questions and recent sales-call recordings, made with your callers' consent. [T4]
+- Send your offer details, your qualifying questions and transcripts of recent sales calls you're authorized to share. [T4]
 - Approve or comment on scripts within two business days. [A4.5, T4]
 - Keep times open on your calendar for calls. [A4.4]
 - Your team answers handed-off conversations within one business day and shares call outcomes and enrollments each Friday. [A4.6]
@@ -52,7 +52,7 @@ Delays on the client's side extend each timing day for day. [A3, T3]
 
 - You own your accounts, recordings, content and customer data, including every account we set up for you. [A12.1]
 - The scripts, reports and briefs made for you are yours once the fees are paid. [A12.2, T10]
-- Data stays in your tools. Reports show counts and tags rather than message transcripts unless you ask. Sales-call recordings are used only to prepare the brief and recommendations, and deleted after the engagement. [A13.4, T6]
+- Data stays in your tools. Reports show counts and tags rather than message transcripts unless you ask. Sales-call transcripts are used only to prepare the brief and recommendations, and deleted after the engagement. [A13.4, T6]
 
 ## Not included (say so plainly when asked)
 
@@ -70,5 +70,5 @@ Six finished videos a week, five-business-day video delivery, video revisions, T
 
 | Item | Why it needs approval |
 |---|---|
-| Release 1 commercial terms: fees, brief scope and timing, the T references above | The founder approved the three services on Dec 2 2026. Their contract detail is a draft until he approves the terms, so the site describes the services without timings or quantities that only the draft contains. |
+| Release 1 commercial terms: remaining open items | Approved Dec 2 2026: $6,000 for the 30-day implementation, $12,000 for the 90-day partnership, the go-live guarantee on both, and an audit capped at 15 transcripts. Still open: the qualified-call guarantee, the upgrade credit and the payment schedule. The site mentions none of these. |
 | Qualified-call guarantee on the 90-day engagement, without its video conditions | Decision in the commercial terms. The site never mentions a guarantee. |

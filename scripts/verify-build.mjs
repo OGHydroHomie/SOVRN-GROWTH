@@ -150,6 +150,12 @@ for (const page of ['index.html', 'privacy/index.html', 'terms/index.html']) {
     `verify-build: ${page} must name Lux Eterna LLC`
   );
 }
+// The legal pages serve every service line, so they describe SOVRN Growth generally and keep the health-data protections.
+for (const page of ['privacy/index.html', 'terms/index.html']) {
+  const text = readFileSync(new URL(`../dist/${page}`, import.meta.url), 'utf8');
+  assert.ok(!/for dental practices\.|the dental practice you contacted|booked consult/.test(text), `verify-build: ${page} must describe SOVRN Growth's services generally, not as a dental-only service`);
+  assert.ok(text.includes('business associate agreement'), `verify-build: ${page} must keep the business associate agreement protection`);
+}
 // Texting registration: the home page's opt-in chat widget is the registered consent form,
 // so it must load, and the home page must not collect phone numbers any other way.
 assert.ok(
