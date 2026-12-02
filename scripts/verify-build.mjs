@@ -10,7 +10,7 @@ const coachesHome = readFileSync(new URL('../dist/index.html', import.meta.url),
 assert.ok(coachesHome.includes('<span>Built for founders.</span><span>Engineered for growth.</span>'), 'verify-build: the founders home page is missing from dist/index.html');
 assert.ok(coachesHome.includes('href="/privacy/"') && coachesHome.includes('href="/terms/"'), 'verify-build: home must link the privacy policy and terms');
 // Prices and qualification thresholds stay on calls and in the plan, never on the site.
-for (const price of ['$3,000', '$5,000', '$12,000', '$20,000', '$60,000', '$5K', '$12K']) {
+for (const price of ['$3,000', '$5,000', '$6,000', '$12,000', '$20,000', '$60,000', '$5K', '$6K', '$12K']) {
   assert.ok(!coachesHome.includes(price), `verify-build: home must not show ${price}`);
 }
 assert.ok(!/Fifteen or more|15\+ new|five open call slots/i.test(coachesHome), 'verify-build: partner criteria on the home page stay qualitative');
@@ -27,6 +27,21 @@ assert.ok(!/in seconds|within seconds|every keyword comment|anyone who goes quie
 // No illustrative reply-speed figure, and the copy stays free of sales jargon.
 assert.ok(!/\d+\s*sec\b|Median first reply/i.test(coachesHome), 'verify-build: home must not show an illustrative reply-speed figure');
 assert.ok(!/\bsetter\b|\bFAQs?\b|\bEscalations?\b/i.test(coachesHome), 'verify-build: home copy must use plain words (assistant, common questions, handed to your team)');
+// Release 1 scope: three services. Editing is scoped separately, so no weekly video promise; Customer Intelligence
+// is a brief and recommendations, so no live platform claim; the intelligence demonstration stays labelled.
+assert.ok(!/six (finished )?(vertical )?videos a week|6 videos ready|six finished videos|first six videos/i.test(coachesHome), 'verify-build: home must not promise six videos a week (editing is scoped separately)');
+assert.ok(!/intelligence platform|live dashboard|real-time insights/i.test(coachesHome), 'verify-build: home must not promise a live customer intelligence platform');
+assert.ok(
+  coachesHome.includes('<span>Concept</span><span>Synthetic data</span>') &&
+    coachesHome.includes('Concept with synthetic data.') &&
+    coachesHome.includes('Illustrative revenue opportunity'),
+  'verify-build: the intelligence demonstration must stay labelled Concept, Synthetic data and illustrative'
+);
+assert.ok(!/placeholder/i.test(coachesHome), 'verify-build: placeholders appear only in previews, never on the home page');
+assert.ok(
+  coachesHome.includes('<span>More of the right clients.</span> <span>More time for the work only you can do.</span>'),
+  'verify-build: the line beneath the primary call to action is missing'
+);
 // No empty image placeholder in the founder section.
 assert.ok(!/Portrait of Elijah/i.test(coachesHome), 'verify-build: the founder section must not show an empty portrait placeholder');
 // Every booking button uses the Calendly walkthrough link.

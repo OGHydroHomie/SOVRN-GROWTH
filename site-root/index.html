@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SOVRN Growth | Built for founders. Engineered for growth.</title>
-<meta name="description" content="SOVRN Growth builds and manages enrollment systems for established coaches, educators and entrepreneurs, connecting their content, audience conversations and qualified sales calls.">
+<meta name="description" content="SOVRN Growth helps established coaches, educators and entrepreneurs understand their buyers, turn Instagram conversations into qualified sales calls and keep improving what converts.">
 <link rel="canonical" href="https://www.sovrngrowth.com/">
 <meta name="theme-color" content="#F5F3EE">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.sovrngrowth.com/">
 <meta property="og:title" content="Built for founders. Engineered for growth.">
-<meta property="og:description" content="Enrollment systems for established coaches, educators and entrepreneurs. Founder-led.">
+<meta property="og:description" content="Customer intelligence, Instagram enrollment and conversion optimization for established coaches, educators and entrepreneurs. Founder-led.">
 <meta property="og:image" content="https://www.sovrngrowth.com/img/og-founders.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -70,32 +70,22 @@ svg{display:block}
 .h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,60px);line-height:1.04;letter-spacing:-.014em;color:var(--obsidian)}
 .on-dark .h2{color:var(--ivory)}
 .h2,.hero h1 span{text-wrap:balance}
-.standfirst,.lede,.opp-body p,.engine-sub,.stage-h,.stage-p,.how-sub,.fit-note,.founder-quote p,.invite-main p{text-wrap:pretty}
+.lede,.opp-text p,.engine-sub,.services p,.stage-h,.stage-p,.intel-sub,.how-sub,.step-d p,.journey-note,.founder-quote p,.invite-main p{text-wrap:pretty}
 
-/* Hero */
+/* Hero: editorial split. The headline sizes to its column so each line stays whole. */
 .hero{--pt:clamp(48px,6.2vw,92px);--pb:clamp(56px,6vw,88px);position:relative;padding:var(--pt) 0 var(--pb)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);column-gap:64px;row-gap:clamp(36px,4vw,56px)}
-.hero h1{grid-column:1/-1;font-family:var(--serif);font-weight:400;font-size:clamp(44px,7.8vw,114px);line-height:.98;letter-spacing:-.018em;color:var(--obsidian)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 480px;column-gap:clamp(40px,4.4vw,64px);align-items:start}
+.hero-copy{container-type:inline-size;display:flex;flex-direction:column;gap:30px;min-width:0;padding-top:clamp(0px,calc(50svh - 340px),130px)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,10.3cqi,84px);line-height:1;letter-spacing:-.018em;color:var(--obsidian)}
 .hero h1 span{display:block}
-.hero-copy{display:flex;flex-direction:column;gap:30px;max-width:540px;padding-top:6px}
-.intro{display:flex;flex-direction:column;gap:18px}
-.standfirst{max-width:15.5em;font-family:var(--serif);font-weight:400;font-size:clamp(23px,2vw,29px);line-height:1.26;letter-spacing:-.004em;color:var(--obsidian)}
-.lede{font-size:clamp(17px,1.3vw,19px);line-height:1.6;color:var(--charcoal)}
+.lede{max-width:34em;font-size:clamp(17px,1.3vw,19px);line-height:1.6;color:var(--charcoal)}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
-.note{margin-top:-14px;font-size:14px;color:var(--stone-ink)}
-.flow{position:relative;margin-top:10px;padding-top:26px;border-top:1px solid var(--rule);display:grid;gap:15px}
-.flow::before,.flow-fill{content:"";position:absolute;left:4px;top:34px;width:1px;background:var(--rule)}
-.flow::before{bottom:9px}
-.flow-fill{display:block;height:calc(var(--p,1) * (100% - 43px));background:var(--obsidian);transition:height .5s ease}
-.flow li{position:relative;display:grid;grid-template-columns:9px 152px minmax(0,1fr);column-gap:16px;align-items:baseline;font-size:14px;line-height:1.45}
-.flow .dot{width:9px;height:9px;border-radius:50%;border:1px solid var(--stone);background:var(--ivory);transform:translateY(-1px);transition:background .3s,border-color .3s}
-.flow b{font-weight:600;color:var(--stone-ink);transition:color .3s}
-.flow span:last-child{color:var(--stone-ink)}
-.flow li.is-done .dot,.flow li.is-now .dot{background:var(--obsidian);border-color:var(--obsidian)}
-.flow li.is-done b,.flow li.is-now b{color:var(--obsidian)}
-.flow li.is-now .dot{box-shadow:0 0 0 4px rgba(16,16,16,.1)}
-.hero-stage{position:relative;min-width:0}
-.stage-plate{position:absolute;z-index:0;top:72px;left:44px;right:calc(-1 * var(--bleed));bottom:calc(-1 * var(--pb));background:var(--obsidian)}
+.promise{font-family:var(--serif);font-weight:400;font-size:clamp(21px,1.8vw,26px);line-height:1.28;letter-spacing:-.004em;color:var(--obsidian)}
+.promise span{display:block}
+.note{margin-top:-20px;font-size:14px;color:var(--stone-ink)}
+.hero-stage{position:relative;align-self:stretch;min-width:0}
+.stage-plate{position:absolute;z-index:0;top:calc(-1 * var(--pt));left:56px;right:calc(-1 * var(--bleed));bottom:calc(-1 * var(--pb));background:var(--obsidian)}
+.device{position:relative;z-index:2;width:340px}
 .phone{position:relative;z-index:2;width:340px;height:690px;padding:10px;border-radius:46px;background:#151514;box-shadow:0 0 0 1px #34332f,0 64px 90px -44px rgba(16,16,16,.6),0 28px 44px -26px rgba(16,16,16,.45)}
 .screen{height:100%;border-radius:37px;background:var(--screen);overflow:hidden;display:flex;flex-direction:column}
 .screen-head{display:flex;align-items:center;gap:12px;padding:24px 18px 14px;border-bottom:1px solid var(--screen-rule)}
@@ -138,12 +128,30 @@ svg{display:block}
 
 /* Opportunity */
 .opp{padding:clamp(72px,9vw,136px) 0}
-.opp-body{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);column-gap:clamp(40px,5vw,80px);row-gap:28px;align-items:start}
-.opp-body p{font-size:18px;line-height:1.65;color:var(--charcoal);max-width:44ch}
+.opp-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(40px,5vw,80px);row-gap:40px;align-items:center}
+.opp-text{display:flex;flex-direction:column;gap:24px}
+.opp-text p{max-width:40ch;font-size:18px;line-height:1.65;color:var(--charcoal)}
+.opp-text .bridge{max-width:none;font-size:15px;color:var(--stone-ink)}
+.requests{padding:clamp(16px,2vw,24px);border-radius:16px;background:var(--bubble)}
+.req-card{border-radius:12px;background:var(--screen);box-shadow:0 0 0 1px var(--screen-rule);overflow:hidden}
+.req-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border-bottom:1px solid var(--screen-rule);font-size:15px;font-weight:600;line-height:1.3;color:var(--obsidian)}
+.req-sim{font-size:12px;font-weight:400;color:var(--stone-ink)}
+.req-list li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;column-gap:14px;padding:14px 18px;border-bottom:1px solid var(--screen-rule)}
+.req-list li:last-child{border-bottom:0}
+.req-av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--rule);font-size:13px;font-weight:600;line-height:1;color:var(--charcoal)}
+.req-who{display:flex;flex-direction:column;gap:2px;min-width:0;font-size:14px;line-height:1.4}
+.req-who b{font-weight:600;color:var(--obsidian)}
+.req-who span{color:var(--charcoal);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.req-meta{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:12px;line-height:1.3;color:var(--stone-ink);white-space:nowrap}
+.req-meta b{font-size:11.5px;font-weight:600;color:var(--charcoal)}
 
 /* Engine */
 .engine{background:var(--obsidian);color:var(--ivory);padding:clamp(88px,10vw,144px) 0 clamp(72px,8vw,112px)}
 .engine-sub{margin-top:20px;max-width:42ch;font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--ivory-dim)}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,3vw,48px);margin-top:clamp(40px,4vw,56px)}
+.services li{display:flex;flex-direction:column;gap:10px;padding-top:18px;border-top:1px solid #3a3936}
+.services h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,1.9vw,27px);line-height:1.15;color:var(--ivory)}
+.services p{font-size:15.5px;line-height:1.58;color:var(--ivory-dim)}
 .engine-body{margin-top:clamp(48px,6vw,88px)}
 .engine-pin{display:none}
 .stages{display:grid;gap:64px;counter-reset:none}
@@ -320,20 +328,74 @@ svg{display:block}
 .mail-foot{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;padding-top:12px;border-top:1px solid var(--screen-rule);font-size:11.5px;line-height:1.4;color:var(--stone-ink)}
 .mail-foot b{font-weight:600;color:var(--obsidian)}
 
-/* How we work */
-.how{padding:clamp(88px,10vw,144px) 0}
+/* Customer intelligence: a concept, shown with synthetic data */
+.intel{padding:clamp(88px,10vw,144px) 0}
+.concept{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.concept span{padding:5px 11px;border:1px solid var(--stone);border-radius:999px;font-size:12.5px;font-weight:500;line-height:1.3;color:var(--obsidian)}
+.intel-sub{margin-top:20px;max-width:46ch;font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--charcoal)}
+.ip{margin-top:clamp(48px,5vw,72px);border-radius:16px;background:var(--rule-dark);color:var(--ivory);overflow:hidden;box-shadow:0 40px 80px -48px rgba(16,16,16,.55)}
+.ip-head,.ip-funnel li,.ip-col,.ip-foot>div{background:var(--obsidian)}
+.ip-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px;padding:18px 24px}
+.ip-t{font-size:15px;font-weight:600;color:var(--ivory)}
+.ip-s{font-size:12.5px;color:var(--muted-dark)}
+.ip-funnel,.ip-body,.ip-foot{display:grid;gap:1px;margin-top:1px}
+.ip-funnel{grid-template-columns:repeat(6,minmax(0,1fr))}
+.ip-funnel li{display:flex;flex-direction:column;gap:6px;padding:16px 24px}
+.ip-funnel span{font-size:12px;line-height:1.3;color:var(--muted-dark)}
+.ip-funnel b{font-size:24px;font-weight:500;line-height:1.2;color:var(--ivory)}
+.ip-funnel i{display:block;height:4px;border-radius:2px;background:linear-gradient(var(--ivory-dim),var(--ivory-dim)) 0 0/var(--w) 100% no-repeat,var(--rule-dark)}
+.ip-body{grid-template-columns:minmax(0,.95fr) minmax(0,1.2fr) minmax(0,1.15fr)}
+.ip-col{display:flex;flex-direction:column;gap:10px;min-width:0;padding:24px}
+.ip-k{font-size:12.5px;font-weight:600;line-height:1.4;color:var(--stone)}
+.ip-objs{display:flex;flex-direction:column;gap:10px}
+.ip-obj{display:flex;flex-direction:column;gap:10px;width:100%;padding:14px;border:1px solid var(--rule-dark);border-radius:12px;background:transparent;color:var(--ivory);font:inherit;text-align:left;cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.ip-obj:hover{border-color:var(--muted-dark)}
+.ip-obj[aria-pressed="true"]{background:var(--ivory);border-color:var(--ivory);color:var(--obsidian)}
+.ip-q{font-family:var(--serif);font-size:19px;line-height:1.2}
+.ip-bar{display:block;height:4px;border-radius:2px;background:linear-gradient(var(--muted-dark),var(--muted-dark)) 0 0/var(--w) 100% no-repeat,var(--rule-dark)}
+.ip-obj[aria-pressed="true"] .ip-bar{background:linear-gradient(var(--obsidian),var(--obsidian)) 0 0/var(--w) 100% no-repeat,var(--rule)}
+.ip-share{font-size:12.5px;line-height:1.4;color:var(--muted-dark)}
+.ip-obj[aria-pressed="true"] .ip-share{color:var(--charcoal)}
+.ip-ev{display:flex;flex-direction:column;gap:10px}
+.ip-quote{display:flex;flex-direction:column;gap:8px;padding:14px 16px;border:1px solid var(--rule-dark);border-radius:12px;background:#151514}
+.ip-src{font-size:12px;line-height:1.4;color:var(--muted-dark)}
+.ip-quote p+p{font-size:15px;line-height:1.55;color:var(--ivory-dim)}
+.ip-quote mark{padding:0 2px;border-radius:2px;background:rgba(245,243,238,.14);color:var(--ivory)}
+.ip-k-pat{margin-top:6px;padding-top:14px;border-top:1px solid var(--rule-dark)}
+.ip-pattern{font-size:15px;line-height:1.55;color:var(--ivory)}
+.ip-acts{display:flex;flex-direction:column;gap:10px}
+.ip-acts li{display:flex;flex-direction:column;gap:5px;padding:13px 16px;border:1px solid var(--rule-dark);border-radius:12px}
+.ip-act-k{font-size:12.5px;font-weight:600;line-height:1.4;color:var(--ivory)}
+.ip-acts li p+p{font-size:14px;line-height:1.5;color:var(--ivory-dim)}
+.ip-opp{display:flex;flex-direction:column;gap:5px;margin-top:4px;padding:14px 16px;border-radius:12px;background:var(--ivory)}
+.ip-opp-k{font-size:12.5px;font-weight:600;line-height:1.4;color:var(--obsidian)}
+.ip-opp p+p{font-size:14px;line-height:1.5;color:var(--charcoal)}
+.ip-foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ip-foot>div{display:flex;flex-direction:column;gap:10px;padding:18px 24px}
+.ip-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ip-chips li{padding:6px 11px;border:1px solid var(--rule-dark);border-radius:999px;font-size:13px;line-height:1.3;color:var(--ivory-dim)}
+.intel-note{margin-top:22px;max-width:72ch;font-size:13px;line-height:1.55;color:var(--stone-ink)}
+
+/* How we work: a guided journey. Desktop shows one step's detail at a time; phones stack the steps. */
+.how{padding:clamp(88px,10vw,144px) 0;border-top:1px solid var(--rule)}
 .how-main{display:flex;flex-direction:column;gap:clamp(48px,5vw,72px)}
 .how .h2{max-width:20ch}
 .how-sub{margin-top:20px;max-width:50ch;font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--charcoal)}
-.ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
-.ledger h3{padding-bottom:12px;border-bottom:1px solid var(--obsidian);font-size:15px;font-weight:600;color:var(--obsidian)}
-.ledger li{padding:16px 0;border-bottom:1px solid var(--rule);font-size:17px;line-height:1.5;color:var(--charcoal)}
-.fit h3{margin-bottom:20px;font-size:15px;font-weight:600;color:var(--obsidian)}
-.timeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;border-top:1px solid var(--obsidian)}
-.timeline li{display:flex;flex-direction:column;gap:10px;padding-top:20px}
-.timeline .k{font-family:var(--serif);font-size:26px;line-height:1.05;color:var(--obsidian)}
-.timeline p{font-size:15px;line-height:1.6;color:var(--charcoal)}
-.fit-note{margin-top:32px;max-width:62ch;font-size:17px;line-height:1.6;color:var(--charcoal)}
+.journey{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:24px}
+.journey::before{content:"";position:absolute;left:0;right:0;top:22px;height:1px;background:var(--rule)}
+.journey>li{display:contents}
+.step-btn{grid-row:1;position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:0;border:0;background:none;color:var(--obsidian);font:inherit;text-align:left;cursor:pointer}
+.step-n{width:44px;height:44px;flex:none;display:grid;place-items:center;border:1px solid var(--stone);border-radius:50%;background:var(--ivory);font-family:var(--serif);font-size:20px;line-height:1;color:var(--stone-ink);transition:background .25s ease,border-color .25s ease,color .25s ease}
+.step.is-active .step-n{background:var(--obsidian);border-color:var(--obsidian);color:var(--ivory)}
+.step-t{font-family:var(--serif);font-size:clamp(24px,2.2vw,30px);line-height:1.1}
+.step-when{font-size:14px;line-height:1.5;color:var(--stone-ink)}
+.step-btn:hover .step-t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.step-d{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px;padding:28px 32px;border-radius:16px;background:var(--bubble)}
+.journey.is-ready .step:not(.is-active) .step-d{display:none}
+.step-k{margin-bottom:8px;font-size:12.5px;font-weight:600;line-height:1.4;color:var(--stone-ink)}
+.step-d p+p{font-size:16px;line-height:1.55;color:var(--charcoal)}
+.step-d .step-get{font-family:var(--serif);font-size:21px;line-height:1.3;color:var(--obsidian)}
+.journey-note{margin-top:32px;max-width:62ch;font-size:16px;line-height:1.6;color:var(--charcoal)}
 
 /* Partners */
 .partners{padding:clamp(88px,10vw,144px) 0;border-top:1px solid var(--rule)}
@@ -371,23 +433,32 @@ svg{display:block}
 .foot-nav a:hover{color:var(--obsidian);text-decoration:underline;text-underline-offset:4px}
 
 /* Tablet and phone */
-@media (max-width:1023px){
-  .hero-grid{grid-template-columns:minmax(0,1fr)}
-  .hero-copy{max-width:640px}
-  .flow{display:none}
+@media (max-width:1199px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);row-gap:clamp(40px,5vw,56px)}
+  .hero-copy{padding-top:0}
+  .lede{max-width:36em}
   .stage-plate{display:none}
-  .hero-stage{margin:8px calc(-1 * var(--gutter)) calc(-1 * var(--pb));padding:48px var(--gutter) 36px;background:var(--obsidian);display:flex;flex-direction:column;align-items:center}
-  .booked{position:relative;left:auto;top:auto;width:min(300px,88%);margin:-56px 0 0 auto;transform:none;opacity:1}
+  .hero-stage{margin:0 calc(-1 * var(--gutter)) calc(-1 * var(--pb));padding:48px var(--gutter) 36px;background:var(--obsidian);display:flex;flex-direction:column;align-items:center}
+  .booked{position:relative;left:auto;top:auto;width:min(300px,88%);margin:-56px -64px 0 auto;transform:none;opacity:1}
   .booked:not(.is-on){opacity:0}
   .stage-foot{margin:22px 0 0;justify-content:center;text-align:center}
+}
+@media (max-width:1023px){
   .opp-body{grid-template-columns:minmax(0,1fr)}
-  .timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .requests{max-width:560px}
   .founder-grid{grid-template-columns:minmax(0,1fr)}
+  .ip-funnel{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ip-body{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ip-body>.ip-col:first-child{grid-column:1/-1}
+  .ip-objs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .journey{column-gap:16px}
+  .step-d{grid-template-columns:minmax(0,1fr);gap:18px}
 }
 @media (max-width:899px){
   .rail-row{grid-template-columns:minmax(0,1fr)}
   .rail-row>.rail{padding-top:0}
-  .ledger{grid-template-columns:minmax(0,1fr)}
+  .services{grid-template-columns:minmax(0,1fr);gap:0}
+  .services li{padding:18px 0}
   .criteria div{grid-template-columns:minmax(0,1fr)}
   .commit{grid-template-columns:minmax(0,1fr);gap:0}
   .commit li{padding:16px 0;border-top:1px solid #3a3936}
@@ -402,7 +473,9 @@ svg{display:block}
   .hero-copy{gap:24px}
   .lede{font-size:17px}
   .cta-row .btn{width:100%}
-  .note{margin-top:-10px}
+  .promise{font-size:22px}
+  .note{margin-top:-14px}
+  .device{width:100%;max-width:420px}
   .phone{width:100%;max-width:420px;height:560px;padding:0;border-radius:24px;background:transparent;box-shadow:0 30px 60px -34px rgba(0,0,0,.9)}
   .screen{border-radius:22px}
   .screen-head{padding:16px 16px 12px}
@@ -411,15 +484,29 @@ svg{display:block}
   .booked{margin-top:-44px;margin-right:-6px;padding:14px 16px}
   .booked-t{font-size:19px}
   .opp{padding:64px 0 72px}
-  .opp-body p{font-size:17px}
+  .opp-text p{font-size:17px}
   .engine{padding:72px 0 64px}
   .stages{gap:56px}
   .stage-p{font-size:16px}
-  .timeline{grid-template-columns:minmax(0,1fr);gap:0}
-  .timeline li{padding:18px 0;border-bottom:1px solid var(--rule)}
-  .ledger li,.criteria dd,.fit-note,.partners-cta{font-size:16px}
+  .ip-head,.ip-funnel li,.ip-col,.ip-foot>div{padding-left:16px;padding-right:16px}
+  .ip-funnel{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ip-body,.ip-objs,.ip-foot{grid-template-columns:minmax(0,1fr)}
+  .ip-q{font-size:17px}
+  .journey{display:block}
+  .journey::before{display:none}
+  .journey>li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px;padding-bottom:24px}
+  .journey>li::before{content:"";position:absolute;left:22px;top:52px;bottom:8px;width:1px;background:var(--rule)}
+  .journey>li:last-child{padding-bottom:0}
+  .journey>li:last-child::before{display:none}
+  .step-btn{grid-column:1/-1;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px;row-gap:2px;align-items:center;width:100%;min-height:44px}
+  .step-n{grid-row:1/3}
+  .step-t{font-size:26px}
+  .step-d{grid-column:2;margin-top:14px;padding:18px;border-radius:14px}
+  .step-d p+p{font-size:15px}
+  .step-d .step-get{font-size:19px}
+  .criteria dd,.partners-cta{font-size:16px}
   .criteria dt{font-size:22px}
-  .how,.partners{padding:72px 0}
+  .intel,.how,.partners{padding:72px 0}
   .founder{padding:80px 0}
   .founder-quote p{font-size:24px;line-height:1.3}
   .foot-nav a{display:inline-flex;align-items:center;min-height:44px}
@@ -458,51 +545,43 @@ svg{display:block}
 <main id="main">
 <section class="hero" id="top" aria-labelledby="h-hero">
   <div class="wrap hero-grid">
-    <h1 id="h-hero"><span>Built for founders.</span><span>Engineered for growth.</span></h1>
     <div class="hero-copy">
-      <div class="intro">
-        <p class="standfirst">You’ve built something that changes lives. We help more of the right people find it, trust it and take the next step.</p>
-        <p class="lede">We build and manage enrollment systems for established coaches, educators and entrepreneurs — connecting your content, audience conversations and qualified sales calls.</p>
-      </div>
+      <h1 id="h-hero"><span>Built for founders.</span><span>Engineered for growth.</span></h1>
+      <p class="lede">We help established coaches, educators and entrepreneurs understand their buyers, turn Instagram conversations into qualified sales calls and keep improving what converts.</p>
       <div class="cta-row">
         <a class="btn btn-lg" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1" target="_blank" rel="noopener">Book a private walkthrough</a>
         <a class="text-link" href="#engine">See how it works</a>
       </div>
+      <p class="promise"><span>More of the right clients.</span> <span>More time for the work only you can do.</span></p>
       <p class="note">30 minutes with Elijah Pitts on Google Meet.</p>
-      <ol class="flow" aria-label="What happens in the conversation">
-        <span class="flow-fill" aria-hidden="true"></span>
-        <li class="is-done" data-flow><span class="dot" aria-hidden="true"></span><b>Keyword comment</b><span>Someone comments your keyword</span></li>
-        <li class="is-done" data-flow><span class="dot" aria-hidden="true"></span><b>Private reply</b><span>Automated, and it says so</span></li>
-        <li class="is-done" data-flow><span class="dot" aria-hidden="true"></span><b>Questions answered</b><span>From answers you approve</span></li>
-        <li class="is-done" data-flow><span class="dot" aria-hidden="true"></span><b>Application</b><span>Your qualifying questions</span></li>
-        <li class="is-done" data-flow><span class="dot" aria-hidden="true"></span><b>Call booked</b><span>Email confirmation and reminders</span></li>
-      </ol>
     </div>
     <div class="hero-stage">
       <div class="stage-plate" aria-hidden="true"></div>
-      <figure class="phone" role="img" aria-label="Simulated Instagram conversation. Maya comments the keyword SPRING, the automated assistant replies and says it is automated, she applies, qualifies and books a call for Thursday at 6:00 PM.">
-        <div class="screen">
-          <div class="screen-head"><span class="av">Y</span><span class="who"><b>yourprogram</b><small>Automated assistant</small></span></div>
-          <div class="thread" data-thread>
-            <p class="sys" data-at="1">maya.r commented “SPRING” on your reel</p>
-            <div class="group" data-at="2"><p class="bubble in">Hi Maya, I’m the automated assistant for the team. Want the details on the spring cohort?</p><span class="quick">Send me the details</span></div>
-            <p class="bubble out" data-at="3">Send me the details</p>
-            <p class="bubble in" data-at="4">Here’s the overview. What would you most like to change in the next 90 days?</p>
-            <p class="bubble out" data-at="5">Turn my practice into my full-time income.</p>
-            <div class="group" data-at="6"><p class="bubble in">That’s exactly who it’s built for. Here’s the two-minute application.</p><div class="app-card"><div><b>Spring cohort application</b><small>3 questions</small></div><span>Start</span></div></div>
-            <p class="sys" data-at="7">Application received</p>
-            <div class="group" data-at="8"><p class="bubble in">You qualify for a call with the team. Pick a time:</p><div class="slots"><span class="slot">Tue 11:00 AM</span><span class="slot">Wed 2:30 PM</span><span class="slot is-picked">Thu 6:00 PM</span></div></div>
-            <p class="bubble out" data-at="9">Thursday at 6 works.</p>
-            <p class="confirm" data-at="10"><svg width="14" height="14" aria-hidden="true"><use href="#tick"/></svg>Booked. Confirmation sent by email.</p>
-            <div class="typing" data-typing hidden><i></i><i></i><i></i></div>
+      <div class="device">
+        <figure class="phone" role="img" aria-label="Simulated Instagram conversation. Maya comments the keyword SPRING, the automated assistant replies and says it is automated, she applies, qualifies and books a call for Thursday at 6:00 PM.">
+          <div class="screen">
+            <div class="screen-head"><span class="av">Y</span><span class="who"><b>yourprogram</b><small>Automated assistant</small></span></div>
+            <div class="thread" data-thread>
+              <p class="sys" data-at="1">maya.r commented “SPRING” on your reel</p>
+              <div class="group" data-at="2"><p class="bubble in">Hi Maya, I’m the automated assistant for the team. Want the details on the spring cohort?</p><span class="quick">Send me the details</span></div>
+              <p class="bubble out" data-at="3">Send me the details</p>
+              <p class="bubble in" data-at="4">Here’s the overview. What would you most like to change in the next 90 days?</p>
+              <p class="bubble out" data-at="5">Turn my practice into my full-time income.</p>
+              <div class="group" data-at="6"><p class="bubble in">That’s exactly who it’s built for. Here’s the two-minute application.</p><div class="app-card"><div><b>Spring cohort application</b><small>3 questions</small></div><span>Start</span></div></div>
+              <p class="sys" data-at="7">Application received</p>
+              <div class="group" data-at="8"><p class="bubble in">You qualify for a call with the team. Pick a time:</p><div class="slots"><span class="slot">Tue 11:00 AM</span><span class="slot">Wed 2:30 PM</span><span class="slot is-picked">Thu 6:00 PM</span></div></div>
+              <p class="bubble out" data-at="9">Thursday at 6 works.</p>
+              <p class="confirm" data-at="10"><svg width="14" height="14" aria-hidden="true"><use href="#tick"/></svg>Booked. Confirmation sent by email.</p>
+              <div class="typing" data-typing hidden><i></i><i></i><i></i></div>
+            </div>
+            <div class="composer"><span>Message</span></div>
           </div>
-          <div class="composer"><span>Message</span></div>
+        </figure>
+        <div class="booked is-on" data-booked aria-hidden="true">
+          <p class="booked-k"><i></i>Discovery call booked</p>
+          <p class="booked-t">Thursday, 6:00 PM with Maya R.</p>
+          <p class="booked-s">Confirmation and reminders sent by email.</p>
         </div>
-      </figure>
-      <div class="booked is-on" data-booked aria-hidden="true">
-        <p class="booked-k"><i></i>Discovery call booked</p>
-        <p class="booked-t">Thursday, 6:00 PM with Maya R.</p>
-        <p class="booked-s">Confirmation and reminders sent by email.</p>
       </div>
       <p class="stage-foot"><span>Simulated conversation. Names and messages are illustrative.</span><button class="replay" type="button" data-replay>Replay</button></p>
     </div>
@@ -513,8 +592,22 @@ svg{display:block}
   <div class="wrap rail-row">
     <p class="rail">The opportunity</p>
     <div class="opp-body">
-      <h2 id="h-opp" class="h2">Your next client may already be listening.</h2>
-      <p>Your expertise is proven, and people are asking how to work with you. Between someone’s first comment and a booked call sit a handful of small steps: a reply, a few questions, an application, a time that works, a reminder. Done by hand alongside client work, those steps are where interested people quietly drift away. The Enrollment Engine takes them on in your voice, so more of the attention you’ve earned can reach your calendar.</p>
+      <div class="opp-text">
+        <h2 id="h-opp" class="h2">Your next client may already be listening.</h2>
+        <p>They watch your videos, comment and ask how to work with you. The replies, questions and reminders in between are easy to miss when your days belong to clients.</p>
+        <p class="bridge">The Enrollment Engine takes those steps on, in your voice.</p>
+      </div>
+      <figure class="requests" role="img" aria-label="Simulated Instagram message requests: a new keyword comment and three unanswered questions about the program, the oldest from a week ago.">
+        <div class="req-card">
+          <p class="req-head"><span>Message requests</span><span class="req-sim">Simulated</span></p>
+          <ul class="req-list">
+            <li><span class="req-av" aria-hidden="true">M</span><span class="req-who"><b>maya.r</b><span>Commented SPRING on your reel</span></span><span class="req-meta"><span>9:41 PM</span><b>New</b></span></li>
+            <li><span class="req-av" aria-hidden="true">J</span><span class="req-who"><b>jordan.lee</b><span>Is the spring cohort still open?</span></span><span class="req-meta"><span>2 days</span><b>Unread</b></span></li>
+            <li><span class="req-av" aria-hidden="true">T</span><span class="req-who"><b>tasha.k</b><span>How do I apply?</span></span><span class="req-meta"><span>4 days</span><b>Unread</b></span></li>
+            <li><span class="req-av" aria-hidden="true">R</span><span class="req-who"><b>ren.o</b><span>Sent a voice message</span></span><span class="req-meta"><span>1 week</span><b>Unread</b></span></li>
+          </ul>
+        </div>
+      </figure>
     </div>
   </div>
 </section>
@@ -525,19 +618,24 @@ svg{display:block}
       <p class="rail">The Engine</p>
       <div>
         <h2 id="h-engine" class="h2">From the first impression to the first conversation.</h2>
-        <p class="engine-sub">The Enrollment Engine is your content team and your automated assistant, built and managed for you and measured in booked calls.</p>
+        <p class="engine-sub">The Enrollment Engine brings three services together, built and managed for you and measured in booked calls.</p>
+        <ul class="services">
+          <li><h3>Customer Intelligence</h3><p>Evidence from your sales calls, messages and comments: what your best buyers want, what stops the rest and where enrollments slip.</p></li>
+          <li><h3>Intelligent Enrollment</h3><p>Instagram conversations in your voice, with your qualifying questions, booking onto your calendar and a handoff to your team when a person should step in.</p></li>
+          <li><h3>Conversion Optimization</h3><p>Continuous improvements drawn from that evidence: content direction, sharper qualification and recommendations for your offer.</p></li>
+        </ul>
       </div>
     </div>
     <div class="engine-body">
       <ol class="stages" aria-label="The six stages of the Enrollment Engine">
         <li class="stage is-active" id="stage-1">
           <div class="stage-text">
-            <a class="stage-k" href="#stage-1"><span class="stage-n">1</span><span>Content</span></a>
-            <h3 class="stage-h">Six finished videos a week from one recording.</h3>
-            <p class="stage-p">Record one 30-minute session a week, or send an hour of video you already have. Within five business days, six vertical videos arrive for your approval, each with captions, an opening line on screen and an invitation to comment your keyword.</p>
-            <p class="stage-tag">Your part: one recording a week, plus approvals</p>
+            <a class="stage-k" href="#stage-1"><span class="stage-n">1</span><span>Content direction</span></a>
+            <h3 class="stage-h">Content that answers what buyers ask.</h3>
+            <p class="stage-p">We recommend what to post next: the questions to answer on camera, the opening lines to test and the moments from your recordings worth sharing, all drawn from what buyers actually ask.</p>
+            <p class="stage-tag">Video editing is scoped separately</p>
           </div>
-          <figure class="demo" role="img" aria-label="Simulated editing view: a 31-minute recorded session with six selected moments, cut into six captioned vertical videos ready for approval.">
+          <figure class="demo" role="img" aria-label="Simulated content direction: a 31-minute recorded session with six moments worth posting, ranked by how often buyers ask about each topic.">
             <span class="tag-sim">Simulated</span>
             <div class="win">
               <div class="win-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="win-t">Tuesday session</span><span class="win-m">31:04</span><span class="spacer"></span><span class="chip chip-line">Week 6</span></div>
@@ -550,15 +648,15 @@ svg{display:block}
                     <p class="f-cap">The one question I ask <mark>every new client</mark></p>
                     <span class="f-cta">Comment SPRING</span>
                   </div>
-                  <div class="ed-trans"><span>0:14 / 0:38</span><span>Captions on</span></div>
+                  <div class="ed-trans"><span>0:14 / 0:38</span><span>Found at 0:28</span></div>
                 </div>
                 <ol class="ed-list">
-                  <li class="is-sel"><span class="frame thumb g1"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimL)"><use href="#subject"/></svg></span></span><span class="t">The one question I ask every new client</span><span class="m">Two opening lines</span><span class="d">0:38</span></li>
-                  <li><span class="frame thumb g2"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimR)"><use href="#subject"/></svg></span></span><span class="t">Why small groups change faster</span><span class="m">Captions, opening line</span><span class="d">0:52</span></li>
-                  <li><span class="frame thumb g3"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimL)"><use href="#subject"/></svg></span></span><span class="t">What a real breakthrough looks like</span><span class="m">Captions, opening line</span><span class="d">0:41</span></li>
-                  <li><span class="frame thumb g4"><span class="subject"><svg viewBox="0 0 200 240" fill="#141413"><use href="#subject"/></svg></span></span><span class="t">Stop selling the transformation</span><span class="m">Captions, opening line</span><span class="d">0:29</span></li>
-                  <li><span class="frame thumb g5"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimL)"><use href="#subject"/></svg></span></span><span class="t">The 90-day rule I teach</span><span class="m">Captions, opening line</span><span class="d">0:47</span></li>
-                  <li><span class="frame thumb g6"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimL)"><use href="#subject"/></svg></span></span><span class="t">How I would start over today</span><span class="m">Captions, opening line</span><span class="d">0:35</span></li>
+                  <li class="is-sel"><span class="frame thumb g1"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimL)"><use href="#subject"/></svg></span></span><span class="t">The one question I ask every new client</span><span class="m">Asked in 14 conversations</span><span class="d">0:38</span></li>
+                  <li><span class="frame thumb g2"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimR)"><use href="#subject"/></svg></span></span><span class="t">Why small groups change faster</span><span class="m">Asked in 9 conversations</span><span class="d">0:52</span></li>
+                  <li><span class="frame thumb g3"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimL)"><use href="#subject"/></svg></span></span><span class="t">What a real breakthrough looks like</span><span class="m">Raised on 7 sales calls</span><span class="d">0:41</span></li>
+                  <li><span class="frame thumb g4"><span class="subject"><svg viewBox="0 0 200 240" fill="#141413"><use href="#subject"/></svg></span></span><span class="t">Stop selling the transformation</span><span class="m">Asked in 6 conversations</span><span class="d">0:29</span></li>
+                  <li><span class="frame thumb g5"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimL)"><use href="#subject"/></svg></span></span><span class="t">The 90-day rule I teach</span><span class="m">Raised on 5 sales calls</span><span class="d">0:47</span></li>
+                  <li><span class="frame thumb g6"><span class="subject"><svg viewBox="0 0 200 240" fill="url(#rimL)"><use href="#subject"/></svg></span></span><span class="t">How I would start over today</span><span class="m">Asked in 4 conversations</span><span class="d">0:35</span></li>
                 </ol>
               </div>
               <div class="ed-time">
@@ -573,7 +671,7 @@ svg{display:block}
                 </div>
                 <div class="ruler"><span>0:00</span><span>10:00</span><span>20:00</span><span>31:04</span></div>
               </div>
-              <div class="win-foot"><i></i><span>6 videos ready for your approval</span><span class="spacer"></span><span class="r">Captions, opening lines and keyword</span></div>
+              <div class="win-foot"><i></i><span>Moments worth posting</span><span class="spacer"></span><span class="r">Ranked by what buyers ask most</span></div>
             </div>
           </figure>
         </li>
@@ -695,17 +793,17 @@ svg{display:block}
 
         <li class="stage" id="stage-6">
           <div class="stage-text">
-            <a class="stage-k" href="#stage-6"><span class="stage-n">6</span><span>Reporting</span></a>
-            <h3 class="stage-h">A scoreboard every Monday.</h3>
-            <p class="stage-p">By noon Central every Monday, you see the week in one email: videos published, views, keyword comments, conversations, people qualified, calls booked and attended, and the enrollments you report. It also shows your top video, the conversations handed to your team and the median time to a first reply.</p>
-            <p class="stage-tag">Plus a review call each month</p>
+            <a class="stage-k" href="#stage-6"><span class="stage-n">6</span><span>Scoreboard and review</span></a>
+            <h3 class="stage-h">A scoreboard every Monday, and a review every month.</h3>
+            <p class="stage-p">By noon Central every Monday, one email shows your week, from keyword comments to booked calls and the enrollments you report. Each month we review the evidence with you and recommend changes to your content, qualification and offer.</p>
+            <p class="stage-tag">Your part: share call outcomes each Friday</p>
           </div>
-          <figure class="demo" role="img" aria-label="Simulated Monday scoreboard email with illustrative figures for videos, views, comments, conversations, qualified people, booked and attended calls, and enrollments.">
+          <figure class="demo" role="img" aria-label="Simulated Monday scoreboard email with illustrative figures for videos published, views, comments, conversations, qualified people, booked and attended calls, and enrollments.">
             <span class="tag-sim">Simulated</span>
             <div class="card mail">
               <div class="mail-head"><div class="ui-row"><span class="av-s brand">S</span><span class="who"><b>SOVRN Growth</b><small>Monday, 11:42 AM</small></span></div><span class="chip chip-line">Illustrative figures</span></div>
               <p class="mail-sub">Your Monday scoreboard, week 6</p>
-              <dl class="kpis"><div class="kpi"><dt>Videos published</dt><dd>6</dd></div><div class="kpi"><dt>Views</dt><dd>48,210</dd></div></dl>
+              <dl class="kpis"><div class="kpi"><dt>Videos published</dt><dd>4</dd></div><div class="kpi"><dt>Views</dt><dd>48,210</dd></div></dl>
               <ol class="funnel">
                 <li><span>Keyword comments</span><b>214</b><span class="bar"><i style="width:100%"></i></span></li>
                 <li><span>Conversations</span><b>61</b><span class="bar"><i style="width:53%"></i></span></li>
@@ -725,45 +823,110 @@ svg{display:block}
   </div>
 </section>
 
+<section class="intel" id="intelligence" aria-labelledby="h-intel">
+  <div class="wrap">
+    <div class="rail-row">
+      <p class="rail">Customer Intelligence</p>
+      <div>
+        <p class="concept"><span>Concept</span><span>Synthetic data</span></p>
+        <h2 id="h-intel" class="h2">Every conversation teaches the next one.</h2>
+        <p class="intel-sub">We turn your sales calls, messages and comments into evidence: what your best buyers want, what stops the rest and what to change next.</p>
+      </div>
+    </div>
+    <div class="ip" data-intel>
+      <div class="ip-head"><p class="ip-t">Customer intelligence, last 30 days</p><p class="ip-s">Synthetic data, illustrative figures</p></div>
+      <ol class="ip-funnel" aria-label="Synthetic enrollment figures for the last 30 days">
+        <li><span>Keyword comments</span><b>860</b><i style="--w:100%"></i></li>
+        <li><span>Conversations</span><b>240</b><i style="--w:28%"></i></li>
+        <li><span>Qualified</span><b>71</b><i style="--w:8%"></i></li>
+        <li><span>Calls booked</span><b>52</b><i style="--w:6%"></i></li>
+        <li><span>Calls attended</span><b>44</b><i style="--w:5%"></i></li>
+        <li><span>Enrolled</span><b>9</b><i style="--w:2%"></i></li>
+      </ol>
+      <div class="ip-body">
+        <div class="ip-col">
+          <p class="ip-k" id="ip-objections">Why calls didn’t enroll</p>
+          <div class="ip-objs" role="group" aria-labelledby="ip-objections">
+            <button class="ip-obj" type="button" aria-pressed="true" aria-controls="ip-evidence ip-actions" data-obj="0"><span class="ip-q">“Is this right for where I’m at?”</span><span class="ip-bar" style="--w:93%"></span><span class="ip-share">31% of calls that didn’t enroll, 11 calls</span></button>
+            <button class="ip-obj" type="button" aria-pressed="false" aria-controls="ip-evidence ip-actions" data-obj="1"><span class="ip-q">“I don’t have time right now.”</span><span class="ip-bar" style="--w:69%"></span><span class="ip-share">23% of calls that didn’t enroll, 8 calls</span></button>
+            <button class="ip-obj" type="button" aria-pressed="false" aria-controls="ip-evidence ip-actions" data-obj="2"><span class="ip-q">“I need to talk to my partner first.”</span><span class="ip-bar" style="--w:51%"></span><span class="ip-share">17% of calls that didn’t enroll, 6 calls</span></button>
+            <button class="ip-obj" type="button" aria-pressed="false" aria-controls="ip-evidence ip-actions" data-obj="3"><span class="ip-q">“I’ve tried programs before.”</span><span class="ip-bar" style="--w:33%"></span><span class="ip-share">11% of calls that didn’t enroll, 4 calls</span></button>
+          </div>
+        </div>
+        <div class="ip-col" id="ip-evidence">
+          <p class="ip-k">Evidence</p>
+          <div class="ip-ev" data-ev>
+            <div class="ip-quote"><p class="ip-src">Sales call 14, 06:12</p><p>“I love the method. I’m just <mark>not sure I’m far enough along</mark> for this yet.”</p></div>
+            <div class="ip-quote"><p class="ip-src">Sales call 22, 11:40</p><p>“Most people in the cohort seem to <mark>have full practices already</mark>.”</p></div>
+            <div class="ip-quote"><p class="ip-src">Message after “Why small groups change faster”</p><p>“Would this work if I <mark>only see a few clients a week</mark>?”</p></div>
+          </div>
+          <p class="ip-k ip-k-pat">Pattern</p>
+          <p class="ip-pattern" data-pattern>Raised mostly by people in their first year of practice, before price comes up.</p>
+        </div>
+        <div class="ip-col" id="ip-actions">
+          <p class="ip-k">Recommended</p>
+          <ul class="ip-acts" data-acts>
+            <li><p class="ip-act-k">Content topic</p><p>Who the spring cohort is for, and who should wait. Opening line: “If you see fewer than five clients a week, watch this first.”</p></li>
+            <li><p class="ip-act-k">Qualifying question</p><p>Ask how many clients they see each week. Below your threshold, the assistant offers the starter guide instead of a call.</p></li>
+            <li><p class="ip-act-k">Offer recommendation</p><p>State the cohort’s entry criteria on your sales page, with a starter option for people who aren’t ready yet.</p></li>
+            <li><p class="ip-act-k">Assistant answer</p><p>Approve a reply to “Is this right for me?” that uses the cohort’s real entry criteria.</p></li>
+          </ul>
+          <div class="ip-opp"><p class="ip-opp-k">Illustrative revenue opportunity</p><p data-opp>If two more of these 11 calls enroll, that would add $8,000 at a $4,000 program.</p></div>
+        </div>
+      </div>
+      <div class="ip-foot">
+        <div><p class="ip-k">Best-fit buyers</p><ul class="ip-chips"><li>Already seeing clients part-time</li><li>Found you through a long-form clip</li><li>Applied within a week of their first message</li></ul></div>
+        <div><p class="ip-k">What moves them</p><ul class="ip-chips"><li>A method they can charge for</li><li>A cohort of peers</li><li>Confidence to raise their prices</li></ul></div>
+      </div>
+    </div>
+    <p class="intel-note">Concept with synthetic data. Names, quotes and figures are invented to show how the analysis works. Today, Customer Intelligence is delivered as a written brief and monthly recommendations.</p>
+  </div>
+</section>
+
 <section class="how" id="how" aria-labelledby="h-how">
   <div class="wrap rail-row">
     <p class="rail">How we work</p>
     <div class="how-main">
       <div>
-        <h2 id="h-how" class="h2">More time for the&nbsp;work only you can do.</h2>
-        <p class="how-sub">We take care of the editing, the assistant and the weekly reporting. Every responsibility, ours and yours, is set out in writing before we begin.</p>
+        <h2 id="h-how" class="h2">A clear path from kickoff to launch.</h2>
+        <p class="how-sub">Every responsibility, ours and yours, is set out in writing before we begin.</p>
       </div>
-      <div class="ledger">
-        <div>
-          <h3>We handle</h3>
-          <ul>
-            <li>Your automated assistant, built and run on Meta-approved messaging tools, in the voice you approve</li>
-            <li>Six finished videos a week, plus up to two alternate opening lines to test with Instagram’s Trial Reels</li>
-            <li>Scripts, answers to common questions and handoff rules, drafted for your approval</li>
-            <li>Your Monday scoreboard and a monthly review call</li>
-          </ul>
-        </div>
-        <div>
-          <h3>You keep</h3>
-          <ul>
-            <li>One 30-minute recorded session a week, or an hour of video you already have</li>
-            <li>Approvals within two business days, and posting the videos</li>
-            <li>Open time on your calendar, and the sales calls themselves</li>
-            <li>Replies to handed-off conversations within one business day, and a weekly update on call outcomes and enrollments</li>
-            <li>Ownership of every account, video and script</li>
-          </ul>
-        </div>
-      </div>
-      <div class="fit">
-        <h3>How it fits your business</h3>
-        <ol class="timeline">
-          <li><span class="k">Kickoff</span><p>Within two business days of starting. Sixty minutes on your offer, your qualifying questions and what people ask you most.</p></li>
-          <li><span class="k">Access</span><p>Within three business days of kickoff, you connect Instagram, your messaging tool and your calendar, and name who on your team takes handoffs.</p></li>
-          <li><span class="k">Live</span><p>Your assistant is tested and live within three business days of full access and your approval of the first scripts.</p></li>
-          <li><span class="k">First videos</span><p>Your first six videos arrive within seven days of your first recording session.</p></li>
-          <li><span class="k">Every week</span><p>Six videos and your Monday scoreboard, script changes within two business days of a request, and a review call each month.</p></li>
+      <div>
+        <ol class="journey" data-journey>
+          <li class="step is-active">
+            <button class="step-btn" type="button" id="step-b1" aria-expanded="true" aria-controls="step-d1"><span class="step-n" aria-hidden="true">1</span><span class="step-t">Understand</span><span class="step-when">Kickoff within two business days</span></button>
+            <div class="step-d" id="step-d1" role="region" aria-labelledby="step-b1">
+              <div><p class="step-k">What happens</p><p>A 60-minute kickoff on your offer, your buyers and how people enroll today. Then we study your sales calls, messages and comments.</p></div>
+              <div><p class="step-k">You receive</p><p class="step-get">Your customer intelligence brief: what your best buyers want, what stops the rest and where enrollments slip.</p></div>
+              <div><p class="step-k">Your part</p><p>Share your offer details, your qualifying questions and recent sales call recordings, made with your callers’ consent.</p></div>
+            </div>
+          </li>
+          <li class="step">
+            <button class="step-btn" type="button" id="step-b2" aria-expanded="true" aria-controls="step-d2"><span class="step-n" aria-hidden="true">2</span><span class="step-t">Build</span><span class="step-when">Access within three business days of kickoff</span></button>
+            <div class="step-d" id="step-d2" role="region" aria-labelledby="step-b2">
+              <div><p class="step-k">What happens</p><p>We draft your conversation scripts, approved answers and handoff rules, and set up your assistant on Meta-approved tools.</p></div>
+              <div><p class="step-k">You receive</p><p class="step-get">Scripts, answers and handoff rules, ready for your approval.</p></div>
+              <div><p class="step-k">Your part</p><p>Connect Instagram, your messaging tool and your booking link, and name who on your team takes handoffs.</p></div>
+            </div>
+          </li>
+          <li class="step">
+            <button class="step-btn" type="button" id="step-b3" aria-expanded="true" aria-controls="step-d3"><span class="step-n" aria-hidden="true">3</span><span class="step-t">Activate</span><span class="step-when">Live within three business days of full access</span></button>
+            <div class="step-d" id="step-d3" role="region" aria-labelledby="step-b3">
+              <div><p class="step-k">What happens</p><p>We test every path, you approve the scripts, and your assistant goes live in your Instagram account.</p></div>
+              <div><p class="step-k">You receive</p><p class="step-get">Your assistant live, with every conversation visible in your own accounts.</p></div>
+              <div><p class="step-k">Your part</p><p>Approve scripts within two business days, and keep times open on your calendar for calls.</p></div>
+            </div>
+          </li>
+          <li class="step">
+            <button class="step-btn" type="button" id="step-b4" aria-expanded="true" aria-controls="step-d4"><span class="step-n" aria-hidden="true">4</span><span class="step-t">Refine</span><span class="step-when">Every week, with a monthly review</span></button>
+            <div class="step-d" id="step-d4" role="region" aria-labelledby="step-b4">
+              <div><p class="step-k">What happens</p><p>Each week we measure what happened, from comments to booked calls, and adjust scripts and qualification. Each month we review the evidence with you.</p></div>
+              <div><p class="step-k">You receive</p><p class="step-get">A Monday scoreboard, script changes within two business days and a monthly review with recommendations.</p></div>
+              <div><p class="step-k">Your part</p><p>Take the calls, reply to handed-off conversations within one business day and share call outcomes each Friday.</p></div>
+            </div>
+          </li>
         </ol>
-        <p class="fit-note">It works inside the Instagram account, calendar and email you already use. Tools are set up in your name and billed to you directly, so they stay yours.</p>
+        <p class="journey-note">It works inside the Instagram account, calendar and email you already use. Tools are set up in your name and billed to you directly, so they stay yours. Timings move day for day if access or approvals are delayed.</p>
       </div>
     </div>
   </div>
@@ -778,7 +941,7 @@ svg{display:block}
         <div><dt>A proven premium offer</dt><dd>A program, certification or mastermind that clients already buy.</dd></div>
         <div><dt>Existing audience demand</dt><dd>People already comment, message and ask how to work with you.</dd></div>
         <div><dt>Capacity for new clients</dt><dd>Room on your calendar for sales calls, and room in your program for more clients.</dd></div>
-        <div><dt>Existing content</dt><dd>Regular recordings, or a library of video we can cut into short-form.</dd></div>
+        <div><dt>Existing content</dt><dd>Regular posts or recordings that already bring comments and messages.</dd></div>
       </dl>
       <p class="partners-cta">If that’s you, <a class="text-link" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1" target="_blank" rel="noopener">book a private walkthrough</a>.</p>
     </div>
@@ -797,7 +960,7 @@ svg{display:block}
       <ul class="commit">
         <li>Your assistant live within three business days of full access.</li>
         <li>Built only on Meta-approved messaging tools.</li>
-        <li>You own every account, video and script.</li>
+        <li>You own every account, script and report.</li>
       </ul>
     </div>
   </div>
@@ -808,7 +971,7 @@ svg{display:block}
     <p class="rail">Walkthrough</p>
     <div class="invite-main">
       <h2 id="h-invite" class="h2">Let’s build the next chapter of your business.</h2>
-      <p>A private 30-minute walkthrough with Elijah on Google Meet. Bring the program you want to fill next, and we’ll map where the Engine fits your content, your conversations and your calendar.</p>
+      <p>A private 30-minute walkthrough with Elijah on Google Meet. Bring the program you want to fill next, and we’ll look at how buyers find you today, where conversations stall and where the Engine fits.</p>
       <a class="btn btn-lg" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1" target="_blank" rel="noopener">Book a private walkthrough</a>
     </div>
   </div>
@@ -840,11 +1003,8 @@ svg{display:block}
   if (thread) {
     var msgs = [].slice.call(thread.querySelectorAll('[data-at]'));
     var typing = thread.querySelector('[data-typing]');
-    var flow = [].slice.call(document.querySelectorAll('[data-flow]'));
-    var fill = document.querySelector('.flow-fill');
     var booked = document.querySelector('[data-booked]');
     var replay = document.querySelector('[data-replay]');
-    var FLOW_AT = [1, 2, 4, 6, 8];
     var TOTAL = 10;
     var timers = [];
     var setStep = function (step) {
@@ -860,13 +1020,6 @@ svg{display:block}
           m.hidden = true;
         }
       });
-      var current = 0;
-      FLOW_AT.forEach(function (at, i) { if (step >= at) current = i + 1; });
-      flow.forEach(function (li, i) {
-        li.classList.toggle('is-done', step >= TOTAL || i < current - 1);
-        li.classList.toggle('is-now', step < TOTAL && i === current - 1);
-      });
-      if (fill) fill.style.setProperty('--p', step >= TOTAL ? 1 : Math.max(0, current - 1) / (flow.length - 1));
       if (booked) booked.classList.toggle('is-on', step >= TOTAL);
     };
     var play = function () {
@@ -919,6 +1072,108 @@ svg{display:block}
     var apply = function () { if (mq.matches) { if (!engine.classList.contains('is-pinned')) pin(); } else if (engine.classList.contains('is-pinned')) unpin(); };
     apply();
     if (mq.addEventListener) mq.addEventListener('change', apply); else mq.addListener(apply);
+  }
+
+  // Customer intelligence concept: choosing an objection shows its evidence and recommendations (synthetic data).
+  var intel = document.querySelector('[data-intel]');
+  if (intel) {
+    var OBJ = [
+      {
+        ev: [['Sales call 14, 06:12', '“I love the method. I’m just ', 'not sure I’m far enough along', ' for this yet.”'],
+             ['Sales call 22, 11:40', '“Most people in the cohort seem to ', 'have full practices already', '.”'],
+             ['Message after “Why small groups change faster”', '“Would this work if I ', 'only see a few clients a week', '?”']],
+        pattern: 'Raised mostly by people in their first year of practice, before price comes up.',
+        acts: [['Content topic', 'Who the spring cohort is for, and who should wait. Opening line: “If you see fewer than five clients a week, watch this first.”'],
+               ['Qualifying question', 'Ask how many clients they see each week. Below your threshold, the assistant offers the starter guide instead of a call.'],
+               ['Offer recommendation', 'State the cohort’s entry criteria on your sales page, with a starter option for people who aren’t ready yet.'],
+               ['Assistant answer', 'Approve a reply to “Is this right for me?” that uses the cohort’s real entry criteria.']],
+        opp: 'If two more of these 11 calls enroll, that would add $8,000 at a $4,000 program.'
+      },
+      {
+        ev: [['Sales call 9, 18:05', '“Between clients and my kids, I ', 'can’t see where the hours come from', '.”'],
+             ['Sales call 17, 09:31', '“What does ', 'a normal week in the program', ' actually look like?”'],
+             ['Message after “The 90-day rule I teach”', '“', 'How many hours a week', ' is it?”']],
+        pattern: 'Comes up after the curriculum is covered, before anyone describes a real week in the program.',
+        acts: [['Content topic', 'A week inside the cohort, hour by hour. Opening line: “Here’s what three hours a week actually looks like.”'],
+               ['Qualifying question', 'Ask how many hours a week they can give the program, and note the answer for the call.'],
+               ['Offer recommendation', 'Show the weekly time commitment next to the price, so time is settled before the call.'],
+               ['Assistant answer', 'Approve an answer to “How much time does it take?” with the real weekly commitment.']],
+        opp: 'If two of these eight calls enroll after seeing the schedule, that would add $8,000 at a $4,000 program.'
+      },
+      {
+        ev: [['Sales call 11, 24:50', '“My husband handles our budget, so I’d ', 'want him on the next call', '.”'],
+             ['Sales call 19, 21:15', '“Can you send me ', 'something I can show her', ' tonight?”'],
+             ['Message before booking', '“', 'Can my partner join', ' the call?”']],
+        pattern: 'Shared financial decisions. Most asked for something they could pass on at home.',
+        acts: [['Content topic', 'How to talk through a program investment at home. Opening line: “What I’d tell your partner about this program.”'],
+               ['Qualifying question', 'Ask whether anyone else is part of the decision, and invite them to the call.'],
+               ['Offer recommendation', 'Give partners a one-page summary of outcomes, schedule, investment and policies, sent with every booking.'],
+               ['Assistant answer', 'Approve a reply to “Can my partner join?” that welcomes them onto the call.']],
+        opp: 'If one more of these calls enrolls each month with the partner present, that would add $4,000 a month at a $4,000 program.'
+      },
+      {
+        ev: [['Sales call 6, 14:22', '“I’ve bought two courses and ', 'finished neither', '.”'],
+             ['Sales call 21, 07:48', '“How is this ', 'different from the certification', ' I already did?”'],
+             ['Message after “What a real breakthrough looks like”', '“Do people ', 'actually finish this', '?”']],
+        pattern: 'Past courses without live support. They ask about finishing more than about content.',
+        acts: [['Content topic', 'What support looks like when week three gets hard. Opening line: “Here’s what happens if you fall behind in the cohort.”'],
+               ['Qualifying question', 'Ask what got in the way last time, and note it for the call.'],
+               ['Offer recommendation', 'Put live support at the center of the offer, including what happens when someone falls behind.'],
+               ['Assistant answer', 'Approve a reply that describes live support and how people finish.']],
+        opp: 'One more enrollment a month from this group would add $4,000 a month at a $4,000 program.'
+      }
+    ];
+    var objButtons = [].slice.call(intel.querySelectorAll('[data-obj]'));
+    var evBox = intel.querySelector('[data-ev]');
+    var patternBox = intel.querySelector('[data-pattern]');
+    var actsBox = intel.querySelector('[data-acts]');
+    var oppBox = intel.querySelector('[data-opp]');
+    var make = function (tag, cls, text) {
+      var n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text != null) n.textContent = text;
+      return n;
+    };
+    var showObjection = function (i) {
+      var o = OBJ[i];
+      objButtons.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
+      evBox.textContent = '';
+      o.ev.forEach(function (e) {
+        var q = make('div', 'ip-quote');
+        q.appendChild(make('p', 'ip-src', e[0]));
+        var p = make('p');
+        p.appendChild(document.createTextNode(e[1]));
+        p.appendChild(make('mark', null, e[2]));
+        p.appendChild(document.createTextNode(e[3]));
+        q.appendChild(p);
+        evBox.appendChild(q);
+      });
+      patternBox.textContent = o.pattern;
+      actsBox.textContent = '';
+      o.acts.forEach(function (a) {
+        var li = make('li');
+        li.appendChild(make('p', 'ip-act-k', a[0]));
+        li.appendChild(make('p', null, a[1]));
+        actsBox.appendChild(li);
+      });
+      oppBox.textContent = o.opp;
+    };
+    objButtons.forEach(function (b, i) { b.addEventListener('click', function () { showObjection(i); }); });
+  }
+
+  // How we work: one step open at a time. Without this script every step stays open.
+  var journey = document.querySelector('[data-journey]');
+  if (journey) {
+    var steps = [].slice.call(journey.querySelectorAll('.step'));
+    var openStep = function (i) {
+      steps.forEach(function (s, k) {
+        s.classList.toggle('is-active', k === i);
+        s.querySelector('.step-btn').setAttribute('aria-expanded', k === i ? 'true' : 'false');
+      });
+    };
+    steps.forEach(function (s, i) { s.querySelector('.step-btn').addEventListener('click', function () { openStep(i); }); });
+    openStep(0);
+    journey.classList.add('is-ready');
   }
 })();
 </script>

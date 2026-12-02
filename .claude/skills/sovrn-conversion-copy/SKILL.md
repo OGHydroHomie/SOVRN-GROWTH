@@ -11,12 +11,26 @@ Copy on sovrngrowth.com has one job: make an established founder understand, wit
 
 The founder of a creator-led education business: a coach, educator or entrepreneur with a proven premium program, an audience that already comments and messages, and a calendar full of clients. They have heard every agency pitch. They skim, look for the catch and decide quickly whether we understand their world.
 
+## What we sell
+
+Three services, delivered together as the Enrollment Engine:
+
+1. **Customer Intelligence.** Evidence-backed analysis of what buyers want, the objections that stop them and where enrollments slip. Delivered today as a written brief and monthly recommendations, not as a live platform.
+2. **Intelligent Enrollment.** Customized Instagram conversations in the founder's voice: qualification, booking and a handoff to their team when a person should step in.
+3. **Conversion Optimization.** Continuous improvements drawn from that evidence, including content direction and offer recommendations.
+
+Scope rules for copy:
+
+- No weekly video promise. Video editing is a separate project, scoped on request. When it comes up, say "Video editing is scoped separately."
+- Show Customer Intelligence only as a labelled concept ("Concept", "Synthetic data") until the founder approves a live version, and say how it is delivered today.
+- Prices stay off the public page. They live in the commercial terms and on calls.
+
 ## The order of a page, and of every section
 
 1. **Recognition.** Their situation, in a moment they would recognize: the comment under Tuesday's video that never got a reply, the messages read at the end of a teaching day.
 2. **Transformation.** What their business and their week look like when this works: more of the right clients, more time for the work only they can do.
 3. **Mechanism.** What we do, named plainly.
-4. **Demonstration.** Show it working (the simulated demos, the video carousel, the journey) before claiming it works.
+4. **Demonstration.** Show it working (the simulated demos, the intelligence concept, the journey) before claiming it works.
 5. **Commitments.** What is promised, in writing, with timelines, taken from the claims register.
 6. **Next action.** One clear step: Book a private walkthrough.
 
@@ -86,7 +100,7 @@ Take the principle, never the wording.
 
 - `references/claims-register.md` is the source of truth for promises. If a sentence promises something that isn't in it, cut the sentence or get founder approval and add the promise to the register first.
 - Never promise revenue, enrollments, views, followers or a return on investment.
-- Simulated interfaces carry "Simulated". Example figures carry "Illustrative figures". Proposed capabilities carry "In development" and "Synthetic data".
+- Simulated interfaces carry "Simulated". Example figures carry "Illustrative figures". Concepts carry "Concept" and "Synthetic data", plus one line on how the service is delivered today.
 - No fabricated testimonials, client logos, results, revenue figures or scarcity. No generated person is ever presented as a real person or a real client.
 - Partner criteria stay qualitative in public. Numeric thresholds stay internal.
 - Prices stay off the public page.
@@ -108,11 +122,14 @@ Take the principle, never the wording.
 - Before: "Between the two sit small steps: replying, answering questions, qualifying, sending the application, finding a time, sending reminders. Run by hand on top of serving clients, they're where interested people drift away."
 - After: "They watch your videos, comment and ask how to work with you. The replies, questions and reminders in between are easy to miss when your days belong to clients."
 
-- Before: "Record one 30-minute session a week, or send an hour of video you already have. Within five business days you get six vertical videos for approval, each with captions, an on-screen hook and your keyword call to action."
-- After: "One 30-minute recorded conversation with us each week becomes six finished videos, ready for your approval within five business days." The detail moves into a disclosure.
+- Before: "We build and manage enrollment systems for established coaches, educators and entrepreneurs — connecting your content, audience conversations and qualified sales calls."
+- After: "We help established coaches, educators and entrepreneurs understand their buyers, turn Instagram conversations into qualified sales calls and keep improving what converts." The three services, in the reader's words.
+
+- Before: "Record one 30-minute session a week, or send an hour of video you already have. Within five business days, six vertical videos arrive for your approval."
+- After: "We recommend what to post next: the questions to answer on camera, the opening lines to test and the moments from your recordings worth sharing, all drawn from what buyers actually ask." Release 1 removed the weekly video commitment, so the promise shrank to match what we deliver.
 
 ## References
 
 - `references/claims-register.md`: approved promises, each tied to a section of the client agreement, plus what is excluded and what still needs founder approval.
 - Studied for principles: creator-business transcripts supplied between Nov 29 and Dec 1 2026 (content-team hiring order, Trial Reels, interest media, monthly goal planning, a founder story, agency team structure, an operator business model).
-- Inara website reference: not yet received. Add its principles under "Principles borrowed" when it arrives.
+- Founder-supplied reference: Ainara Almeida (@ainara_almeida), founder of Flowstate Collective. Not Inro, the Instagram messaging tool. Her site and posts haven't been reviewed yet: add the principles you take from them under "Principles borrowed", never her wording.
