@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SOVRN Growth | Built for founders. Engineered for growth.</title>
-<meta name="description" content="SOVRN Growth helps established coaches, educators and entrepreneurs understand their buyers, turn Instagram conversations into qualified sales calls and keep improving what converts.">
+<meta name="description" content="Generate more business from the audience you’ve already earned. SOVRN Growth works with founders of premium coaching, certification and education businesses.">
 <link rel="canonical" href="https://www.sovrngrowth.com/">
 <meta name="theme-color" content="#F5F3EE">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.sovrngrowth.com/">
 <meta property="og:title" content="Built for founders. Engineered for growth.">
-<meta property="og:description" content="Customer intelligence, Instagram enrollment and conversion optimization for established coaches, educators and entrepreneurs. Founder-led.">
+<meta property="og:description" content="Generate more business from the audience you’ve already earned. For founders of premium coaching, certification and education businesses.">
 <meta property="og:image" content="https://www.sovrngrowth.com/img/og-founders.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -70,7 +70,7 @@ svg{display:block}
 .h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,60px);line-height:1.04;letter-spacing:-.014em;color:var(--obsidian)}
 .on-dark .h2{color:var(--ivory)}
 .h2,.hero h1 span{text-wrap:balance}
-.lede,.opp-text p,.engine-sub,.services p,.stage-h,.stage-p,.intel-sub,.how-sub,.step-d p,.journey-note,.founder-quote p,.invite-main p{text-wrap:pretty}
+.standfirst,.lede,.opp-text p,.engine-sub,.services p,.stage-h,.stage-p,.intel-sub,.how-sub,.step-d p,.journey-note,.founder-quote p,.invite-main p{text-wrap:pretty}
 
 /* Hero: editorial split. The headline sizes to its column so each line stays whole. */
 .hero{--pt:clamp(48px,6.2vw,92px);--pb:clamp(56px,6vw,88px);position:relative;padding:var(--pt) 0 var(--pb)}
@@ -78,6 +78,8 @@ svg{display:block}
 .hero-copy{container-type:inline-size;display:flex;flex-direction:column;gap:30px;min-width:0;padding-top:clamp(0px,calc(50svh - 340px),130px)}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,10.3cqi,84px);line-height:1;letter-spacing:-.018em;color:var(--obsidian)}
 .hero h1 span{display:block}
+.intro{display:flex;flex-direction:column;gap:14px}
+.standfirst{max-width:17em;font-family:var(--serif);font-weight:400;font-size:clamp(23px,2vw,29px);line-height:1.24;letter-spacing:-.004em;color:var(--obsidian)}
 .lede{max-width:34em;font-size:clamp(17px,1.3vw,19px);line-height:1.6;color:var(--charcoal)}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
 .promise{font-family:var(--serif);font-weight:400;font-size:clamp(21px,1.8vw,26px);line-height:1.28;letter-spacing:-.004em;color:var(--obsidian)}
@@ -151,6 +153,7 @@ svg{display:block}
 .services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,3vw,48px);margin-top:clamp(40px,4vw,56px)}
 .services li{display:flex;flex-direction:column;gap:10px;padding-top:18px;border-top:1px solid #3a3936}
 .services h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,1.9vw,27px);line-height:1.15;color:var(--ivory)}
+.svc-n{display:block;margin-bottom:12px;font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.04em;font-variant-numeric:tabular-nums;color:var(--muted-dark)}
 .services p{font-size:15.5px;line-height:1.58;color:var(--ivory-dim)}
 .engine-body{margin-top:clamp(48px,6vw,88px)}
 .engine-pin{display:none}
@@ -406,6 +409,8 @@ svg{display:block}
 .criteria dt{font-family:var(--serif);font-size:24px;line-height:1.2;color:var(--obsidian)}
 .criteria dd{font-size:17px;line-height:1.6;color:var(--charcoal)}
 .partners-cta{font-size:17px;line-height:1.6;color:var(--charcoal)}
+.fit-not{max-width:60ch;margin-top:-24px;font-size:15px;line-height:1.6;color:var(--stone-ink)}
+.nb{white-space:nowrap}
 
 /* Founder */
 .founder{background:var(--obsidian);color:var(--ivory);padding:clamp(96px,11vw,168px) 0}
@@ -547,7 +552,10 @@ svg{display:block}
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 id="h-hero"><span>Built for founders.</span><span>Engineered for growth.</span></h1>
-      <p class="lede">We help established coaches, educators and entrepreneurs understand their buyers, turn Instagram conversations into qualified sales calls and keep improving what converts.</p>
+      <div class="intro">
+        <p class="standfirst">Generate more business from the audience you’ve already earned.</p>
+        <p class="lede">For established founders of premium coaching, certification and education businesses.</p>
+      </div>
       <div class="cta-row">
         <a class="btn btn-lg" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1" target="_blank" rel="noopener">Book a private walkthrough</a>
         <a class="text-link" href="#engine">See how it works</a>
@@ -618,12 +626,12 @@ svg{display:block}
       <p class="rail">The Engine</p>
       <div>
         <h2 id="h-engine" class="h2">From the first impression to the first conversation.</h2>
-        <p class="engine-sub">The Enrollment Engine brings three services together, built and managed for you and measured in booked calls.</p>
-        <ul class="services">
-          <li><h3>Customer Intelligence</h3><p>Evidence from your sales calls, messages and comments: what your best buyers want, what stops the rest and where enrollments slip.</p></li>
-          <li><h3>Intelligent Enrollment</h3><p>Instagram conversations in your voice, with your qualifying questions, booking onto your calendar and a handoff to your team when a person should step in.</p></li>
-          <li><h3>Conversion Optimization</h3><p>Continuous improvements drawn from that evidence: content direction, sharper qualification and recommendations for your offer.</p></li>
-        </ul>
+        <p class="engine-sub">Three steps, built and managed for you, so more of the attention you’ve earned becomes qualified conversations.</p>
+        <ol class="services">
+          <li><h3><span class="svc-n" aria-hidden="true">01</span>Understand your buyers.</h3><p>Discover what your best customers want, what stops others from purchasing and where your enrollment process could improve.</p></li>
+          <li><h3><span class="svc-n" aria-hidden="true">02</span>Turn interest into opportunity.</h3><p>Implement an intelligent enrollment assistant that answers questions, qualifies prospects and connects appropriate buyers with your team.</p></li>
+          <li><h3><span class="svc-n" aria-hidden="true">03</span>Improve what converts.</h3><p>Learn from real conversations and sales outcomes. Refine messaging, qualification and content direction based on evidence.</p></li>
+        </ol>
       </div>
     </div>
     <div class="engine-body">
@@ -830,7 +838,7 @@ svg{display:block}
       <div>
         <p class="concept"><span>Concept</span><span>Synthetic data</span></p>
         <h2 id="h-intel" class="h2">Every conversation teaches the next one.</h2>
-        <p class="intel-sub">We turn your sales calls, messages and comments into evidence: what your best buyers want, what stops the rest and what to change next.</p>
+        <p class="intel-sub">Know what your best buyers want, what stops the rest and what to change next, drawn from your own sales calls, messages and comments.</p>
       </div>
     </div>
     <div class="ip" data-intel>
@@ -918,9 +926,9 @@ svg{display:block}
             </div>
           </li>
           <li class="step">
-            <button class="step-btn" type="button" id="step-b4" aria-expanded="true" aria-controls="step-d4"><span class="step-n" aria-hidden="true">4</span><span class="step-t">Refine</span><span class="step-when">Every week, with a monthly review</span></button>
+            <button class="step-btn" type="button" id="step-b4" aria-expanded="true" aria-controls="step-d4"><span class="step-n" aria-hidden="true">4</span><span class="step-t">Refine</span><span class="step-when">Every week</span></button>
             <div class="step-d" id="step-d4" role="region" aria-labelledby="step-b4">
-              <div><p class="step-k">What happens</p><p>Each week we measure what happened, from comments to booked calls, and adjust scripts and qualification. Each month we review the evidence with you.</p></div>
+              <div><p class="step-k">What happens</p><p>Each week we measure what happened, from comments to booked calls, and adjust scripts and qualification. Each month we review the evidence with you. On a 90-day partnership, that review happens in a private 30-minute session with Elijah most weeks.</p></div>
               <div><p class="step-k">You receive</p><p class="step-get">A Monday scoreboard, script changes within two business days and a monthly review with recommendations.</p></div>
               <div><p class="step-k">Your part</p><p>Take the calls, reply to handed-off conversations within one business day and share call outcomes each Friday.</p></div>
             </div>
@@ -934,16 +942,17 @@ svg{display:block}
 
 <section class="partners" id="partners" aria-labelledby="h-partners">
   <div class="wrap rail-row">
-    <p class="rail">Who we partner with</p>
+    <p class="rail">Who we work with</p>
     <div class="partners-main">
-      <h2 id="h-partners" class="h2">For founders with something worth scaling.</h2>
+      <h2 id="h-partners" class="h2">For <span class="nb">purpose-led</span> founders with something worth scaling.</h2>
       <dl class="criteria">
-        <div><dt>A proven premium offer</dt><dd>A program, certification or mastermind that clients already buy.</dd></div>
+        <div><dt>A proven premium offer</dt><dd>Coaching, a group program, a certification or a mastermind that clients already buy.</dd></div>
         <div><dt>Existing audience demand</dt><dd>People already comment, message and ask how to work with you.</dd></div>
         <div><dt>Capacity for new clients</dt><dd>Room on your calendar for sales calls, and room in your program for more clients.</dd></div>
-        <div><dt>Existing content</dt><dd>Regular posts or recordings that already bring comments and messages.</dd></div>
+        <div><dt>Values we share</dt><dd>You care about impact, freedom, integrity and exceptional service as much as growth.</dd></div>
       </dl>
       <p class="partners-cta">If that’s you, <a class="text-link" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1" target="_blank" rel="noopener">book a private walkthrough</a>.</p>
+      <p class="fit-not">Not the right fit yet if you’re still validating your offer, or if you’re looking for paid ads, a new funnel or video editing.</p>
     </div>
   </div>
 </section>
@@ -971,7 +980,7 @@ svg{display:block}
     <p class="rail">Walkthrough</p>
     <div class="invite-main">
       <h2 id="h-invite" class="h2">Let’s build the next chapter of your business.</h2>
-      <p>A private 30-minute walkthrough with Elijah on Google Meet. Bring the program you want to fill next, and we’ll look at how buyers find you today, where conversations stall and where the Engine fits.</p>
+      <p>A private 30-minute walkthrough with Elijah on Google Meet. Bring the program you want to fill next, and we’ll look at how buyers find you today, where conversations stall and where the Engine fits. If it isn’t a fit, we’ll say so, and you’ll still leave knowing where your enrollment process stands.</p>
       <a class="btn btn-lg" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1" target="_blank" rel="noopener">Book a private walkthrough</a>
     </div>
   </div>

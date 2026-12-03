@@ -150,6 +150,24 @@ for (const page of ['index.html', 'privacy/index.html', 'terms/index.html']) {
     `verify-build: ${page} must name Lux Eterna LLC`
   );
 }
+// Final positioning: the central message, the three mechanisms and a clear "who we work with". No public guarantee.
+for (const line of [
+  'Generate more business from the audience you’ve already earned.',
+  'Understand your buyers.',
+  'Turn interest into opportunity.',
+  'Improve what converts.',
+  'Who we work with',
+]) {
+  assert.ok(coachesHome.includes(line), `verify-build: home is missing "${line}"`);
+}
+assert.ok(!/guarantee/i.test(coachesHome), 'verify-build: home must not mention a guarantee (the qualified-call guarantee is deferred; go-live terms live in the agreement)');
+// Privacy discloses the Instagram assistant, sales-call transcripts and AI tools, with the no-training check and 30-day deletion.
+{
+  const privacy = readFileSync(new URL('../dist/privacy/index.html', import.meta.url), 'utf8');
+  for (const line of ['<h2>Instagram messages</h2>', '<h2>Sales-call transcripts</h2>', '<h2>AI tools</h2>', 'keep that content out of model training', 'within 30 days after our work with that business ends', 'Reply STOP to opt out']) {
+    assert.ok(privacy.includes(line), `verify-build: privacy is missing "${line}"`);
+  }
+}
 // The legal pages serve every service line, so they describe SOVRN Growth generally and keep the health-data protections.
 for (const page of ['privacy/index.html', 'terms/index.html']) {
   const text = readFileSync(new URL(`../dist/${page}`, import.meta.url), 'utf8');
