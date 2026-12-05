@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oriel: a masterclass funnel demonstration | SOVRN Growth</title>
+<meta name="description" content="A complete masterclass funnel for Oriel, a fictional brand built by SOVRN Growth with synthetic data: registration, reminder, slides, application, booking and the numbers behind them.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.sovrngrowth.com/demo/oriel/">
+<meta name="theme-color" content="#F5F5EE">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sovrngrowth.com/demo/oriel/">
+<meta property="og:title" content="Oriel: a masterclass funnel demonstration">
+<meta property="og:description" content="A complete masterclass funnel for Oriel, a fictional brand built by SOVRN Growth with synthetic data: registration, reminder, slides, application, booking and the numbers behind them.">
+<meta property="og:image" content="https://www.sovrngrowth.com/img/og-multiplied.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.sovrngrowth.com/img/og-multiplied.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23173A4B'/%3E%3Cpath d='M20 40c2 4 6 6 12 6 7 0 11-3 11-8 0-11-22-7-22-17 0-5 4-8 10-8 5 0 8 2 10 5' fill='none' stroke='%23F5F5EE' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-latin-500-normal.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-latin-500-italic.woff2) format("woff2");font-weight:500 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(/fonts/hanken-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(/fonts/hanken-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(/fonts/hanken-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Libre Caslon Display";src:url(/fonts/libre-caslon-display-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+/* VOICE occasion: a premium client funnel, shown inside a calm SOVRN Growth demo console
+   IDEA the real masterclass funnel a coaching brand runs, page by page, with its tracking visible
+   PICTURE each step at full size: registration, confirmation, email, deck, application, booking, numbers
+   COLOUR console ivory #F5F5EE and ocean #173A4B; Oriel plum #55214D, blush #F8F0EC, peach #F2B8A2
+   TYPE console Schibsted Grotesk + Libre Caslon Display; Oriel Bodoni Moda + Hanken Grotesk
+   LAYOUT sticky console with the seven steps; each step fills the page; method notes open above a step */
+:root{color-scheme:light;--ivory:#F5F5EE;--ocean:#173A4B;--ink2:#3C5561;--hair:#E3DFD3;--azure:#2679BB;--plum:#55214D;--plumink:#2A1328;--blush:#F8F0EC;--peach:#F2B8A2;--muted:#6E5B6B;--line:#EADDD7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ocean);font:16px/1.55 'Schibsted Grotesk',system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--ivory);z-index:30}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--azure);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.console{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--ivory);border-bottom:1px solid var(--hair);padding:10px max(4vw,16px,env(safe-area-inset-right,0px)) 0 max(4vw,16px,env(safe-area-inset-left,0px))}
+.c-top{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.c-brand{font:400 21px/1 'Libre Caslon Display',Georgia,serif;letter-spacing:.04em;white-space:nowrap;color:var(--ocean);text-decoration:none}
+.pill{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:999px;background:var(--ocean);color:var(--ivory);font-size:12px;font-weight:600;white-space:nowrap}
+.c-note{flex:1 1 300px;font-size:13.5px;color:var(--ink2)}
+.c-actions{display:flex;gap:8px;margin-left:auto}
+.sm{display:none}
+.c-btn{height:44px;padding:0 14px;border:1px solid #C3CACB;background:#fff;border-radius:2px;color:var(--ocean);font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
+.c-btn[aria-pressed=true]{background:var(--ocean);border-color:var(--ocean);color:var(--ivory)}
+.steps-row{display:flex;align-items:center;gap:12px}
+.steps{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
+.steps button{flex:none;display:flex;align-items:center;gap:8px;height:46px;padding:0 10px;border:0;border-bottom:2px solid transparent;background:none;color:var(--ink2);font-size:14px;cursor:pointer;white-space:nowrap}
+.steps button[aria-current=step]{color:var(--ocean);border-bottom-color:var(--ocean);font-weight:600}
+.steps .n{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:1px solid #9FB0B6;font-size:12px}
+.steps .done .n{background:var(--ocean);border-color:var(--ocean);color:var(--ivory)}
+.progress{flex:none;font-size:13px;color:var(--ink2);white-space:nowrap}
+.method{display:none;background:var(--ocean);color:#E9F0F2;padding:16px max(4vw,16px);font-size:15px;line-height:1.55}
+.show-method .method{display:block}
+.method b{color:#fff;font-weight:600}
+.method .wrap{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.method-label{flex:none;font-size:12px;font-weight:600;color:#8AC7D8}
+/* Simulated behaviour is labelled in the console's own voice, so it never reads as part of Oriel */
+.sim{display:flex;gap:10px;align-items:baseline;margin:14px 0 0;padding:10px 12px;border-radius:4px;background:#EAF1F3;color:var(--ocean);font:400 13.5px/1.45 'Schibsted Grotesk',system-ui,sans-serif;text-align:left}
+.sim b{flex:none;display:inline-flex;align-items:center;height:20px;padding:0 8px;border-radius:999px;background:var(--ocean);color:var(--ivory);font-size:11.5px;font-weight:600;line-height:1}
+.sim-band{max-width:960px;margin:0 auto 14px}
+.oriel{background:#fff;color:var(--plumink);font-family:'Hanken Grotesk',system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
+.o-head{border-bottom:1px solid var(--line);background:#fff}
+.o-head .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.o-mark{font:italic 500 30px/1 'Bodoni Moda',Georgia,serif;color:var(--plum);letter-spacing:-.01em}
+.o-tag{font-size:12.5px;color:var(--muted)}
+.disp{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.04;margin:0;text-wrap:balance}
+p,li{text-wrap:pretty}
+@media(min-width:861px){.grid2>form.card{position:sticky;top:120px}}
+.o-foot{border-top:1px solid var(--line);padding-block:22px;font-size:13px;color:var(--muted);background:#fff}
+.band{padding-block:clamp(36px,6vw,80px)}
+.plum{background:var(--plum);color:#fff}
+.blush{background:var(--blush)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:start}
+.kicker{margin:0 0 14px;font-size:15px;color:var(--peach);font-weight:600}
+.lead{font-size:19px;line-height:1.6;margin:22px 0 0;max-width:34em}
+.date{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:16px}
+.date span{white-space:nowrap}
+.card{background:#fff;color:var(--plumink);border-radius:6px;padding:clamp(22px,3vw,34px);box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.field{display:flex;flex-direction:column;gap:6px;margin-top:16px}
+.field label,.legend{font-size:14.5px;font-weight:600}
+.field input,.field select,.field textarea{height:48px;padding:0 14px;border:1px solid #CDBDB6;border-radius:4px;background:#fff;font-size:16px}
+.field textarea{height:auto;min-height:92px;padding:12px 14px;resize:vertical}
+.hint{font-size:13.5px;color:var(--muted)}
+.err{font-size:13.5px;color:#A0262E;min-height:0}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14.5px}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--plum)}
+.o-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:3px;background:var(--plum);color:#fff;font-size:16px;font-weight:600;cursor:pointer;text-decoration:none}
+.o-btn.light{background:#fff;color:var(--plum)}
+.o-btn.ghost{background:transparent;color:var(--plum);border:1px solid var(--plum)}
+.o-btn[disabled]{opacity:.45;cursor:not-allowed}
+.full{width:100%}
+.link-btn{border:0;background:none;padding:6px 0;color:var(--muted);font-size:14px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.learn{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0}
+.learn li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.22)}
+.learn .num{font:italic 500 30px/1 'Bodoni Moda',Georgia,serif;color:var(--peach)}
+.learn b{display:block;font-size:17px;font-weight:600}
+.learn span{font-size:15.5px;color:#F1E4EC}
+.host{display:grid;grid-template-columns:88px minmax(0,1fr);gap:20px;align-items:center}
+.mono{width:88px;height:88px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;font:italic 500 34px/1 'Bodoni Moda',Georgia,serif;color:var(--plum)}
+.ok{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--peach);color:var(--plum)}
+.cal{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cal button{min-height:44px;padding:0 16px;border:1px solid #CDBDB6;border-radius:3px;background:#fff;color:var(--plumink);font-size:15px;cursor:pointer}
+.cal button.added{background:var(--blush);border-color:var(--plum)}
+.next{list-style:none;padding:0;margin:20px 0 0}
+.next li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.next li b{font-weight:600}
+.mail{max-width:960px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.mail-meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:18px 22px;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+.mail-meta b{color:var(--plumink);font-weight:600}
+.mail-body{max-width:600px;margin:0 auto;padding:clamp(22px,4vw,40px) 20px;font-size:16.5px;line-height:1.65}
+.mail-body p{margin:0 0 16px}
+.mail-foot{max-width:600px;margin:0 auto;padding:0 20px 28px;font-size:12.5px;color:var(--muted)}
+.deck-shell{max-width:1180px;margin:0 auto}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:6px;outline-offset:4px}
+.deck>.slot{flex:0 0 100%;scroll-snap-align:start;container-type:inline-size}
+.slide{aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:space-between;padding:5.5cqi 6cqi;overflow:hidden}
+.s-plum{background:var(--plum);color:#fff}
+.s-light{background:var(--blush);color:var(--plumink)}
+.s-top{display:flex;justify-content:space-between;font-size:1.7cqi;opacity:.85}
+.s-h{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.04;font-size:5.6cqi;margin:0;max-width:22ch;text-wrap:balance}
+.s-h.xl{font-size:7.2cqi;max-width:16ch}
+.s-sub{font-size:2.2cqi;line-height:1.45;margin:2cqi 0 0;max-width:46ch}
+.s-small{font-size:1.75cqi;opacity:.85}
+.s-label{font-size:1.8cqi;font-weight:600;color:var(--peach);margin:0 0 1.6cqi}
+.s-light .s-label{color:var(--plum)}
+.s-row{display:flex;gap:3cqi;align-items:stretch}
+.s-row>div{flex:1;border-top:.25cqi solid currentColor;padding-top:1.6cqi;font-size:2cqi;line-height:1.35}
+.s-row b{display:block;font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-weight:500;font-size:3cqi;margin-bottom:.6cqi}
+.bar90{display:flex;height:6cqi;border-radius:.6cqi;overflow:hidden;font-size:1.8cqi;font-weight:600}
+.bar90>span{display:flex;align-items:center;padding-left:1.4cqi}
+.rests{display:flex;align-items:center;gap:0;font-size:1.8cqi}
+.rests .talk{flex:1;height:.5cqi;background:currentColor;opacity:.35}
+.rests .rest{flex:none;display:flex;flex-direction:column;align-items:center;gap:1cqi;padding:0 1.4cqi;text-align:center;max-width:15cqi}
+.rests .dot{width:4cqi;height:4cqi;border-radius:50%;border:.35cqi solid var(--plum)}
+.stack3{display:flex;flex-direction:column;gap:1.2cqi;font-size:2.2cqi}
+.stack3>div{display:flex;gap:2cqi;align-items:baseline;padding:1.4cqi 2cqi;background:#fff;color:var(--plumink);border-radius:.6cqi}
+.stack3 b{font:italic 500 3cqi/1 'Bodoni Moda',Georgia,serif;color:var(--plum)}
+.offer{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:4cqi;align-items:end}
+.offer ul{margin:0;padding:0;list-style:none;font-size:2cqi;line-height:1.4}
+.offer li{padding:1cqi 0;border-top:.2cqi solid var(--line)}
+.price{font:500 3.4cqi/1.1 'Bodoni Moda',Georgia,serif}
+.s-cta{display:inline-flex;align-items:center;justify-content:center;margin-top:2cqi;padding:1.6cqi 2.6cqi;border:0;border-radius:.5cqi;background:var(--plum);color:#fff;font-size:2cqi;font-weight:600;cursor:pointer}
+@container (max-width:560px){.slide{aspect-ratio:4/5;overflow:visible;padding:7cqi;gap:5cqi}.s-h{font-size:8.6cqi}.s-h.xl{font-size:10cqi}.s-sub{font-size:4.2cqi}.s-small,.s-top{font-size:3.4cqi}.s-label{font-size:3.6cqi}.s-row{flex-direction:column;gap:3cqi}.s-row>div{font-size:4cqi;padding-top:2cqi}.s-row b{font-size:5cqi}.bar90{flex-direction:column;height:auto;font-size:3.6cqi}.bar90>span{padding:2.4cqi}.rests{flex-direction:column;align-items:flex-start;gap:3cqi;font-size:3.8cqi}.rests .talk{display:none}.rests .rest{flex-direction:row;max-width:none;text-align:left;gap:3cqi;padding:0}.rests .dot{width:6cqi;height:6cqi}.stack3{font-size:4cqi;gap:2cqi}.stack3>div{padding:2.6cqi 3cqi}.stack3 b{font-size:5.4cqi}.offer{gap:4cqi}.offer ul{font-size:3.8cqi}.offer li{padding:2cqi 0}.price{font-size:7cqi}.s-cta{font-size:4cqi;padding:3cqi 4cqi;margin-top:3cqi}}
+.deck-ctl{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap}
+.deck-ctl .nav{display:flex;gap:8px}
+.deck-ctl button{min-width:44px;height:44px;padding:0 16px;border:1px solid #CDBDB6;border-radius:3px;background:#fff;color:var(--plumink);cursor:pointer}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap}
+.thumbs button{width:30px;height:30px;padding:0;border:1px solid #CDBDB6;border-radius:50%;background:#fff;font-size:12.5px;color:var(--plumink);cursor:pointer}
+.thumbs button[aria-current=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.note{margin-top:14px;padding:14px 16px;background:var(--ocean);color:#E9F0F2;border-radius:4px;font-size:15px;display:none}
+.show-method .note{display:block}
+.radios{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.radios label{display:flex;gap:10px;align-items:center;min-height:44px;padding:0 14px;border:1px solid #CDBDB6;border-radius:4px;font-size:15.5px;cursor:pointer}
+.radios input{accent-color:var(--plum);width:18px;height:18px}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.slots h3{margin:0 0 10px;font-size:15px;font-weight:600}
+.slots button{display:block;width:100%;min-height:48px;margin-bottom:8px;border:1px solid #CDBDB6;border-radius:4px;background:#fff;color:var(--plumink);font-size:15.5px;cursor:pointer}
+.slots button[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.dash{background:var(--ivory);color:var(--ocean)}
+.dash h2{font:400 clamp(30px,4vw,44px)/1.08 'Libre Caslon Display',Georgia,serif;margin:0;letter-spacing:-.01em}
+.dash h3{font:400 24px/1.2 'Libre Caslon Display',Georgia,serif;margin:0}
+.syn{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:var(--ink2)}
+.syn::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--azure)}
+.panel{background:#fff;border:1px solid var(--hair);border-radius:4px;padding:clamp(18px,2.5vw,28px)}
+.d-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;margin-top:20px}
+.d-grid:first-of-type{margin-top:28px}
+.cap{margin:12px 0 0;font-size:13.5px;line-height:1.5;color:var(--ink2)}
+.funnel{list-style:none;margin:16px 0 0;padding:0}
+.funnel li{display:grid;grid-template-columns:132px minmax(0,1fr) 64px 58px;gap:10px;align-items:center;padding:7px 0;font-size:14.5px}
+.funnel .track{height:22px;background:#EEF1EF;border-radius:2px;overflow:hidden}
+.funnel .fill{display:block;height:100%;background:var(--ocean)}
+.funnel li:last-child .fill{background:var(--azure)}
+.funnel .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.funnel .r{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink2);font-size:13.5px}
+.pl{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px}
+.pl td{padding:9px 0;border-top:1px solid var(--hair);vertical-align:top}
+.pl td:last-child{text-align:right;white-space:nowrap;padding-left:14px}
+.pl .sub{display:block;margin-top:2px;font-size:13px;line-height:1.45;color:var(--ink2)}
+.pl tr.tot td{border-top:1px solid var(--ocean);font-weight:600}
+.pl tr.tot td:last-child{font:400 28px/1.1 'Libre Caslon Display',Georgia,serif}
+.pl tr.ahead td{color:var(--ink2)}
+.pl tr.gap td{padding-top:18px;border-top:0;font-size:12.5px;font-weight:600;color:var(--ink2);text-align:left}
+.be{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:12px}
+.be .big{font:400 52px/1 'Libre Caslon Display',Georgia,serif}
+.scroll{overflow-x:auto}
+.plan{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:14px}
+.plan th{text-align:left;font-weight:600;padding:10px 10px 10px 0;border-bottom:1px solid var(--ocean);white-space:nowrap}
+.plan td{padding:10px 10px 10px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+.plan code{font:500 13.5px/1.3 ui-monospace,Menlo,monospace;color:var(--ocean);overflow-wrap:anywhere}
+.journey{list-style:none;margin:14px 0 0;padding:0}
+.journey li{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--hair);font-size:14.5px}
+.journey .tick{width:22px;height:22px;border-radius:50%;border:1px solid #9FB0B6}
+.journey .on .tick{background:var(--ocean);border-color:var(--ocean);display:flex;align-items:center;justify-content:center}
+.journey time{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.log{list-style:none;margin:12px 0 0;padding:0;max-height:260px;overflow:auto;font-size:13.5px}
+.log li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:6px 0;border-top:1px solid var(--hair)}
+.log code{font:500 13px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.kpi-note p{margin:10px 0 0;font-size:15.5px}
+.wide{margin-top:20px}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ocean);color:var(--ivory);padding:10px 16px;border-radius:3px;font-size:14px;z-index:40}
+@media(max-width:860px){.grid2,.d-grid{grid-template-columns:minmax(0,1fr)}.slots{grid-template-columns:minmax(0,1fr)}.offer{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.c-note{display:none}.lg{display:none}.sm{display:inline}.c-top{flex-wrap:nowrap}.c-brand{font-size:18px}.c-actions{gap:6px}.c-btn{padding:0 12px}.funnel li{grid-template-columns:100px minmax(0,1fr) 42px 50px;font-size:13.5px}.next li{grid-template-columns:minmax(0,1fr)}.plan thead{display:none}.plan tr{display:grid;padding:10px 0;border-bottom:1px solid var(--hair)}.plan td{border:0;padding:2px 0}.plan td::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--ink2)}.slide{padding:5cqi}.pl tr.tot td:last-child{font-size:24px}}
+</style>
+</head>
+<body>
+<header class="console" aria-label="Demonstration controls">
+  <div class="c-top">
+    <a class="c-brand" href="/" aria-label="SOVRN Growth home">SOVRN Growth</a>
+    <span class="pill"><span class="lg">Demonstration</span><span class="sm">Demo</span></span>
+    <span class="c-note">Oriel is a fictional brand we built to show a complete masterclass funnel. Names, dates and numbers are synthetic, and nothing you do here is sent anywhere.</span>
+    <div class="c-actions">
+      <button class="c-btn" id="methodBtn" type="button" aria-pressed="false"><span class="lg" id="methodLg">Show the method</span><span class="sm">Method</span></button>
+      <button class="c-btn" id="resetBtn" type="button"><span class="lg">Start over</span><span class="sm">Reset</span></button>
+    </div>
+  </div>
+  <div class="steps-row">
+    <nav class="steps" id="steps" aria-label="Funnel steps"></nav>
+    <span class="progress" id="progress" aria-live="polite">0 of 7 tested</span>
+  </div>
+</header>
+
+<main id="app">
+
+<section id="v-register" class="view">
+  <div class="method"><div class="wrap"><span class="method-label">The method</span><p style="margin:0"><b>Written for a problem-aware reader.</b> It names the felt problem first, then a named mechanism, the Three Silences, because this market has already heard every "be more confident" promise. One date, one promise, three fields.</p></div></div>
+  <div class="oriel">
+    <div class="o-head"><div class="wrap"><span class="o-mark">Oriel</span><span class="o-tag">Executive presence for new leaders</span></div></div>
+    <div class="plum band">
+      <div class="wrap grid2">
+        <div>
+          <p class="kicker">Free live masterclass for newly promoted directors and VPs</p>
+          <h1 class="disp" style="font-size:clamp(40px,5.6vw,72px)">Command the room without raising your voice.</h1>
+          <p class="lead">You earned the seat. In one hour, learn why capable leaders get talked over, and the Three Silences that make a room lean in.</p>
+          <div class="date"><span>Thursday, December 17</span><span>12:00 pm Central</span><span>60 minutes, live on Zoom</span></div>
+          <ul class="learn">
+            <li><span class="num">1</span><div><b>The first 90 seconds</b><span>The structure that decides whether a room listens, before you say anything clever.</span></div></li>
+            <li><span class="num">2</span><div><b>The Three Silences</b><span>Where to pause, and for how long, so you sound certain without sounding rehearsed.</span></div></li>
+            <li><span class="num">3</span><div><b>The decision frame</b><span>The order that gets executives to act on your recommendation.</span></div></li>
+          </ul>
+        </div>
+        <form class="card" id="regForm" novalidate>
+          <h2 class="disp" style="font-size:30px">Save your seat</h2>
+          <p class="hint" style="margin:8px 0 0">The replay stays up for 48 hours.</p>
+          <div class="field"><label for="r-name">First name</label><input id="r-name" name="name" autocomplete="given-name" required></div>
+          <div class="field"><label for="r-email">Work email</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="r-role">Your role</label><select id="r-role" name="role" required><option value="">Choose one</option><option>Director</option><option>Vice president</option><option>Senior manager</option><option>Founder</option><option>Other</option></select></div>
+          <label class="check"><input type="checkbox" id="r-consent" checked> Send me one reminder and the replay. Unsubscribe any time.</label>
+          <p class="err" id="r-err" role="alert"></p>
+          <button class="o-btn full" type="submit" style="margin-top:8px">Save my seat</button>
+          <button class="link-btn" type="button" id="r-sample">Use sample details</button>
+          <p class="sim"><b>Simulated</b><span>Nothing you enter is stored or sent.</span></p>
+        </form>
+      </div>
+    </div>
+    <div class="band blush">
+      <div class="wrap host">
+        <div class="mono" aria-hidden="true">TM</div>
+        <div><h2 class="disp" style="font-size:26px">Hosted by Thea Marlowe, founder of Oriel</h2><p style="margin:8px 0 0;max-width:46em;color:var(--muted)">Thea coaches newly promoted leaders through their first high-stakes rooms: board updates, budget fights and all-hands. She teaches structure, not performance.</p></div>
+      </div>
+    </div>
+    <div class="o-foot"><div class="wrap">Oriel is a fictional brand created by SOVRN Growth for demonstration. Nothing entered on this page is stored or sent.</div></div>
+  </div>
+</section>
+
+<section id="v-confirm" class="view" hidden>
+  <div class="method"><div class="wrap"><span class="method-label">The method</span><p style="margin:0"><b>Confirm, commit, capture.</b> The calendar add lifts attendance, and one question collects the buyer's own words for future copy and for Thea's examples on the day.</p></div></div>
+  <div class="oriel">
+    <div class="o-head"><div class="wrap"><span class="o-mark">Oriel</span><span class="o-tag">Demo</span></div></div>
+    <div class="band blush">
+      <div class="wrap grid2">
+        <div>
+          <span class="ok" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <h1 class="disp" style="font-size:clamp(36px,5vw,60px);margin-top:20px">Your seat is saved, <span id="c-name">Jordan</span>.</h1>
+          <p class="lead">Thursday, December 17 at 12:00 pm Central. The link is on its way to your inbox.</p>
+          <div class="cal" id="cal"><button type="button" data-app="Google">Add to Google Calendar</button><button type="button" data-app="Apple">Add to Apple Calendar</button><button type="button" data-app="Outlook">Add to Outlook</button></div>
+          <p class="sim"><b>Simulated</b><span>No email is sent, the calendar buttons don't create an event, and your answer stays in this tab.</span></p>
+          <ul class="next">
+            <li><b>Wednesday</b><span>A reminder with your join link, 24 hours before.</span></li>
+            <li><b>Thursday, noon</b><span>The live masterclass. Bring one meeting you are dreading.</span></li>
+            <li><b>Friday</b><span>The replay, available for 48 hours.</span></li>
+          </ul>
+        </div>
+        <form class="card" id="qForm">
+          <h2 class="disp" style="font-size:26px">One question, so Thea can tailor the session</h2>
+          <div class="field"><label for="q-text">Which meeting in the next month are you dreading?</label><textarea id="q-text" placeholder="My first quarterly business review with the leadership team"></textarea></div>
+          <button class="o-btn full" type="submit" style="margin-top:16px">Send my answer</button>
+          <p class="hint" id="q-done" hidden style="margin:12px 0 0">Thank you. Thea reads every answer before the session.</p>
+          <button class="o-btn ghost full" type="button" data-go="email" style="margin-top:12px">Preview tomorrow's reminder</button>
+        </form>
+      </div>
+    </div>
+    <div class="o-foot"><div class="wrap">Oriel is a fictional brand created by SOVRN Growth for demonstration.</div></div>
+  </div>
+</section>
+
+<section id="v-email" class="view" hidden>
+  <div class="method"><div class="wrap"><span class="method-label">The method</span><p style="margin:0"><b>One email, one job: show up.</b> It is personal, specific about what they will get, gives them something to bring, and is honest about the replay. Sender, address and unsubscribe meet CAN-SPAM.</p></div></div>
+  <div class="band" style="background:#EFE9E6">
+    <div class="wrap">
+      <p class="sim sim-band"><b>Simulated email</b><span>This is how the reminder would look in an inbox. Nothing is sent.</span></p>
+      <article class="mail" aria-label="Reminder email">
+        <div class="mail-meta"><span>From</span><span><b>Thea at Oriel</b> &lt;thea@oriel.example&gt;</span><span>To</span><span id="m-to">jordan@company.example</span><span>Sent</span><span>Wednesday, December 16, 12:00 pm</span><span>Subject</span><b>Tomorrow at noon: the first 90 seconds</b></div>
+        <div class="mail-body">
+          <p class="o-mark" style="font-size:26px;margin-bottom:22px">Oriel</p>
+          <p>Hi <span id="m-name">Jordan</span>,</p>
+          <p>Tomorrow at 12:00 pm Central we will work on the first 90 seconds of a meeting: the part that decides whether the room listens to you or to whoever speaks next.</p>
+          <p>Bring one meeting you are dreading. We will build its opening together, live, using the Three Silences.</p>
+          <p style="margin:26px 0"><button class="o-btn" type="button" id="joinBtn">Join the masterclass</button></p>
+          <p>If something comes up, the replay will be in your inbox on Friday for 48 hours. It is better live, because you can ask about your own room.</p>
+          <p>See you tomorrow,<br>Thea</p>
+        </div>
+        <div class="mail-foot">Oriel, 100 Example Street, Suite 200, Austin, TX 78701. You registered for the Command the Room masterclass. <u>Unsubscribe</u>. Oriel is a fictional brand created by SOVRN Growth for demonstration.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="v-masterclass" class="view" hidden>
+  <div class="method"><div class="wrap"><span class="method-label">The method</span><p style="margin:0"><b>Intro, content, transition, close.</b> Three teaching points each break one false belief, the transition names the gap between knowing and doing, and the close makes one offer with one next step. Turn the method on to read the note under each slide.</p></div></div>
+  <div class="band" style="background:#1F0E1D">
+    <div class="wrap deck-shell">
+      <div class="deck" id="deck" tabindex="0" aria-roledescription="carousel" aria-label="Masterclass slides">
+        <div class="slot"><div class="slide s-plum"><div class="s-top"><span class="o-mark" style="font-size:max(3cqi,16px);color:#fff">Oriel</span><span>Live masterclass</span></div><h2 class="s-h xl">Command the room without raising your voice.</h2><div class="s-top"><span>Thea Marlowe, founder of Oriel</span><span>Thursday, December 17, 12:00 pm Central</span></div></div></div>
+        <div class="slot"><div class="slide s-light"><div><p class="s-label">In the next 45 minutes</p><h2 class="s-h">Three ideas, then your own opening.</h2></div><div class="s-row"><div><b>One</b>Why capable leaders get talked over</div><div><b>Two</b>The Three Silences that win the room back</div><div><b>Three</b>How to rehearse them before Monday</div></div></div></div>
+        <div class="slot"><div class="slide s-light"><p class="s-label">Why I teach this</p><h2 class="s-h xl">The most prepared person in the room is often the least heard.</h2><p class="s-sub">Preparation wins the meeting before it starts. Presence wins it in the first minute.</p></div></div>
+        <div class="slot"><div class="slide s-plum"><div><p class="s-label">Idea one</p><h2 class="s-h">Presence isn't charisma. It's structure.</h2></div><div><div class="bar90"><span style="flex:2;background:#F2B8A2;color:#55214D">Arrive: still, two breaths</span><span style="flex:3;background:#E39C86;color:#2A1328">Anchor: why we are here, in one line</span><span style="flex:2;background:#FFFFFF;color:#55214D">Ask: one real question</span></div><p class="s-small" style="margin:1.4cqi 0 0">The first 90 seconds</p></div></div></div>
+        <div class="slot"><div class="slide s-light"><div><p class="s-label">Idea two</p><h2 class="s-h">You don't need more confidence. You need a pause you trust.</h2></div><div class="rests"><span class="talk"></span><span class="rest"><span class="dot"></span>Before you begin, two seconds</span><span class="talk"></span><span class="rest"><span class="dot"></span>After your point, three seconds</span><span class="talk"></span><span class="rest"><span class="dot"></span>Before you answer, one breath</span><span class="talk"></span></div></div></div>
+        <div class="slot"><div class="slide s-light"><div><p class="s-label">Idea three</p><h2 class="s-h">Your title won't earn the room. Your frame will.</h2></div><div class="stack3"><div><b>1</b>The decision we need today</div><div><b>2</b>What it costs if we wait</div><div><b>3</b>My recommendation, and why</div></div></div></div>
+        <div class="slot"><div class="slide s-plum"><p class="s-label">From knowing to doing</p><h2 class="s-h xl">Knowing this and doing it under pressure are different skills.</h2><p class="s-sub">Information doesn't change how you sound on Monday. Repetition with feedback does.</p></div></div>
+        <div class="slot"><div class="slide s-light"><div><p class="s-label">The Oriel Residency</p><h2 class="s-h">Twelve weeks of rehearsal for the rooms that matter to you.</h2></div><div class="offer"><ul><li>Weekly small-group rehearsal, twelve leaders per cohort</li><li>Four private sessions with Thea</li><li>Written reviews of your recorded meetings</li><li>Openings built for your next three high-stakes rooms</li></ul><div><p class="price">$12,000</p><p class="s-small" style="margin:.6cqi 0 0">or three payments of $4,000</p><button class="s-cta" type="button" data-go="apply">Apply for a conversation</button><p class="s-small" style="margin:1.2cqi 0 0">Not for you if you want a stage-speaking course.</p></div></div></div></div>
+      </div>
+      <div class="deck-ctl"><div class="nav"><button type="button" id="prev" aria-label="Previous slide">&#8592;</button><button type="button" id="next" aria-label="Next slide">&#8594;</button></div><div class="thumbs" id="thumbs" role="group" aria-label="Go to slide"></div><span id="count" style="color:#E7D7DF;font-size:14px">Slide 1 of 8</span></div>
+      <div class="note" id="slideNote"></div>
+    </div>
+  </div>
+</section>
+
+<section id="v-apply" class="view" hidden>
+  <div class="method"><div class="wrap"><span class="method-label">The method</span><p style="margin:0"><b>Qualify before the call.</b> Stakes, timing and the investment are asked up front, so Thea's calendar holds ready buyers. A "not right now" answer gets a respectful path instead of a call.</p></div></div>
+  <div class="oriel">
+    <div class="o-head"><div class="wrap"><span class="o-mark">Oriel</span><span class="o-tag">Demo</span></div></div>
+    <div class="band blush">
+      <div class="wrap grid2">
+        <div>
+          <p class="kicker" style="color:var(--plum)">The Oriel Residency</p>
+          <h1 class="disp" style="font-size:clamp(34px,4.6vw,56px)">Apply for a conversation with Thea.</h1>
+          <p class="lead">Five questions. Thea reads every application before the call, so your 30 minutes start with your situation, not a pitch.</p>
+          <ul class="next" style="margin-top:28px"><li><b>Program</b><span>Twelve weeks, starting in January</span></li><li><b>Investment</b><span>$12,000, or three payments of $4,000</span></li><li><b>Cohort</b><span>Twelve leaders, so every rehearsal gets feedback</span></li></ul>
+        </div>
+        <form class="card" id="appForm" novalidate>
+          <div class="field"><label for="a-role">Your role and team size</label><input id="a-role" required placeholder="Director of Product, team of 14"></div>
+          <div class="field"><label for="a-stakes">What is at stake in the next 90 days?</label><textarea id="a-stakes" required></textarea></div>
+          <div class="field"><label for="a-room">Where do you lose the room today?</label><textarea id="a-room"></textarea></div>
+          <fieldset style="border:0;padding:0;margin:16px 0 0"><legend class="legend">When would you like to start?</legend><div class="radios"><label><input type="radio" name="start" value="January" required> In January</label><label><input type="radio" name="start" value="February"> In February</label><label><input type="radio" name="start" value="Later"> Later in the year</label></div></fieldset>
+          <fieldset style="border:0;padding:0;margin:16px 0 0"><legend class="legend">If it is the right fit, is the investment within reach?</legend><div class="radios"><label><input type="radio" name="budget" value="Yes" required> Yes</label><label><input type="radio" name="budget" value="Discuss"> I would need to discuss it</label><label><input type="radio" name="budget" value="Not now"> Not right now</label></div></fieldset>
+          <p class="err" id="a-err" role="alert"></p>
+          <button class="o-btn full" type="submit" style="margin-top:8px">Send my application</button>
+          <button class="link-btn" type="button" id="a-sample">Use sample answers</button>
+          <p class="sim"><b>Simulated</b><span>Your answers stay in this tab and are not sent.</span></p>
+        </form>
+      </div>
+    </div>
+    <div class="o-foot"><div class="wrap">Oriel is a fictional brand created by SOVRN Growth for demonstration.</div></div>
+  </div>
+</section>
+
+<section id="v-book" class="view" hidden>
+  <div class="method"><div class="wrap"><span class="method-label">The method</span><p style="margin:0"><b>Booking follows the application.</b> Every call on the calendar is with someone who has seen the price and said it is within reach. Booked and attended calls are counted separately, so no-shows are visible. Thea prescribes one path on the call, or says it isn't a fit.</p></div></div>
+  <div class="oriel">
+    <div class="o-head"><div class="wrap"><span class="o-mark">Oriel</span><span class="o-tag">Demo</span></div></div>
+    <div class="band blush">
+      <div class="wrap">
+        <div id="b-pick">
+          <h1 class="disp" style="font-size:clamp(32px,4.4vw,52px)">Choose a time with Thea.</h1>
+          <p class="lead">30 minutes on Zoom. All times Central.</p>
+          <div class="slots" id="slots"></div>
+          <button class="o-btn" id="b-confirm" type="button" disabled style="margin-top:14px">Confirm this time</button>
+          <p class="sim" style="max-width:640px"><b>Simulated booking</b><span>Confirming creates no meeting and sends no confirmation or calendar invitation.</span></p>
+        </div>
+        <div id="b-notnow" hidden><h1 class="disp" style="font-size:clamp(32px,4.4vw,52px)">Thank you for applying.</h1><p class="lead">The timing isn't right yet, and that's fine. The replay and Thea's opening worksheet are on their way. When the time is right, apply again.</p><p class="sim" style="max-width:640px"><b>Simulated</b><span>Nothing is sent. In a live funnel, this path goes to a nurture sequence instead of a call.</span></p><button class="o-btn ghost" type="button" data-go="apply" style="margin-top:22px">Change my answers</button></div>
+        <div id="b-done" hidden><span class="ok" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h1 class="disp" style="font-size:clamp(32px,4.4vw,52px);margin-top:20px">You're booked.</h1><p class="lead" id="b-when"></p><p class="sim" style="max-width:640px"><b>Simulated booking</b><span>No meeting was created, and no confirmation or calendar invitation was sent.</span></p><button class="o-btn" type="button" data-go="measure" style="margin-top:22px">See what was measured</button></div>
+      </div>
+    </div>
+    <div class="o-foot"><div class="wrap">Oriel is a fictional brand created by SOVRN Growth for demonstration.</div></div>
+  </div>
+</section>
+
+<section id="v-measure" class="view dash" hidden>
+  <div class="method"><div class="wrap"><span class="method-label">The method</span><p style="margin:0"><b>Every number traces to an event or to the books.</b> Contribution is what each enrollment leaves after delivery and payment fees. Operating profit is what the cohort leaves after ads and tools as well. Cash shows what has actually arrived. The weekly note reports all three and changes one thing at a time.</p></div></div>
+  <div class="band"><div class="wrap">
+    <h2>What one masterclass returned</h2>
+    <p class="syn">Synthetic data for the fictional Oriel cohort of December 17. Not a typical or expected result.</p>
+    <div class="d-grid">
+      <div class="panel"><h3>The journey, step by step</h3><ol class="funnel" id="funnel"></ol><p class="cap">Rate shown against the step before. Booked calls and attended calls are counted separately.</p></div>
+      <div class="panel"><h3>Contribution and operating profit</h3><table class="pl" id="pl"></table><p class="cap" id="plCap"></p></div>
+    </div>
+    <div class="d-grid">
+      <div class="panel"><h3>Cash so far</h3><table class="pl" id="cash"></table></div>
+      <div class="panel"><h3>Break-even</h3><div class="be"><span class="big" id="beBig"></span><span id="beUnit"></span></div><p class="cap" id="beSum"></p><p id="hours" style="margin:16px 0 0;font-size:14.5px"></p></div>
+    </div>
+    <div class="panel kpi-note wide"><h3>The weekly note</h3><div id="note"></div></div>
+    <div class="d-grid">
+      <div class="panel"><h3>Your test journey</h3><ol class="journey" id="journey"></ol></div>
+      <div class="panel"><h3>Events you fired</h3><p class="sim"><b>Simulated tracking</b><span>These events are recorded only in this browser tab while it is open. Nothing is sent to an analytics service.</span></p><ul class="log" id="log"></ul></div>
+    </div>
+    <div class="panel wide"><h3>Tracking plan</h3><div class="scroll"><table class="plan"><thead><tr><th>Event</th><th>Fires when</th><th>Feeds</th></tr></thead><tbody id="plan"></tbody></table></div><p class="cap">Delivery costs, ad spend and tools come from Oriel's own books and accounts each week.</p></div>
+  </div></div>
+</section>
+</main>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+{
+const views=['register','confirm','email','masterclass','apply','book','measure'];
+const names={register:'Registration',confirm:'Confirmation',email:'Reminder email',masterclass:'Masterclass',apply:'Application',book:'Booking',measure:'Measurement'};
+const S={first:'',email:'',done:{},events:[],seen:{},offer:false,slot:'',budget:''};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clock=()=>new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit',second:'2-digit'});
+const money=n=>(n<0?'−':'')+'$'+Math.abs(Math.round(n)).toLocaleString('en-US');
+const pct=(a,b)=>(a/b*100).toFixed(1)+'%';
+let toastT;
+function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,2200)}
+function track(name,props){S.events.push({name,props:props||{},t:clock()});renderLog()}
+function complete(v){if(!S.done[v]){S.done[v]=true;renderSteps()}}
+function renderSteps(){
+  const cur=S.view;
+  $('#steps').innerHTML=views.map((v,i)=>`<button type="button" data-step="${v}" class="${S.done[v]?'done':''}" ${v===cur?'aria-current="step"':''}><span class="n">${S.done[v]?'<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>':i+1}</span>${names[v]}</button>`).join('');
+  const n=views.filter(v=>S.done[v]).length;
+  $('#progress').textContent=n===7?'All 7 steps tested':`${n} of 7 tested`;
+  const c=$('#steps [aria-current]');if(c)c.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+function show(v){
+  if(!views.includes(v))v='register';
+  views.forEach(x=>{$('#v-'+x).hidden=x!==v});
+  const first=!S.seen[v];S.seen[v]=true;S.view=v;
+  if(v==='register'&&first)track('page_viewed',{page:'registration',source:'demo'});
+  if(v==='confirm'){$('#c-name').textContent=S.first||'Jordan';if(first)track('confirmation_viewed');complete('confirm')}
+  if(v==='email'){$('#m-name').textContent=S.first||'Jordan';$('#m-to').textContent=S.email||'jordan@company.example';if(first)track('reminder_opened');complete('email')}
+  if(v==='masterclass'){if(first)track('masterclass_joined',{minute:0});setSlide(S.slide||0,false)}
+  if(v==='book')renderBook();
+  if(v==='measure'){if(first)track('numbers_reviewed');complete('measure');renderDash()}
+  renderSteps();window.scrollTo(0,0);
+}
+function go(v){if(location.hash==='#'+v)show(v);else location.hash=v}
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+document.addEventListener('click',e=>{const s=e.target.closest('[data-step]');if(s)go(s.dataset.step);const g=e.target.closest('[data-go]');if(g)go(g.dataset.go)});
+$('#methodBtn').addEventListener('click',e=>{const on=document.body.classList.toggle('show-method');e.currentTarget.setAttribute('aria-pressed',on);$('#methodLg').textContent=on?'Hide the method':'Show the method'});
+const calLabel=app=>app==='Outlook'?'Outlook':app+' Calendar';
+$('#resetBtn').addEventListener('click',()=>{Object.assign(S,{first:'',email:'',done:{},events:[],seen:{},offer:false,slot:'',budget:'',slide:0});['#regForm','#qForm','#appForm'].forEach(f=>$(f).reset());$('#q-done').hidden=true;document.querySelectorAll('#cal button').forEach(b=>{b.classList.remove('added');b.textContent='Add to '+calLabel(b.dataset.app)});$('#deck').scrollTo({left:0});renderLog();go('register');toast('Journey reset')});
+
+$('#r-sample').addEventListener('click',()=>{$('#r-name').value='Jordan';$('#r-email').value='jordan@company.example';$('#r-role').value='Director'});
+$('#regForm').addEventListener('submit',e=>{e.preventDefault();
+  const n=$('#r-name').value.trim(),m=$('#r-email').value.trim(),r=$('#r-role').value;
+  const bad=!n?'Add your first name.':!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)?'Add a valid work email.':!r?'Choose your role.':'';
+  $('#r-err').textContent=bad;if(bad)return;
+  S.first=n;S.email=m;track('registration_submitted',{role:r,reminders:$('#r-consent').checked});complete('register');go('confirm')});
+$('#cal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.classList.contains('added'))return;b.classList.add('added');b.textContent=calLabel(b.dataset.app)+': simulated';track('calendar_added',{app:b.dataset.app})});
+$('#qForm').addEventListener('submit',e=>{e.preventDefault();const t=$('#q-text').value.trim()||$('#q-text').placeholder;track('question_answered',{words:t.split(/\s+/).length});$('#q-done').hidden=false});
+$('#joinBtn').addEventListener('click',()=>{track('reminder_clicked');go('masterclass')});
+
+const deck=$('#deck'),slots=[...deck.children],notes=[
+ 'Intro. The title is the promise, and it names who the session is for.',
+ 'Intro. Set the agenda and the time, so attention holds: people stay when they know where they are going.',
+ 'Intro. Credibility through an insight the audience recognises in themselves, never through income claims or borrowed proof.',
+ 'Content, idea one. Breaks the false belief about the method: presence is a structure anyone can learn, not a personality.',
+ 'Content, idea two. Breaks the internal belief, "I am not confident enough", with a small, specific behaviour.',
+ 'Content, idea three. Breaks the external belief, "my title should be enough", and gives a frame they can use on Monday.',
+ 'Transition. Names the real gap the offer solves: practice under pressure, not more information.',
+ 'Close. One offer, the full price stated plainly, one next step: apply. No countdown and no invented scarcity; the cohort cap has a reason.'];
+$('#thumbs').innerHTML=slots.map((_,i)=>`<button type="button" data-slide="${i}" aria-label="Slide ${i+1}">${i+1}</button>`).join('');
+function curSlide(){return Math.round(deck.scrollLeft/Math.max(1,deck.clientWidth))}
+function setSlide(i,scroll){i=Math.max(0,Math.min(slots.length-1,i));S.slide=i;if(scroll)deck.scrollTo({left:i*deck.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  $('#count').textContent=`Slide ${i+1} of ${slots.length}`;$('#slideNote').textContent=notes[i];
+  document.querySelectorAll('#thumbs button').forEach((b,k)=>b.setAttribute('aria-current',k===i));
+  if(i===slots.length-1&&!S.offer&&S.view==='masterclass'){S.offer=true;track('offer_viewed',{minute:44});complete('masterclass')}}
+let st;deck.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{if(!deck.clientWidth)return;setSlide(curSlide(),false)},90)});
+$('#prev').addEventListener('click',()=>setSlide(curSlide()-1,true));
+$('#next').addEventListener('click',()=>setSlide(curSlide()+1,true));
+$('#thumbs').addEventListener('click',e=>{const b=e.target.closest('[data-slide]');if(b)setSlide(+b.dataset.slide,true)});
+deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();setSlide(curSlide()+1,true)}if(e.key==='ArrowLeft'){e.preventDefault();setSlide(curSlide()-1,true)}});
+window.addEventListener('resize',()=>{if(S.view==='masterclass')deck.scrollTo({left:(S.slide||0)*deck.clientWidth})});
+
+$('#a-sample').addEventListener('click',()=>{$('#a-role').value='Director of Product, team of 14';$('#a-stakes').value='I present our 2027 roadmap to the executive team in February and need them to fund it.';$('#a-room').value='When the CFO pushes back, I over-explain and lose the thread.';document.querySelector('input[name=start][value=January]').checked=true;document.querySelector('input[name=budget][value=Yes]').checked=true});
+$('#appForm').addEventListener('submit',e=>{e.preventDefault();
+  const st=document.querySelector('input[name=start]:checked'),bu=document.querySelector('input[name=budget]:checked');
+  const bad=!$('#a-role').value.trim()?'Add your role and team size.':!$('#a-stakes').value.trim()?'Tell Thea what is at stake.':!st?'Choose when you would start.':!bu?'Answer the investment question.':'';
+  $('#a-err').textContent=bad;if(bad)return;
+  S.budget=bu.value;track('application_submitted',{start:st.value,investment:bu.value,qualified:bu.value!=='Not now'});complete('apply');S.slot='';go('book')});
+
+const days=[['Monday, December 21',['10:00 am','1:30 pm']],['Tuesday, December 22',['11:00 am','3:00 pm']],['Wednesday, December 23',['9:30 am','2:00 pm']]];
+$('#slots').innerHTML=days.map(([d,ts])=>`<div><h3>${d}</h3>${ts.map(t=>`<button type="button" aria-pressed="false" data-slot="${d}, ${t}">${t}</button>`).join('')}</div>`).join('');
+function renderBook(){const nn=S.budget==='Not now';$('#b-notnow').hidden=!nn;$('#b-pick').hidden=nn||!!S.done.book;$('#b-done').hidden=nn||!S.done.book;if(nn&&!S.seen.notnow){S.seen.notnow=true;track('nurture_path_shown')}}
+$('#slots').addEventListener('click',e=>{const b=e.target.closest('[data-slot]');if(!b)return;document.querySelectorAll('#slots button').forEach(x=>x.setAttribute('aria-pressed',x===b));S.slot=b.dataset.slot;$('#b-confirm').disabled=false});
+$('#b-confirm').addEventListener('click',()=>{if(!S.slot)return;track('call_booked',{slot:S.slot});complete('book');$('#b-when').textContent=`${S.slot} Central with Thea, on Zoom. Thea reads your application before the call.`;renderBook()});
+
+// Synthetic cohort. Booked calls and attended calls are separate steps.
+const F=[['Registered',412],['Attended live',164],['Saw the offer',117],['Applied',29],['Booked a call',21],['Attended the call',18],['Enrolled',6]];
+// Modeled economics for one masterclass cycle. Delivery and processing are variable costs per enrollment;
+// ads and tools are this cycle's operating costs. Thea's own pay and general overhead sit below operating profit.
+const M={price:12000,paidInFull:2,onPlan:4,installments:3,refunds:0,delivery:2400,feeRate:.029,ads:6800,tools:240,callHours:.5,otherHours:3.5,asked:14};
+// A growth-partner fee is shown only when the link carries one (?fee=), so no fee is published on this page.
+const partnerFee=(()=>{try{const v=Math.round(Number(new URLSearchParams(location.search).get('fee')));return v>0&&v<1e6?v:0}catch(e){return 0}})();
+function row(label,value,sub,cls){return `<tr${cls?` class="${cls}"`:''}><td>${label}${sub?`<span class="sub">${sub}</span>`:''}</td><td>${value}</td></tr>`}
+function renderDash(){
+  const at=l=>F.find(f=>f[0]===l)[1];
+  const reg=at('Registered'),live=at('Attended live'),saw=at('Saw the offer'),applied=at('Applied'),booked=at('Booked a call'),held=at('Attended the call'),enrolled=at('Enrolled');
+  $('#funnel').innerHTML=F.map(([l,n],i)=>`<li><span>${l}</span><span class="track"><span class="fill" style="width:${(n/reg*100).toFixed(1)}%"></span></span><span class="n">${n}</span><span class="r">${i?pct(n,F[i-1][1]):''}</span></li>`).join('');
+  const sold=enrolled*M.price,delivery=enrolled*M.delivery,processing=Math.round(sold*M.feeRate);
+  const contribution=sold-M.refunds-delivery-processing;
+  const perEnrollment=M.price-M.delivery-Math.round(M.price*M.feeRate);
+  const opCosts=M.ads+M.tools+partnerFee,opProfit=contribution-opCosts;
+  const collected=M.paidInFull*M.price+M.onPlan*M.price/M.installments;
+  const procSoFar=Math.round(collected*M.feeRate),cash=collected-procSoFar-opCosts,toCollect=sold-collected;
+  const remainingPayments=M.onPlan*(M.installments-1);
+  $('#pl').innerHTML=
+    row('Sold',money(sold),`${enrolled} enrollments at ${money(M.price)}`)+
+    row('Refunds',money(-M.refunds))+
+    row('Delivery, modeled',money(-delivery),`${money(M.delivery)} per enrollment: a review coach for recorded meetings, the rehearsal platform and materials`)+
+    row('Payment processing, modeled',money(-processing),`${(M.feeRate*100).toFixed(1)}% of each payment`)+
+    row('Contribution',money(contribution),`${money(perEnrollment)} per enrollment, ${pct(contribution,sold)} of sold`,'tot')+
+    row('Ad spend, paid by Oriel',money(-M.ads))+
+    row('Tools',money(-M.tools))+
+    (partnerFee?row('SOVRN Growth engagement, one month',money(-partnerFee)):'')+
+    row('Operating profit',money(opProfit),`${pct(opProfit,sold)} of sold`,'tot');
+  $('#plCap').textContent=partnerFee
+    ?'Operating profit is after the growth-partner fee and before Thea’s own pay and general overhead.'
+    :'Operating profit is before any growth-partner fee, Thea’s own pay and general overhead.';
+  $('#cash').innerHTML=
+    row('Collected so far',money(collected),`${M.paidInFull} paid in full, ${M.onPlan} first payments`)+
+    row('Payment processing so far',money(-procSoFar))+
+    row('Ad spend and tools',money(-(M.ads+M.tools)))+
+    (partnerFee?row('SOVRN Growth engagement',money(-partnerFee)):'')+
+    row('Cash in hand',money(cash),'','tot')+
+    `<tr class="gap"><td colspan="2">Still ahead</td></tr>`+
+    row('Still to collect',money(toCollect),`${remainingPayments} payments of ${money(M.price/M.installments)}`,'ahead')+
+    row('Delivery still to pay, modeled',money(delivery),'The Residency starts in January','ahead');
+  const be=opCosts/perEnrollment,beN=Math.max(1,Math.ceil(be));
+  $('#beBig').textContent=beN;
+  $('#beUnit').textContent=`${beN===1?'enrollment covers':'enrollments cover'} this cycle’s operating costs`;
+  $('#beSum').textContent=`Operating costs of ${money(opCosts)} divided by ${money(perEnrollment)} contribution per enrollment is ${be.toFixed(2)}. Rounded up: ${beN}.`;
+  const hours=held*M.callHours+M.otherHours;
+  $('#hours').innerHTML=`Thea’s hours this cycle: <b>${hours}</b>, about ${(hours/enrolled).toFixed(1)} per enrollment. ${held*M.callHours} of them were the ${held} sales calls that took place.`;
+  $('#note').innerHTML=
+    `<p><b>Week of December 14.</b> ${pct(live,reg)} of registrants came live, above the 35% target, and ${pct(applied,saw)} of those who saw the offer applied. ${booked} booked a call and ${held} attended. ${enrolled} of the ${held} calls held became enrollments.</p>`+
+    `<p>Contribution after modeled delivery and payment fees: <b>${money(contribution)}</b>. Operating profit after ads and tools: <b>${money(opProfit)}</b>, ${partnerFee?'after the growth-partner fee':'before any growth-partner fee'}. Cash in hand so far: <b>${money(cash)}</b>, with ${money(toCollect)} still to collect and ${money(delivery)} of delivery ahead.</p>`+
+    `<p><b>One change next week:</b> show the application link on the transition slide too, because ${M.asked} attendees asked how to apply before the offer. We will measure applications per offer viewer.</p>`+
+    `<p>Next in line: a reminder an hour before each sales call, for the ${booked-held} booked calls that didn’t take place.</p>`;
+  $('#journey').innerHTML=views.map(v=>`<li class="${S.done[v]?'on':''}"><span class="tick">${S.done[v]?'<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>':''}</span><span>${names[v]}</span><time>${S.done[v]?'Tested':'Not yet'}</time></li>`).join('');
+  renderLog();
+}
+function renderLog(){const el=$('#log');if(!el)return;el.innerHTML=S.events.length?S.events.slice().reverse().map(ev=>`<li><time>${esc(ev.t)}</time><span><code>${esc(ev.name)}</code>${Object.keys(ev.props).length?' '+esc(Object.entries(ev.props).map(([k,v])=>k+': '+v).join(', ')):''}</span></li>`).join(''):'<li><span></span><span>Start at Registration and your events appear here.</span></li>'}
+const plan=[['page_viewed','The registration page loads, with its traffic source','Visitors'],['registration_submitted','A seat is saved','Registered'],['reminder_opened, reminder_clicked','The reminder is opened or its link is clicked','Show-up rate'],['masterclass_joined','An attendee enters the live room','Attended live'],['offer_viewed','The offer slide is shown','Saw the offer'],['application_submitted','An application is sent, with its answers','Applied'],['call_booked','A call time is confirmed','Booked a call'],['call_attended, call_no_show','The host marks the call held, or marks a no-show','Attended the call'],['enrolled','The agreement is signed','Enrolled, Sold'],['payment_collected','A payment succeeds in Stripe','Collected, Cash in hand'],['refund_issued','A refund is issued in Stripe','Refunds, Contribution']];
+$('#plan').innerHTML=plan.map(([e,w,f])=>`<tr><td data-l="Event"><code>${e}</code></td><td data-l="Fires when">${w}</td><td data-l="Feeds">${f}</td></tr>`).join('');
+show(location.hash.slice(1)||'register');
+}
+</script>
+</body>
+</html>
