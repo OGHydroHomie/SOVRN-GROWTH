@@ -5,55 +5,58 @@ import sharp from 'sharp';
 // Home page: the dental implant landing page copied from site-root/.
 const home = readFileSync(new URL('../dist/dental/index.html', import.meta.url), 'utf8');
 const restorationHome = readFileSync(new URL('../dist/restoration/index.html', import.meta.url), 'utf8');
-// Home page: SOVRN Growth, built for founders (Enrollment Engine for coaches, educators and entrepreneurs).
+// Home page: SOVRN Growth, One Light (signature masterclasses for purpose-led coaching and education founders).
 const coachesHome = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
-assert.ok(coachesHome.includes('<span>Built for founders.</span><span>Engineered for growth.</span>'), 'verify-build: the founders home page is missing from dist/index.html');
+const homeText = coachesHome.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ');
+for (const line of [
+  'Your expertise.',
+  'Multiplied.',
+  'We transform your philosophy into signature masterclasses and interactive experiences designed to attract, educate and enroll your ideal clients.',
+  'Success should expand your life, not consume it.',
+  'Net acquisition cash per founder hour',
+]) {
+  assert.ok(coachesHome.includes(line), `verify-build: home is missing "${line}"`);
+}
+assert.ok(coachesHome.includes('<link rel="canonical" href="https://www.sovrngrowth.com/">'), 'verify-build: home must declare its canonical address');
 assert.ok(coachesHome.includes('href="/privacy/"') && coachesHome.includes('href="/terms/"'), 'verify-build: home must link the privacy policy and terms');
-// Prices and qualification thresholds stay on calls and in the plan, never on the site.
-for (const price of ['$3,000', '$5,000', '$6,000', '$12,000', '$20,000', '$60,000', '$5K', '$6K', '$12K']) {
+// Prices, guarantees and partner thresholds stay on calls and in the agreement, never on the site.
+assert.ok(!/\$\s?\d/.test(homeText), 'verify-build: home must not show a price');
+for (const price of ['$6,000', '$12,000', '$18,000', '$6K', '$12K', '$18K', 'per month']) {
   assert.ok(!coachesHome.includes(price), `verify-build: home must not show ${price}`);
 }
-assert.ok(!/Fifteen or more|15\+ new|five open call slots/i.test(coachesHome), 'verify-build: partner criteria on the home page stay qualitative');
-// Simulated interfaces and data are labeled, and the demo assistant says it is automated.
-assert.ok(
-  coachesHome.includes('Simulated interfaces. Names, messages and figures are illustrations, not forecasts.') &&
-    coachesHome.includes('Simulated conversation. Names and messages are illustrative.') &&
-    coachesHome.includes('Illustrative figures'),
-  'verify-build: simulated interfaces and figures must stay labeled'
-);
-assert.ok(coachesHome.includes('I’m the automated assistant for the team'), 'verify-build: the demo assistant must disclose that it is automated in its first message');
-// Claims match the agreement: no absolute speed, workload or follow-up promises.
-assert.ok(!/in seconds|within seconds|every keyword comment|anyone who goes quiet|runs without you|without adding work/i.test(coachesHome), 'verify-build: home must not make absolute speed, workload or follow-up claims');
-// No illustrative reply-speed figure, and the copy stays free of sales jargon.
-assert.ok(!/\d+\s*sec\b|Median first reply/i.test(coachesHome), 'verify-build: home must not show an illustrative reply-speed figure');
-assert.ok(!/\bsetter\b|\bFAQs?\b|\bEscalations?\b/i.test(coachesHome), 'verify-build: home copy must use plain words (assistant, common questions, handed to your team)');
-// Release 1 scope: three services. Editing is scoped separately, so no weekly video promise; Customer Intelligence
-// is a brief and recommendations, so no live platform claim; the intelligence demonstration stays labelled.
-assert.ok(!/six (finished )?(vertical )?videos a week|6 videos ready|six finished videos|first six videos/i.test(coachesHome), 'verify-build: home must not promise six videos a week (editing is scoped separately)');
-assert.ok(!/intelligence platform|live dashboard|real-time insights/i.test(coachesHome), 'verify-build: home must not promise a live customer intelligence platform');
-assert.ok(
-  coachesHome.includes('<span>Concept</span><span>Synthetic data</span>') &&
-    coachesHome.includes('Concept with synthetic data.') &&
-    coachesHome.includes('Illustrative revenue opportunity'),
-  'verify-build: the intelligence demonstration must stay labelled Concept, Synthetic data and illustrative'
-);
+assert.ok(!/guarantee/i.test(coachesHome), 'verify-build: home must not mention a guarantee');
 assert.ok(!/placeholder/i.test(coachesHome), 'verify-build: placeholders appear only in previews, never on the home page');
+// The founder note launches without a portrait: no empty image frame.
+assert.ok(!/Portrait of Elijah|Founder portrait/i.test(coachesHome), 'verify-build: the founder section must not show an empty portrait placeholder');
+// The Oriel demonstration stays labelled as a fictional practice.
 assert.ok(
-  coachesHome.includes('<span>More of the right clients.</span> <span>More time for the work only you can do.</span>'),
-  'verify-build: the line beneath the primary call to action is missing'
+  coachesHome.includes('>Fictional practice<') &&
+    coachesHome.includes('Oriel is a fictional practice, created to demonstrate our work. Its name, screens and words are invented.'),
+  'verify-build: the Oriel demonstration must stay labelled as fictional'
 );
-// No empty image placeholder in the founder section.
-assert.ok(!/Portrait of Elijah/i.test(coachesHome), 'verify-build: the founder section must not show an empty portrait placeholder');
-// Every booking button uses the Calendly walkthrough link.
-assert.ok((coachesHome.match(/https:\/\/calendly\.com\/elijah-sovrngrowth\/30-minute-intro-call-1/g) || []).length >= 4, 'verify-build: home booking buttons must use the Calendly walkthrough link');
-// Self-hosted fonts and the link-preview image ship with the page.
+// Every booking button opens the Calendly link, and every in-page link lands on a section that exists.
+{
+  const calendly = 'https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1';
+  assert.ok((coachesHome.match(new RegExp(`href="${calendly}"`, 'g')) || []).length >= 4, 'verify-build: home booking buttons must use the Calendly link');
+  for (const [, id] of coachesHome.matchAll(/href="#([^"]+)"/g)) {
+    assert.ok(coachesHome.includes(`id="${id}"`), `verify-build: home links to #${id}, which does not exist`);
+  }
+}
+// The artwork, the fonts and the link-preview image ship with the page; no outside font service.
+for (const [, file] of coachesHome.matchAll(/["\s](\/img\/one-light\/[^"\s,]+)/g)) {
+  assert.ok(existsSync(new URL(`../dist${file}`, import.meta.url)), `verify-build: dist${file} is missing`);
+}
+for (const [, font] of coachesHome.matchAll(/url\("?\/fonts\/([^")]+)"?\)/g)) {
+  assert.ok(existsSync(new URL(`../dist/fonts/${font}`, import.meta.url)), `verify-build: the home font ${font} is missing`);
+}
+assert.ok(!/fonts\.googleapis|fonts\.gstatic/.test(coachesHome), 'verify-build: home fonts are self-hosted');
 for (const font of ['libre-caslon-display-latin-400-normal.woff2', 'schibsted-grotesk-latin-wght-normal.woff2']) {
   assert.ok(existsSync(new URL(`../dist/fonts/${font}`, import.meta.url)), `verify-build: dist/fonts/${font} is missing`);
 }
-assert.ok(coachesHome.includes('https://www.sovrngrowth.com/img/og-founders.png'), 'verify-build: home must use the founders link-preview image');
+assert.ok(coachesHome.includes('https://www.sovrngrowth.com/img/og-one-light.jpg'), 'verify-build: home must use the One Light link-preview image');
 {
-  const foundersOg = await sharp(new URL('../dist/img/og-founders.png', import.meta.url).pathname).metadata();
-  assert.ok(foundersOg.width === 1200 && foundersOg.height === 630, 'verify-build: the founders link-preview image must be 1200x630');
+  const lightOg = await sharp(new URL('../dist/img/og-one-light.jpg', import.meta.url).pathname).metadata();
+  assert.ok(lightOg.width === 1200 && lightOg.height === 630, 'verify-build: the One Light link-preview image must be 1200x630');
 }
 assert.ok(restorationHome.includes("Stop renting software that doesn't fit your shop."), 'verify-build: restoration home page missing');
 assert.ok(restorationHome.includes('href="/privacy/"') && restorationHome.includes('href="/terms/"'), 'verify-build: restoration home must link the privacy policy and terms');
@@ -150,17 +153,6 @@ for (const page of ['index.html', 'privacy/index.html', 'terms/index.html']) {
     `verify-build: ${page} must name Lux Eterna LLC`
   );
 }
-// Final positioning: the central message, the three mechanisms and a clear "who we work with". No public guarantee.
-for (const line of [
-  'Generate more business from the audience you’ve already earned.',
-  'Understand your buyers.',
-  'Turn interest into opportunity.',
-  'Improve what converts.',
-  'Who we work with',
-]) {
-  assert.ok(coachesHome.includes(line), `verify-build: home is missing "${line}"`);
-}
-assert.ok(!/guarantee/i.test(coachesHome), 'verify-build: home must not mention a guarantee (the qualified-call guarantee is deferred; go-live terms live in the agreement)');
 // Privacy discloses the Instagram assistant, sales-call transcripts and AI tools, with the no-training check and 30-day deletion.
 {
   const privacy = readFileSync(new URL('../dist/privacy/index.html', import.meta.url), 'utf8');
