@@ -2,9 +2,15 @@
 
 The site behind sovrngrowth.com.
 
-- `/` is the dental implant landing page. It's a single static file at
-  `site-root/index.html` (with `robots.txt` and `sitemap.xml` beside it),
-  copied into `dist/` at the end of the build.
+- `/` is the SOVRN Growth home page (masterclass enrollment systems for
+  transformational founders). It is served as one static file,
+  `site-root/index.html`, with its fonts in `site-root/fonts/growth/` and its
+  images in `site-root/img/growth/`. Its source lives in `home/`. To rebuild it:
+  `cd home && PRODUCTION=1 OUT=../site-root node build.js`. Only those files
+  are written; every other page under `site-root/` is left alone.
+- `/dental/`, `/restoration/`, `/p/…`, `/demo/…`, `/proposal/…`, `/agreement/…`,
+  `/privacy/` and `/terms/` are static pages under `site-root/`, copied into
+  `dist/` at the end of the build.
 - `/hvac/` is the original HVAC response-layer site, kept as an archive. It's
   the React app in `src/`, built with Vite's `base: '/hvac/'` into `dist/hvac/`,
   and it's marked `noindex`.

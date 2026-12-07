@@ -1,0 +1,63 @@
+<section class="econ t-ink" id="economics">
+  <div class="dome dome-ink" data-dome aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="h2 econ-h">What could your business become with more revenue and more time?</h2>
+    <p class="body econ-p">Explore your growth potential. Adjust the assumptions to reflect your business.</p>
+
+    <form class="econ-grid" data-calc>
+      <div class="calc">
+        <fieldset class="calc-set">
+          <legend>Your business today</legend>
+          <div class="calc-row">
+            <label for="c-talks">Monthly sales conversations</label><output for="c-talks">50</output>
+            <input class="rng" type="range" id="c-talks" data-c="talks" min="0" max="100" step="1" value="50">
+          </div>
+          <div class="calc-row">
+            <label for="c-conv">Enrollment conversion rate</label><output for="c-conv">25%</output>
+            <input class="rng" type="range" id="c-conv" data-c="conv" min="0" max="100" step="1" value="25">
+          </div>
+          <div class="calc-row">
+            <label for="c-price">Collected revenue per enrollment</label><output for="c-price">$8,000</output>
+            <input class="rng" type="range" id="c-price" data-c="price" min="500" max="30000" step="500" value="8000">
+          </div>
+          <div class="calc-row">
+            <label for="c-hours">Weekly founder hours spent on acquisition</label><output for="c-hours">20</output>
+            <input class="rng" type="range" id="c-hours" data-c="hours" min="0" max="40" step="1" value="20">
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-set calc-if">
+          <legend>What if</legend>
+          <div class="calc-row">
+            <label for="c-conv2">Your conversion rate became</label><output for="c-conv2">35%</output>
+            <input class="rng" type="range" id="c-conv2" data-c="conv2" min="0" max="100" step="1" value="35">
+            <p class="calc-try"><span>Try</span><button type="button" data-try="35" aria-pressed="true">35%</button><button type="button" data-try="45" aria-pressed="false">45%</button></p>
+          </div>
+          <div class="calc-row">
+            <label for="c-hours2">Your weekly hours on acquisition became</label><output for="c-hours2">10</output>
+            <input class="rng" type="range" id="c-hours2" data-c="hours2" min="0" max="40" step="1" value="10">
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="result">
+        <p class="result-flag">Hypothetical scenario</p>
+        <div class="rb">
+          <span>Potential additional monthly revenue</span>
+          <b data-r="rev">$40,000</b>
+        </div>
+        <div class="rb">
+          <span>Potential founder hours reclaimed</span>
+          <b><span data-r="hrs">43</span><small>a month</small></b>
+        </div>
+        <figure class="hours">
+          <div class="hours-grid" data-hours aria-hidden="true"></div>
+          <figcaption data-r="cap">10 of your 20 weekly hours, returned to you.</figcaption>
+        </figure>
+        <div class="result-cta">
+          <button type="button" class="btn btn-solid" data-scenario>Book with this scenario</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>

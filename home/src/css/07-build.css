@@ -1,0 +1,87 @@
+/* What we build. Daylight again. One drawing told in five beats: the words change on the left
+   while the staircase on the right repairs itself and comes to life. */
+.build{position:relative}
+.build-in{display:grid;grid-template-columns:minmax(0,4.7fr) minmax(0,7.3fr);gap:clamp(24px,3.5vw,56px);align-items:center}
+.build-art{margin-right:calc(var(--gutter) * -.6)}
+.beats{display:grid;gap:clamp(40px,7vh,72px)}
+.beat .body{margin-top:1.2rem;max-width:30rem}
+.beat .btn{margin-top:1.7rem}
+.beat-n{display:flex;align-items:center;gap:.7rem;margin-bottom:1.3rem;font:600 .875rem/1 var(--sans)}
+.beat-n i{display:grid;place-items:center;flex:none;min-width:2.1rem;height:2.1rem;padding:0 .5rem .1em;border:1.5px solid currentColor;border-radius:999px;font:italic 400 1rem/1 var(--serif)}
+.beat-h{font-size:clamp(1.8rem,3.05vw,2.95rem)}
+.beat-tag{margin-top:1.1rem;font:italic 400 1.4rem/1.2 var(--serif)}
+
+.stairs{display:block;width:100%;height:auto;overflow:visible}
+.st-cone{fill:#fff}
+.st-lamp{fill:#fff;stroke:#000;stroke-width:1.5}
+.st-ghost path{fill:none;stroke:#000;stroke-width:1.2;stroke-dasharray:3 4;vector-effect:non-scaling-stroke}
+.st-light{fill:#fff}
+.st-need{fill:none;stroke:#000;stroke-width:1.6;stroke-dasharray:5 5}
+.st-new{fill:#fff;stroke:#000;stroke-width:1.5}
+.st-num{font:italic 400 34px/1 var(--serif);fill:#fff}
+.st-num-k{fill:#000}
+.st-found{fill:#fff}
+.st-rail{fill:none;stroke:#fff;stroke-width:1.6;transition:stroke-width .6s var(--ease)}
+.stairs.is-one .st-rail{stroke-width:2.8}
+.st-node circle{fill:#fff}
+.st-ip rect,.st-ip path,.st-ip circle{fill:#fff;stroke:#000;stroke-width:1.5;stroke-linejoin:round}
+.st-string{fill:none;stroke:#000;stroke-width:1.2}
+.st-sail{fill:#fff;stroke:#000;stroke-width:1.5;stroke-linejoin:round}
+
+/* The system, part by part. Each chapter adds one; at the end the three close into a single piece. */
+.sys{display:flex;gap:6px;margin:0 0 clamp(22px,3.6vh,36px);padding:0;max-width:27rem;transition:gap .6s var(--ease)}
+.sys button{position:relative;flex:1 1 0;display:flex;align-items:center;gap:.5rem;min-width:0;min-height:44px;padding:.3rem .7rem;border:1.25px dashed rgb(0 0 0 / .45);font:600 .8125rem/1.1 var(--sans);color:rgb(0 0 0 / .6);text-align:left;cursor:pointer;transition:background-color .5s ease,color .5s ease,border-color .5s ease}
+.sys button:hover{border-style:solid;border-color:#000;color:#000}
+.sys i{flex:none;font:italic 400 1rem/1 var(--serif);min-width:1.1rem}
+.sys .is-on{border:1.25px solid #000;background:#000;color:var(--cream)}
+.sys .is-on:hover{color:var(--cream)}
+/* the chapter on screen: its part points down at the words it belongs to */
+.sys button[aria-pressed="true"]{border-style:solid;border-color:#000;color:#000}
+.sys button[aria-pressed="true"].is-on{color:var(--cream)}
+.sys button[aria-pressed="true"]::after{content:"";position:absolute;left:1.1rem;bottom:-9px;border:7px solid transparent;border-bottom:0;border-top-color:#000}
+.sys button:focus-visible{outline:2px solid #000;outline-offset:3px}
+.sys.is-one{gap:0}
+.no-js .sys{display:none}
+
+/* Without motion every beat is on the page, beside the finished drawing. */
+html:not(.motion) .build{padding:clamp(56px,9vh,110px) 0 0}
+html:not(.motion) .build-in{align-items:start}
+html:not(.motion) .build-art{position:sticky;top:24px}
+
+/* With motion the chapter is pinned for a short stretch and the beats take turns. */
+.motion .build-track{height:calc(100vh + 116vh)}
+.motion .build-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;align-content:center}
+.motion .build-fit{padding:20px 0}
+.motion .beats{gap:0}
+.motion .beat{grid-area:1 / 1;align-self:center;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .4s ease,transform .5s var(--ease),visibility 0s .4s}
+.motion .beat.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .55s ease .14s,transform .7s var(--ease) .14s,visibility 0s}
+
+@media (max-width:999px){
+  .build-in{grid-template-columns:minmax(0,1fr);gap:20px}
+  .build-art{order:-1;max-width:560px;width:100%;margin:0 auto}
+  html:not(.motion) .build-art{position:static}
+  .motion .beats{min-height:19.5rem}
+  .motion .beat{align-self:start}
+  .beat-h{font-size:clamp(1.6rem,6.2vw,2.2rem)}
+  .beat .body{margin-top:.9rem}
+  .beat-n{margin-bottom:.9rem}
+  .sys{margin-bottom:1.15rem;max-width:none}
+  .sys button{padding:.3rem .5rem;gap:.35rem;font-size:.75rem}
+  .st-rail{stroke-width:3.2}
+  .stairs.is-one .st-rail{stroke-width:4.6}
+  .st-num{font-size:44px}
+}
+
+/* The scope of the engagement, for those who want it. */
+.scope{padding-top:clamp(20px,4vh,44px);padding-bottom:clamp(72px,12vh,140px)}
+.scope-d{border-top:1.5px solid #000;border-bottom:1px solid var(--cream-line)}
+.scope-d summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0;cursor:pointer;font:600 .9375rem/1.2 var(--sans);list-style:none}
+.scope-d summary::-webkit-details-marker{display:none}
+.scope-d summary::after{content:"";flex:none;width:.65rem;height:.65rem;margin-right:.35rem;border-right:1.5px solid #000;border-bottom:1.5px solid #000;transform:translateY(-2px) rotate(45deg);transition:transform .3s var(--ease)}
+.scope-d[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.scope-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem clamp(24px,5vw,88px);padding:.5rem 0 1.9rem}
+.scope-list{display:grid;gap:.6rem;align-content:start}
+.scope-list li{position:relative;padding-left:1.5rem;font:400 clamp(1.15rem,1.5vw,1.3rem)/1.25 var(--serif);letter-spacing:-.01em}
+.scope-list li::before{content:"";position:absolute;left:0;top:.42em;width:.6rem;height:.6rem;border:1.5px solid #000;border-radius:50%}
+.scope-terms{display:grid;gap:.6rem;align-content:start;font-size:.9375rem;line-height:1.5;color:var(--body)}
+@media (max-width:760px){.scope-in{grid-template-columns:minmax(0,1fr)}}

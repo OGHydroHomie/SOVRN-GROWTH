@@ -1,0 +1,138 @@
+/* The iris: daylight closes to a point, then opens onto the interior. Film grammar, on the scroll wheel. */
+.iris{position:relative;height:135vh}
+.iris-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center;background:var(--cream)}
+.iris-disc{position:absolute;left:50%;top:50%;width:150vmax;height:150vmax;margin:-75vmax 0 0 -75vmax;border-radius:50%;background:#000;transform:scale(var(--iris,1))}
+.iris-line{position:relative;padding:0 var(--gutter);font:340 clamp(2.3rem,5.4vw,5.2rem)/1.02 var(--serif);letter-spacing:-.026em;text-align:center;color:#fff;mix-blend-mode:difference}
+.iris-line span{display:block;opacity:.55}
+.no-js .iris,.still .iris{height:auto}
+.no-js .iris-stage,.still .iris-stage{position:relative;height:64vh}
+
+/* The demonstration: what your audience meets, one stage at a time, and what your business learns from it. */
+.demo{position:relative;padding:clamp(36px,6vh,64px) 0 clamp(20px,4vh,40px)}
+.demo-top{display:flex;align-items:center;justify-content:space-between;gap:.9rem 2rem;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;padding:4px;border:1px solid var(--ink-line);border-radius:999px;max-width:100%}
+.tabs button{display:flex;align-items:center;gap:.5rem;padding:.42rem .95rem .42rem .42rem;border-radius:999px;font:600 .8125rem/1 var(--sans);color:var(--fog);transition:background-color .3s,color .3s}
+.tabs button i{display:grid;place-items:center;flex:none;width:1.6rem;height:1.6rem;border-radius:50%;border:1.5px solid currentColor;font:italic 400 .85rem/1 var(--serif);padding-bottom:.08em}
+.tabs button:hover{color:var(--cream)}
+.tabs button[aria-selected="true"]{background:var(--cream);color:#000}
+.demo-skip{color:var(--fog);font-size:.875rem}
+.demo-skip:hover{color:var(--cream)}
+
+.demo-grid{display:grid;grid-template-columns:minmax(0,1fr);margin-top:28px}
+.st-h{font-size:clamp(1.9rem,3.05vw,2.85rem)}
+.st .body{margin-top:1rem;max-width:25rem}
+.st-biz{margin-top:.8rem;font:italic 400 1rem/1.4 var(--serif);color:var(--fog)}
+.st + .st{margin-top:2.5rem}
+.st-aud{margin-top:.9rem;font:italic 400 1rem/1.4 var(--serif);color:var(--cream)}
+.st-aud + .st-biz{margin-top:.25rem}
+.js .st-biz,.js .st-aud{display:none}
+.js .st{display:none;margin-top:0}
+.js .st.is-on{display:block}
+.motion .st.is-on > *{animation:rise .7s var(--ease) both}
+.motion .st.is-on > .body{animation-delay:80ms}
+.demo-nav{display:flex;gap:.6rem;margin-top:1.7rem}
+.step-b{min-height:46px;padding:.4rem 1.25rem;border:1.5px solid var(--ink-line);border-radius:2px;font:600 .875rem/1 var(--sans);color:var(--cream);transition:border-color .25s,background-color .25s,color .25s,transform .15s}
+.step-b:hover:not(:disabled){border-color:var(--cream)}
+.step-b:active:not(:disabled){transform:scale(.97)}
+.step-b:disabled{color:#5E584E;cursor:default}
+.step-next{background:var(--cream);border-color:var(--cream);color:#000;min-width:6.4rem}
+.step-next:hover{background:#fff}
+.no-js .demo-nav,.no-js .biz-more-b,.no-js .room-go{display:none}
+
+.pane-l{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:34px;margin-bottom:.6rem;font:600 .8125rem/1 var(--sans);color:var(--fog)}
+/* Each stage names what it gives the guest, beside what it gives the business. */
+.pane-say{margin:-.15rem 0 .75rem;font:400 1.0625rem/1.3 var(--serif);letter-spacing:-.006em;color:var(--cream);text-wrap:balance}
+.no-js .pane-say{display:none}
+.swap{display:flex;gap:.25rem}
+.swap button{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;color:var(--fog);transition:color .2s,background-color .25s}
+.swap .glyph{width:17px;height:17px}
+.swap button:hover{color:var(--cream)}
+.swap button[aria-pressed="true"]{color:#000;background:var(--cream)}
+.no-js .swap{display:none}
+
+/* The wire: what the guest does travels to the founder. */
+.wire{position:relative;background:#4A453C}
+.wire i{position:absolute;width:9px;height:9px;border-radius:50%;background:#fff;opacity:0}
+@keyframes wire-x{0%{left:0;opacity:1}75%{opacity:1}100%{left:calc(100% - 9px);opacity:0}}
+@keyframes wire-y{0%{top:0;opacity:1}75%{opacity:1}100%{top:calc(100% - 9px);opacity:0}}
+
+.biz-card{padding:1.15rem 1.2rem 1.1rem;border:1px solid var(--ink-line);border-radius:10px}
+.biz-benefit{font:400 clamp(1.2rem,1.55vw,1.42rem)/1.2 var(--serif);letter-spacing:-.012em;text-wrap:balance}
+.biz-fact{margin-top:.85rem;padding-top:.85rem;border-top:1px solid var(--ink-line);font-size:.9375rem;line-height:1.45;color:#fff}
+.biz-fact.flash{animation:flash 1.1s ease .45s both}
+@keyframes flash{0%{color:#000;background:#fff;box-shadow:0 0 0 5px #fff}100%{color:#fff;background:transparent;box-shadow:0 0 0 5px transparent}}
+.biz-more-b{margin-top:.8rem;padding:.3rem 0;font:600 .8125rem/1 var(--sans);color:var(--fog);text-decoration:underline;text-underline-offset:4px}
+.biz-more-b:hover{color:var(--cream)}
+.biz-more-b[hidden]{display:none}
+.biz-more{margin-top:.7rem}
+.biz-rows{display:grid;gap:.42rem;margin:0}
+.biz-rows div{display:grid;grid-template-columns:6.2rem minmax(0,1fr);gap:.6rem;font-size:.8125rem;line-height:1.4}
+.biz-rows dt{color:var(--fog)}
+.biz-rows dd{color:var(--cream)}
+.biz-ill{font:italic 400 .9375rem/1.3 var(--serif);color:var(--fog);margin-bottom:.6rem}
+.biz-bars{display:grid;gap:.5rem}
+.biz-bars div{display:grid;grid-template-columns:5.8rem minmax(0,1fr) 2.4rem;align-items:center;gap:.5rem;font-size:.8125rem;color:var(--cream)}
+.biz-bars i{height:6px;background:linear-gradient(#fff,#fff) 0 0 / var(--w) 100% no-repeat,var(--ink-line)}
+.biz-bars b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.motion .biz.is-in .biz-card{animation:biz-in .7s var(--ease) .3s both}
+@keyframes biz-in{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+.demo-cap{margin-top:1rem}
+
+@media (min-width:1080px){
+  .demo-grid{grid-template-columns:minmax(0,300fr) minmax(0,560fr) 34px minmax(0,270fr);align-items:start}
+  .demo-copy{padding:44px 40px 0 0}
+  .st-stack{min-height:17.5rem}
+  .demo .xp{height:540px}
+  .wire{align-self:center;height:1px;margin-top:6px}
+  .wire i{left:0;top:-4px}
+  .wire.go i{animation:wire-x .7s var(--ease)}
+  .biz{align-self:center;padding-bottom:28px}
+  .demo-cap{text-align:center}
+  /* With motion, the chapter is pinned for a short stretch and scrolling moves through the stages. */
+  .motion .demo{height:calc(100vh + 125vh);padding:0}
+  .motion .demo-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;align-content:center}
+  .motion .demo-fit{padding:18px 0 12px}
+}
+@media (max-width:1079px){
+  .demo-in{max-width:680px}
+  .demo-copy{display:contents}
+  .st-stack{order:1}
+  .demo-dev{order:2;margin-top:26px}
+  .wire{order:3;justify-self:center;width:1px;height:28px;margin:4px 0}
+  .wire i{left:-4px;top:0}
+  .wire.go i{animation:wire-y .7s var(--ease)}
+  .biz{order:4}
+  .demo-nav{order:5}
+  .demo-nav .step-b{flex:1}
+  .motion .biz.is-in .biz-card{animation-name:rise}
+  .demo .xp-view{min-height:372px}
+  .pane-say{min-height:2.6em}
+}
+@media (max-width:560px){
+  .tabs{width:100%;justify-content:space-between}
+  .tabs button{padding:.42rem}
+  .tabs button[aria-selected="true"]{padding-right:.95rem}
+  .tabs button:not([aria-selected="true"]) span{display:none}
+}
+
+/* After the demonstration: one line, and the way to a conversation. */
+.after{padding:clamp(32px,6vh,64px) 0 clamp(56px,9vh,96px)}
+.after-in{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1.2rem 3rem}
+.after-h{max-width:21ch}
+.after-p{max-width:25rem;color:var(--fog)}
+/* The whole enrollment journey, as one line of seven steps. */
+.flow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:clamp(28px,5vh,52px) 0 clamp(28px,5vh,48px);padding:0;list-style:none;counter-reset:f;border-top:1px solid var(--cream)}
+.flow li{position:relative;counter-increment:f;padding:1.05rem 1rem 0 0}
+.flow li::before{content:"";position:absolute;left:0;top:-4.5px;width:8px;height:8px;border-radius:50%;background:var(--cream)}
+.flow b{display:block;font:400 1.3rem/1.15 var(--serif);letter-spacing:-.012em;color:var(--cream)}
+.flow b::before{content:counter(f);display:block;margin-bottom:.45rem;font:600 .75rem/1 var(--sans);letter-spacing:0;color:var(--fog);font-variant-numeric:tabular-nums}
+.flow span{display:block;margin-top:.45rem;font-size:.875rem;line-height:1.45;color:var(--fog);text-wrap:pretty}
+@media (max-width:1099px){
+  .flow{grid-template-columns:minmax(0,1fr);border-top:0;border-left:1px solid var(--cream);margin-left:4px}
+  .flow li{display:grid;grid-template-columns:6.6rem minmax(0,1fr);column-gap:.9rem;align-items:baseline;padding:.5rem 0 .5rem 1.1rem}
+  .flow li::before{left:-4.5px;top:.95rem}
+  .flow b{font-size:1.15rem}
+  .flow b::before{display:inline;margin:0 .55rem 0 0}
+  .flow span{margin-top:0}
+  .after-book{width:100%;max-width:26rem}
+}

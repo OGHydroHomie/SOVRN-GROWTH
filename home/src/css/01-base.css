@@ -1,0 +1,113 @@
+:root{
+  /* Light falls down the page. Daylight chapters sit on cream, interior chapters on black.
+     White is reserved for light itself and for the things we build. */
+  --cream:#F2EBDD; --cream-deep:#E7DDCA; --cream-line:#CDC1AA;
+  --ink:#000; --ink-raise:#15130F; --ink-line:#34302A;
+  --white:#fff; --stone:#685F51; --fog:#A9A192;
+  --serif:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
+  --gutter:clamp(20px,5vw,72px);
+  --ease:cubic-bezier(.2,.7,.1,1);
+  color-scheme:light;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html.motion{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main{display:block;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,h4,p,figure,dl,dd,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+::selection{background:#000;color:var(--cream)}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Two tones. Every chapter declares one. */
+.t-cream{background:var(--cream);color:var(--ink);--bg:var(--cream);--fg:var(--ink);--soft:var(--stone);--rule:var(--cream-line);--body:#26231E}
+.t-ink{background:var(--ink);color:var(--cream);--bg:var(--ink);--fg:var(--cream);--soft:var(--fog);--rule:var(--ink-line);--body:#D9D1C1}
+.wrap{width:100%;max-width:1360px;margin:0 auto;padding:0 var(--gutter)}
+
+/* Type */
+.h2{font:340 clamp(2.05rem,3.75vw,3.6rem)/1.03 var(--serif);letter-spacing:-.023em;text-wrap:balance}
+.h2 .soft,.h3 .soft{color:var(--soft)}
+.h2 em{font-style:italic}
+.nb{white-space:nowrap}
+.h3{font:380 clamp(1.5rem,2.15vw,2rem)/1.1 var(--serif);letter-spacing:-.016em;text-wrap:balance}
+.body{max-width:34rem;color:var(--body)}
+.body + .body{margin-top:1em}
+.prose p{font:400 clamp(1.15rem,1.45vw,1.3rem)/1.5 var(--serif);max-width:33rem;color:var(--body)}
+.prose p + p{margin-top:1em}
+.small{font-size:.875rem;line-height:1.5;color:var(--soft)}
+.note{font:italic 400 .9375rem/1.45 var(--serif);color:var(--soft)}
+
+.eyebrow{font:600 .75rem/1.35 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:1.4rem}
+.glyph{display:block;width:1.5rem;height:1.5rem;flex:none}
+
+/* The horizon between two chapters: a dome of the next tone rises out of the last one. */
+.dome{position:absolute;left:-12%;right:-12%;top:calc(-8vw + 1px);height:8vw;background:var(--bg);border-radius:50% 50% 0 0 / 100% 100% 0 0;transform-origin:50% 100%;transform:scaleY(var(--dome,1))}
+.dome-ink{background:#000}
+
+/* Buttons. Hover lets light sweep across. */
+.btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:.6rem 1.65rem;border:1.5px solid var(--fg);border-radius:2px;font:600 .9375rem/1.15 var(--sans);letter-spacing:.005em;text-decoration:none;text-align:center;color:var(--fg);overflow:hidden;transition:color .35s var(--ease),transform .2s var(--ease)}
+.btn::before{content:"";position:absolute;inset:-1px;z-index:-1;background:var(--white);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease)}
+.btn:hover::before,.btn:focus-visible::before{transform:scaleX(1)}
+.btn:hover,.btn:focus-visible{color:#000}
+.btn:active{transform:scale(.985)}
+.btn-solid{background:var(--fg);color:var(--bg)}
+.btn-sm{min-height:42px;padding:.4rem 1.05rem;font-size:.8125rem}
+.t-cream .btn:hover,.t-cream .btn:focus-visible{border-color:#000}
+
+/* Text link with an oculus that fills on hover. */
+.olink{display:inline-flex;align-items:center;gap:.65rem;font:600 .9375rem/1.2 var(--sans);text-decoration:none;padding:.5rem 0;color:var(--fg)}
+.olink::before{content:"";flex:none;width:1rem;height:1rem;border:1.5px solid currentColor;border-radius:50%;background:radial-gradient(circle,currentColor 0 40%,transparent 44%);background-size:0 0;background-position:center;background-repeat:no-repeat;transition:background-size .35s var(--ease)}
+.olink span{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:3px;transition:background-size .4s var(--ease)}
+.olink:hover::before,.olink:focus-visible::before{background-size:100% 100%}
+.olink:hover span{background-size:0 1px;background-position:100% 100%}
+
+/* Range inputs */
+.rng{--v:50%;appearance:none;-webkit-appearance:none;width:100%;height:28px;margin:0;background:transparent;cursor:pointer;display:block}
+.rng::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,var(--fg) 0 var(--v),var(--rule) var(--v) 100%)}
+.rng::-moz-range-track{height:2px;background:linear-gradient(to right,var(--fg) 0 var(--v),var(--rule) var(--v) 100%)}
+.rng::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-9px;border-radius:50%;background:var(--white);border:1.5px solid var(--fg);box-shadow:0 0 0 0 rgba(0,0,0,0);transition:transform .2s var(--ease),box-shadow .2s}
+.rng::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:var(--white);border:1.5px solid var(--fg);transition:transform .2s var(--ease)}
+.rng:hover::-webkit-slider-thumb{transform:scale(1.15)}
+.rng:active::-webkit-slider-thumb{transform:scale(1.3);background:var(--fg)}
+.rng:hover::-moz-range-thumb{transform:scale(1.15)}
+.rng:active::-moz-range-thumb{transform:scale(1.3);background:var(--fg)}
+.rng:focus-visible{outline:none}
+.rng:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--fg)}
+
+/* Navigation: present at the top, out of the way while you read, back when you scroll up. */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:2rem;padding:1rem var(--gutter);color:var(--ink);--fg:var(--ink);--bg:var(--cream);transition:transform .5s var(--ease),background-color .3s,color .3s}
+.nav.on-ink{color:var(--cream);--fg:var(--cream);--bg:var(--ink)}
+.nav.is-solid{background:var(--bg)}
+.nav.is-away{transform:translateY(-102%)}
+.brand{display:block;line-height:0;text-decoration:none;margin-right:auto}
+.brand svg{display:block;width:76px;height:auto;overflow:visible}
+.brand text{fill:currentColor;font-family:var(--sans)}
+.nav-links{display:flex;gap:1.75rem;font:500 .875rem/1 var(--sans)}
+.nav-links a{text-decoration:none;padding:.5rem 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s var(--ease)}
+.nav-links a:hover,.nav-links a[aria-current="true"]{background-size:100% 1px}
+@media (max-width:1099px){.nav-links{display:none}}
+@media (max-width:520px){.nav .btn-sm{padding:.4rem .8rem;font-size:.75rem;min-height:38px}.brand svg{width:64px}}
+
+/* Paper grain, fixed, very faint. Print rather than screen. */
+.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (max-width:760px){.grain{display:none}}
+
+/* Scene paint, shared by every drawing */
+svg .ink{fill:#000}
+svg .light{fill:#fff}
+.sun-disc{fill:#fff;stroke:#000;stroke-width:1.6}
+.sun-ring line{stroke:#000;stroke-width:1.3}
+.rays-sky line{stroke:#000;stroke-width:1.3}
+.rays-wall line{stroke:#fff;stroke-width:1.3}
+.rays-fall line{stroke:#fff;stroke-width:1.4;stroke-dasharray:2 7;stroke-linecap:round}
+.motion .sun-ring{animation:turn 160s linear infinite}
+.motion .rays-fall line{animation:fall 2.4s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes fall{to{stroke-dashoffset:-18}}

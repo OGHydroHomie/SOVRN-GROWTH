@@ -1,0 +1,88 @@
+/* i. The promise. Copy on the left in daylight; the wall, the sun and its shadow on the right.
+   The shadow reaches the bottom edge and becomes the next chapter. */
+.hero{position:relative;height:clamp(640px,100svh,62.5vw);overflow:hidden}
+.hero-art{position:absolute;inset:0}
+.scene{display:block}
+.scene-d{position:absolute;right:0;bottom:-1px;height:calc(100% + 1px);width:auto;max-width:none;aspect-ratio:2.4}
+.scene-m{display:none}
+.hero-copy{position:relative;z-index:1;margin-left:var(--gutter);width:min(54vw,50rem);padding-top:clamp(88px,15vh,176px)}
+.hero-eyebrow{font:600 .75rem/1.35 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:1.4rem}
+.hero-title{font:340 clamp(2.5rem,min(4.3vw,9vh),5rem)/1.03 var(--serif);letter-spacing:-.026em;text-wrap:balance;max-width:12.6em;margin-bottom:1.5rem}
+.hero-title em{font-style:italic}
+.hero-sub{font-size:clamp(1rem,1.2vw,1.125rem);line-height:1.55;max-width:33rem;color:var(--body);margin-bottom:2.1rem;text-wrap:pretty}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.9rem}
+.hero-own{font:italic 400 clamp(1.2rem,1.55vw,1.45rem)/1.25 var(--serif);letter-spacing:-.008em;margin-top:1.7rem}
+.btn-lg{min-height:62px;padding:.7rem 2.2rem;font-size:1.0625rem}
+
+/* The sun arrives quietly. Its light multiplies only as the visitor moves toward the experience below. */
+.scene{--mult:0}
+.scene .rays-sky,.scene .rays-wall,.scene .rays-fall,.scene .sc-lit{opacity:var(--mult)}
+.scene .sc-oc{opacity:calc(.13 + .87 * var(--mult))}
+
+/* Opening sequence: words rise into place while the sun comes up behind the wall. Plays once, ends at rest. */
+/* Each word is masked while it rises. The mask is wider and deeper than the letters so no ascender, descender or italic overhang is ever cut. */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.14em .07em .26em;margin:-.14em -.07em -.26em}
+.w > span{display:inline-block}
+.motion .hero .w > span{animation:word 1.05s var(--ease) both;animation-delay:calc(var(--i) * 42ms + 150ms)}
+.motion .hero .rise{animation:rise 1s var(--ease) both;animation-delay:calc(var(--d,0) * 110ms + 700ms)}
+@keyframes word{from{transform:translateY(108%)}to{transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+@media (max-width:1099px){
+  .hero{height:auto;overflow:visible;display:flex;flex-direction:column}
+  .hero-art{order:2}
+  .hero-copy{width:auto;margin:0;padding:clamp(96px,16vh,128px) var(--gutter) 0}
+  .hero-own{max-width:none}
+  .hero-art{position:relative;inset:auto;margin-top:clamp(36px,7vw,64px);line-height:0}
+  .scene-d{display:none}
+  .scene-m{display:block;width:100%;height:auto;margin-bottom:-1px}
+  .hero-title{font-size:clamp(2.3rem,9.4vw,4.2rem);line-height:1.04;max-width:none}
+  .hero-sub{max-width:36rem}
+  .hero-cta .btn{flex:1 1 100%;max-width:26rem}
+}
+
+/* The opening experience. One pool of light, seen from inside: it lands as a product surface. */
+.room{position:relative;padding:clamp(28px,6vh,72px) 0 max(96px,calc(12vw + 20px))}
+.room-grid{display:grid;grid-template-columns:minmax(0,4.5fr) minmax(0,7fr);grid-template-rows:auto 1fr;column-gap:clamp(32px,5.5vw,96px);row-gap:clamp(26px,4.4vh,46px);align-items:start}
+.room-copy{grid-column:1;grid-row:1}
+.pick{grid-column:1;grid-row:2}
+.room-stage{grid-column:2;grid-row:1 / 3;align-self:center;position:relative;min-width:0}
+.room-copy .body{margin-top:1.3rem}
+.room-go{margin-top:1.7rem}
+.room-frame{--land:1;transform:scale(calc(.82 + .18 * var(--land)),calc(.14 + .86 * var(--land)));border-radius:calc(14px + (1 - var(--land)) * 47%);background:#fff;overflow:hidden;transform-origin:50% 12%}
+.room-frame > *{opacity:calc((var(--land) - .72) * 3.6)}
+.room .cap{margin-top:1rem;text-align:right}
+.cap{font:italic 400 .9375rem/1.4 var(--serif);color:var(--soft)}
+
+/* Four brands to choose from. Each name is set in its own brand's type. */
+.pick-h{font:italic 400 clamp(1.15rem,1.5vw,1.35rem)/1.25 var(--serif);margin-bottom:.85rem}
+.pick-list{display:grid;border-top:1px solid var(--ink-line)}
+.pick-b{display:grid;grid-template-columns:1.7rem minmax(0,1fr);column-gap:.95rem;align-items:center;text-align:left;padding:.72rem .25rem .78rem 0;border-bottom:1px solid var(--ink-line);color:var(--fog);transition:color .3s,padding-left .4s var(--ease),box-shadow .3s}
+.pick-b .glyph{grid-row:1 / 3;width:1.55rem;height:1.55rem}
+.pick-k{font:500 .8125rem/1.3 var(--sans)}
+.pick-n{margin-top:.12rem}
+.pick-b:hover{color:var(--cream);padding-left:.35rem}
+.pick-b[aria-checked="true"]{color:#fff;padding-left:.9rem;box-shadow:inset 3px 0 0 #fff}
+.n-freedom{font:800 1rem/1.2 var(--sans);letter-spacing:.005em;text-transform:uppercase}
+.n-vitality{font:italic 800 1.32rem/1.05 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.n-alignment{font:italic 500 1.42rem/1.05 "Cormorant Garamond",Georgia,serif}
+.n-coaching{font:500 1.14rem/1.2 "Fraunces",Georgia,serif;letter-spacing:-.01em}
+
+/* After the visitor has used the experience, the next line arrives. */
+.room-after{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem 2.5rem;margin-top:clamp(36px,6vh,64px);padding-top:clamp(24px,4vh,40px);border-top:1px solid var(--ink-line)}
+.room-after p{font:340 clamp(1.7rem,3vw,2.7rem)/1.08 var(--serif);letter-spacing:-.022em;max-width:30ch;text-wrap:balance}
+.js .room-after{display:none}
+.js .room.is-used .room-after{display:flex;animation:rise .9s var(--ease) both}
+
+@media (max-width:999px){
+  .room-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;row-gap:0}
+  .room-copy,.pick,.room-stage{grid-column:1;grid-row:auto}
+  .pick{margin-top:40px}
+  .pick-list{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:14px;border-top:0}
+  .pick-b{grid-template-columns:minmax(0,1fr);align-content:start;row-gap:.3rem;padding:.8rem .2rem .85rem;border-top:1px solid var(--ink-line);border-bottom:0}
+  .pick-b .glyph{grid-row:auto;width:1.35rem;height:1.35rem;margin-bottom:.15rem}
+  .pick-b:hover{padding-left:.2rem}
+  .pick-b[aria-checked="true"]{padding-left:.2rem;box-shadow:inset 0 3px 0 #fff}
+  .room-stage{margin-top:28px}
+  .room .cap{text-align:left}
+}

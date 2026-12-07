@@ -5,59 +5,67 @@ import sharp from 'sharp';
 // Home page: the dental implant landing page copied from site-root/.
 const home = readFileSync(new URL('../dist/dental/index.html', import.meta.url), 'utf8');
 const restorationHome = readFileSync(new URL('../dist/restoration/index.html', import.meta.url), 'utf8');
-// Home page: SOVRN Growth, One Light (signature masterclasses for purpose-led coaching and education founders).
+// Home page: SOVRN Growth, masterclass enrollment systems for transformational founders (source in home/).
 const coachesHome = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
-const homeText = coachesHome.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ');
+const homeText = coachesHome.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
 for (const line of [
-  'Your expertise.',
-  'Multiplied.',
-  'We transform your philosophy into signature masterclasses and interactive experiences designed to attract, educate and enroll your ideal clients.',
-  'Success should expand your life, not consume it.',
-  'Net acquisition cash per founder hour',
+  'Intelligent acquisition for transformational founders',
+  'Turn more of the audience you’ve already earned into paying clients.',
+  'We build intelligent masterclass enrollment systems around your methodology, helping you attract, engage and convert more prospective students without demanding more of your time.',
+  'Your expertise. Multiplied.',
+  'Experience It Yourself',
+  'Your audience shouldn’t have to buy before they feel your method work.',
+  'Explore your growth potential. Adjust the assumptions to reflect your business.',
+  'About SOVRN Growth',
+  'I spent my career in rooms where a single conversation was worth millions.',
+  'Now I engineer the experiences that make those conversations possible.',
+  'AI should empower human connection, not replace it.',
 ]) {
-  assert.ok(coachesHome.includes(line), `verify-build: home is missing "${line}"`);
+  assert.ok(homeText.includes(line), `verify-build: home is missing "${line}"`);
 }
 assert.ok(coachesHome.includes('<link rel="canonical" href="https://www.sovrngrowth.com/">'), 'verify-build: home must declare its canonical address');
 assert.ok(coachesHome.includes('href="/privacy/"') && coachesHome.includes('href="/terms/"'), 'verify-build: home must link the privacy policy and terms');
-// Prices, guarantees and partner thresholds stay on calls and in the agreement, never on the site.
-assert.ok(!/\$\s?\d/.test(homeText), 'verify-build: home must not show a price');
-for (const price of ['$6,000', '$12,000', '$18,000', '$6K', '$12K', '$18K', 'per month']) {
-  assert.ok(!coachesHome.includes(price), `verify-build: home must not show ${price}`);
+// Fees, payment terms and guarantees stay on calls and in the agreement, never on the site.
+// (The opportunity calculator shows hypothetical revenue figures, so dollar amounts as such are allowed.)
+for (const price of ['$6,000', '$12,000', '$18,000', '$6K', '$12K', '$18K', 'per month', 'upfront', 'up front']) {
+  assert.ok(!homeText.includes(price), `verify-build: home must not show ${price}`);
 }
 assert.ok(!/guarantee/i.test(coachesHome), 'verify-build: home must not mention a guarantee');
 assert.ok(!/placeholder/i.test(coachesHome), 'verify-build: placeholders appear only in previews, never on the home page');
-// The founder note launches without a portrait: no empty image frame.
-assert.ok(!/Portrait of Elijah|Founder portrait/i.test(coachesHome), 'verify-build: the founder section must not show an empty portrait placeholder');
-// The Oriel demonstration stays labelled as a fictional practice.
-assert.ok(
-  coachesHome.includes('>Fictional practice<') &&
-    coachesHome.includes('Oriel is a fictional practice, created to demonstrate our work. Its name, screens and words are invented.'),
-  'verify-build: the Oriel demonstration must stay labelled as fictional'
-);
-// Every booking button opens the Calendly link, and every in-page link lands on a section that exists.
+assert.ok(!/waitlist/i.test(coachesHome), 'verify-build: home must not offer a waitlist');
+// The calculator's figures are identified as hypothetical, and its arithmetic toggle is gone.
+assert.ok(coachesHome.includes('>Hypothetical scenario<') && !coachesHome.includes('class="math"'), 'verify-build: the calculator must be labelled hypothetical and carry no arithmetic toggle');
+// The sample experience carries one discreet label and no other disclaimers; no invented proof.
+assert.ok((coachesHome.match(/>Sample experience</g) || []).length === 2, 'verify-build: each device must carry the "Sample experience" label');
+assert.ok(!/scripted demonstration|Fictional brands|testimonial|accredited by/i.test(homeText), 'verify-build: home must not carry repeated disclaimers or invented proof');
+// The About section uses the founder's own photograph, never the earlier generated one.
+assert.ok(coachesHome.includes('src="/img/growth/founder.jpg"') && !/founder-placeholder/.test(coachesHome), 'verify-build: About must use the supplied founder photograph');
+// Every booking button opens the Calendly event directly, and every in-page link lands on a section that exists.
 {
   const calendly = 'https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1';
-  assert.ok((coachesHome.match(new RegExp(`href="${calendly}"`, 'g')) || []).length >= 4, 'verify-build: home booking buttons must use the Calendly link');
+  const books = [...coachesHome.matchAll(/<a [^>]*data-book[^>]*>/g)].map((m) => m[0]);
+  assert.ok(books.length >= 6 && books.every((a) => a.includes(`href="${calendly}?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=`)), 'verify-build: every home booking button must link straight to the Calendly event');
   for (const [, id] of coachesHome.matchAll(/href="#([^"]+)"/g)) {
     assert.ok(coachesHome.includes(`id="${id}"`), `verify-build: home links to #${id}, which does not exist`);
   }
 }
-// The artwork, the fonts and the link-preview image ship with the page; no outside font service.
-for (const [, file] of coachesHome.matchAll(/["\s](\/img\/one-light\/[^"\s,]+)/g)) {
+// The photographs, the fonts and the link-preview image ship with the page; no outside font service.
+for (const [, file] of coachesHome.matchAll(/["(](\/img\/growth\/[^"')\s]+)/g)) {
   assert.ok(existsSync(new URL(`../dist${file}`, import.meta.url)), `verify-build: dist${file} is missing`);
 }
-for (const [, font] of coachesHome.matchAll(/url\("?\/fonts\/([^")]+)"?\)/g)) {
-  assert.ok(existsSync(new URL(`../dist/fonts/${font}`, import.meta.url)), `verify-build: the home font ${font} is missing`);
+{
+  const fonts = [...coachesHome.matchAll(/url\("?\/fonts\/growth\/([^")]+)"?\)/g)].map((m) => m[1]);
+  assert.ok(fonts.length >= 11, 'verify-build: the home page must declare its self-hosted fonts');
+  for (const font of fonts) assert.ok(existsSync(new URL(`../dist/fonts/growth/${font}`, import.meta.url)), `verify-build: the home font ${font} is missing`);
 }
 assert.ok(!/fonts\.googleapis|fonts\.gstatic/.test(coachesHome), 'verify-build: home fonts are self-hosted');
-for (const font of ['libre-caslon-display-latin-400-normal.woff2', 'schibsted-grotesk-latin-wght-normal.woff2']) {
-  assert.ok(existsSync(new URL(`../dist/fonts/${font}`, import.meta.url)), `verify-build: dist/fonts/${font} is missing`);
-}
-assert.ok(coachesHome.includes('https://www.sovrngrowth.com/img/og-one-light.jpg'), 'verify-build: home must use the One Light link-preview image');
+assert.ok(coachesHome.includes('https://www.sovrngrowth.com/img/growth/og.jpg'), 'verify-build: home must use its own link-preview image');
 {
-  const lightOg = await sharp(new URL('../dist/img/og-one-light.jpg', import.meta.url).pathname).metadata();
-  assert.ok(lightOg.width === 1200 && lightOg.height === 630, 'verify-build: the One Light link-preview image must be 1200x630');
+  const og = await sharp(new URL('../dist/img/growth/og.jpg', import.meta.url).pathname).metadata();
+  assert.ok(og.width === 1200 && og.height === 630, 'verify-build: the home link-preview image must be 1200x630');
 }
+// No analytics or third-party script runs on the home page: nothing a visitor enters in the sample experience or the calculator leaves their browser.
+assert.ok(!/<script[^>]+src=/.test(coachesHome) && !/fetch\(|XMLHttpRequest|sendBeacon/.test(coachesHome), 'verify-build: the home page must not send visitor input anywhere');
 assert.ok(restorationHome.includes("Stop renting software that doesn't fit your shop."), 'verify-build: restoration home page missing');
 assert.ok(restorationHome.includes('href="/privacy/"') && restorationHome.includes('href="/terms/"'), 'verify-build: restoration home must link the privacy policy and terms');
 // Checkout asks buyers to accept the installation agreement, so the agreement page ships with the home page.
