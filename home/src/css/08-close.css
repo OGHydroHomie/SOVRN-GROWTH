@@ -6,6 +6,8 @@
 .shot-frame img{display:block;width:100%;height:100%;object-fit:cover}
 .founder .prose{margin-top:1.6rem}
 .founder .prose p{max-width:35rem}
+/* The turn of the story: its own line, in italic, with room around it. */
+.founder .prose .turn{margin:1.35em 0;font:italic 400 clamp(1.3rem,1.75vw,1.55rem)/1.3 var(--serif);letter-spacing:-.01em;color:inherit}
 .sig{margin-top:1.7rem;font:italic 400 1.6rem/1.1 var(--serif)}
 .sig span{display:block;margin-top:.4rem;font:500 .8125rem/1.4 var(--sans);font-style:normal;color:var(--soft)}
 .founder-book{margin-top:1.6rem}

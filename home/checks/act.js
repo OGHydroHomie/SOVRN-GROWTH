@@ -203,7 +203,8 @@ const { chromium } = require('playwright-core');
   const FOUNDER = ['I spent my career in rooms where a single conversation was worth millions.', 'Now I engineer the experiences that make those conversations possible.',
     'From closing six and seven-figure deals to collaborating with teams at Bain & Company, Google and AWS, my career took me inside ambitious businesses across healthcare, technology and private equity.',
     'I advised founders, helped develop custom technology and infrastructure, and brought solutions to life.',
-    'But the most valuable thing I learned wasn’t how to sell technology. / It was how to understand people.',
+    'But the most valuable thing I learned wasn’t how to sell technology.',
+    'It was how to understand people.',
     'Every founder has a vision. What fascinated me was discovering what stood between that vision and reality and building the right solution to close that distance.',
     'I founded SOVRN Growth to bring that understanding together with technology. To help people whose life’s work transforms others multiply their impact without sacrificing the freedom they built their businesses to create.',
     'When you book a conversation, you speak directly with me.', 'Elijah Pitts / Founder, SOVRN Growth'];
