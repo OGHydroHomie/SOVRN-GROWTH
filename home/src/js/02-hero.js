@@ -49,13 +49,4 @@
   }
   window.addEventListener('resize', wake);
   wake();
-
-  /* The working preview: a pool of light that opens into a product surface as it arrives. */
-  var room = S.$('[data-room]'), frame = S.$('[data-frame]');
-  if (room && frame && S.motion) {
-    S.scene(frame, function (t) {
-      var far = S.wide() ? 0.5 : 0.24;                 // on a phone the brand list sits just above, so the surface lands sooner
-      frame.style.setProperty('--land', S.inOut(S.map(t.y + t.vh, t.vh * 0.04, t.vh * far)).toFixed(3));
-    });
-  }
 })();

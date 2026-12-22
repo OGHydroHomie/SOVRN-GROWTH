@@ -8,7 +8,7 @@
 
   /* Navigation: steps aside while you read down, returns when you scroll up, takes the tone of what is under it. */
   var nav = S.$('[data-nav]'), tones = S.$$('.t-cream,.t-ink'), lastY = window.scrollY, links = S.$$('.nav-links a');
-  var pins = S.$$('.iris-stage,.demo-pin,.build-pin').map(function (el) { return { el: el, box: el.parentElement, sticky: false }; });
+  var pins = S.$$('.build-pin').map(function (el) { return { el: el, box: el.parentElement, sticky: false }; });
   function readPins() { pins.forEach(function (p) { p.sticky = getComputedStyle(p.el).position === 'sticky'; }); }
   function navTick() {
     var y = window.scrollY, tone = 't-cream', here = '';

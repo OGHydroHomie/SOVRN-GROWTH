@@ -67,7 +67,7 @@ const left = body.match(/\{\{[^}]+\}\}/);
 if (left) throw new Error('Unfilled placeholder: ' + left[0]);
 
 const html = read('src/index.html')
-  .replace('<!--TITLE-->', TITLE).replace('<!--DESC-->', DESC).replace('<!--COACH-->', IMG + 'coach.jpg')
+  .replace('<!--TITLE-->', TITLE).replace('<!--DESC-->', DESC)
   .replace('<!--HEAD-->', () => headLinks).replace('/*CSS*/', () => css).replace('<!--BODY-->', () => body).replace('/*JS*/', () => js);
 
 // OUT may name the site's own root (for example ../site-root). Only this page's files are written there; nothing else is touched.
@@ -77,20 +77,12 @@ if (!process.env.OUT) fs.rmSync(at(), { recursive: true, force: true });
 const fontDir = PROD ? at('fonts', 'growth') : at('fonts'), imgDir = PROD ? at('img', 'growth') : at();
 fs.mkdirSync(fontDir, { recursive: true }); fs.mkdirSync(imgDir, { recursive: true });
 fs.writeFileSync(at('index.html'), html);
-for (const f of ['founder.jpg', 'coach.jpg', 'og.jpg']) fs.copyFileSync(path.join(__dirname, 'src/assets', f), path.join(imgDir, f));
+for (const f of ['founder.jpg', 'og.jpg']) fs.copyFileSync(path.join(__dirname, 'src/assets', f), path.join(imgDir, f));
 const nm = 'node_modules/';
 const fonts = [
   [nm + '@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2', 'newsreader-roman.woff2'],
   [nm + '@fontsource-variable/newsreader/files/newsreader-latin-opsz-italic.woff2', 'newsreader-italic.woff2'],
-  [nm + '@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2', 'schibsted-grotesk.woff2'],
-  [nm + '@fontsource/barlow-condensed/files/barlow-condensed-latin-700-italic.woff2', 'barlow-condensed-700i.woff2'],
-  [nm + '@fontsource/barlow-condensed/files/barlow-condensed-latin-800-italic.woff2', 'barlow-condensed-800i.woff2'],
-  [nm + '@fontsource/cormorant-garamond/files/cormorant-garamond-latin-400-normal.woff2', 'cormorant-400.woff2'],
-  [nm + '@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-normal.woff2', 'cormorant-500.woff2'],
-  [nm + '@fontsource/cormorant-garamond/files/cormorant-garamond-latin-400-italic.woff2', 'cormorant-400i.woff2'],
-  [nm + '@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2', 'cormorant-500i.woff2'],
-  [nm + '@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2', 'fraunces-roman.woff2'],
-  [nm + '@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2', 'fraunces-italic.woff2']
+  [nm + '@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2', 'schibsted-grotesk.woff2']
 ];
 const FONT_SRC = fs.existsSync(path.join(__dirname, 'fonts')) ? null : nm;   // inside the site's repository the font files sit in ./fonts
 for (const [from, to] of fonts) fs.copyFileSync(FONT_SRC ? path.join(__dirname, from) : path.join(__dirname, 'fonts', to), path.join(fontDir, to));

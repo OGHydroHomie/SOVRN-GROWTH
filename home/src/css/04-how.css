@@ -1,0 +1,21 @@
+/* ii. How it works: the promise, the enrollment journey, and the way to a conversation. */
+.how{padding:clamp(32px,6vh,64px) 0 clamp(56px,9vh,96px)}
+.how-in{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1.2rem 3rem}
+.how-h{max-width:21ch}
+.how-p{max-width:25rem;color:var(--fog)}
+/* The whole enrollment journey, as one line of seven steps. */
+.flow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:clamp(28px,5vh,52px) 0 clamp(28px,5vh,48px);padding:0;list-style:none;counter-reset:f;border-top:1px solid var(--cream)}
+.flow li{position:relative;counter-increment:f;padding:1.05rem 1rem 0 0}
+.flow li::before{content:"";position:absolute;left:0;top:-4.5px;width:8px;height:8px;border-radius:50%;background:var(--cream)}
+.flow b{display:block;font:400 1.3rem/1.15 var(--serif);letter-spacing:-.012em;color:var(--cream)}
+.flow b::before{content:counter(f);display:block;margin-bottom:.45rem;font:600 .75rem/1 var(--sans);letter-spacing:0;color:var(--fog);font-variant-numeric:tabular-nums}
+.flow span{display:block;margin-top:.45rem;font-size:.875rem;line-height:1.45;color:var(--fog);text-wrap:pretty}
+@media (max-width:1099px){
+  .flow{grid-template-columns:minmax(0,1fr);border-top:0;border-left:1px solid var(--cream);margin-left:4px}
+  .flow li{display:grid;grid-template-columns:6.6rem minmax(0,1fr);column-gap:.9rem;align-items:baseline;padding:.5rem 0 .5rem 1.1rem}
+  .flow li::before{left:-4.5px;top:.95rem}
+  .flow b{font-size:1.15rem}
+  .flow b::before{display:inline;margin:0 .55rem 0 0}
+  .flow span{margin-top:0}
+  .how-book{width:100%;max-width:26rem}
+}

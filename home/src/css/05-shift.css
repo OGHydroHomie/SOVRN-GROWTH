@@ -1,5 +1,5 @@
 /* The shift. A beam of daylight swings in across the dark, and under it one lamp becomes one sun. */
-.shift{position:relative;padding-bottom:max(104px,calc(12vw + 32px))}
+.shift{position:relative;padding-bottom:clamp(24px,5vh,56px)}
 .beam{position:relative;height:clamp(96px,20vh,200px);background:#000;margin-bottom:clamp(40px,6.5vh,72px)}
 .beam::before{content:"";position:absolute;inset:0 0 -1px 0;background:var(--cream);clip-path:polygon(0 100%,0 calc(100% - var(--r,1) * 22%),100% calc(100% - var(--r,1) * 100%),100% 100%)}
 .shift-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(18px,5vw,88px);align-items:end}

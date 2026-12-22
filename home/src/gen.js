@@ -28,19 +28,9 @@ function crown() {
   return s;
 }
 
-/* The mark of each illustrative brand, drawn in its own line. */
-const GLYPH = {
-  freedom: '<circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2a10 10 0 0 1 0 20a5 5 0 0 1 0-10a5 5 0 0 0 0-10z" fill="currentColor"/>',
-  vitality: '<path d="M1 21h4.2l2.2-8H3.2zM7.5 21h4.2l3.6-13h-4.2zM14 21h4.2l5-18H19z" fill="currentColor"/>',
-  alignment: '<circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="54.8 8" stroke-dashoffset="-4" transform="rotate(-90 12 12)"/><circle cx="12" cy="12" r="5.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="29.2 6" stroke-dashoffset="-3" transform="rotate(40 12 12)"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/>',
-  coaching: '<circle cx="8.6" cy="12" r="6.9" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="15.4" cy="12" r="6.9" fill="none" stroke="currentColor" stroke-width="1.6"/>'
-};
-function glyph(name) { return `<svg class="glyph" viewBox="0 0 24 24" aria-hidden="true">${GLYPH[name]}</svg>`; }
-
 module.exports = {
   lamp: (key) => lamp.markup(key),
   stairs: () => stairs.markup(),
-  crown, glyph,
-  glyphs: () => `<script type="application/json" id="glyphs">${JSON.stringify(GLYPH)}</script>`,
+  crown,
   person: (arg) => { const [x, y, h] = arg.split(',').map(Number); return scene.person(x, y, h); }
 };

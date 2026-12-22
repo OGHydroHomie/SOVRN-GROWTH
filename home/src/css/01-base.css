@@ -45,7 +45,6 @@ ul,ol{padding:0;list-style:none}
 .note{font:italic 400 .9375rem/1.45 var(--serif);color:var(--soft)}
 
 .eyebrow{font:600 .75rem/1.35 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:1.4rem}
-.glyph{display:block;width:1.5rem;height:1.5rem;flex:none}
 
 /* The horizon between two chapters: a dome of the next tone rises out of the last one. */
 .dome{position:absolute;left:-12%;right:-12%;top:calc(-8vw + 1px);height:8vw;background:var(--bg);border-radius:50% 50% 0 0 / 100% 100% 0 0;transform-origin:50% 100%;transform:scaleY(var(--dome,1))}

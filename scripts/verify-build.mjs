@@ -13,9 +13,8 @@ for (const line of [
   'Turn more of the audience you’ve already earned into paying clients.',
   'We build intelligent masterclass enrollment systems around your methodology, helping you attract, engage and convert more prospective students without demanding more of your time.',
   'Your expertise. Multiplied.',
-  'Experience It Yourself',
+  'See How It Works',
   'Your audience shouldn’t have to buy before they feel your method work.',
-  'Explore your growth potential. Adjust the assumptions to reflect your business.',
   'About SOVRN Growth',
   'I spent my career in rooms where a single conversation was worth millions.',
   'Now I engineer the experiences that make those conversations possible.',
@@ -26,17 +25,15 @@ for (const line of [
 assert.ok(coachesHome.includes('<link rel="canonical" href="https://www.sovrngrowth.com/">'), 'verify-build: home must declare its canonical address');
 assert.ok(coachesHome.includes('href="/privacy/"') && coachesHome.includes('href="/terms/"'), 'verify-build: home must link the privacy policy and terms');
 // Fees, payment terms and guarantees stay on calls and in the agreement, never on the site.
-// (The opportunity calculator shows hypothetical revenue figures, so dollar amounts as such are allowed.)
 for (const price of ['$6,000', '$12,000', '$18,000', '$6K', '$12K', '$18K', 'per month', 'upfront', 'up front']) {
   assert.ok(!homeText.includes(price), `verify-build: home must not show ${price}`);
 }
 assert.ok(!/guarantee/i.test(coachesHome), 'verify-build: home must not mention a guarantee');
 assert.ok(!/placeholder/i.test(coachesHome), 'verify-build: placeholders appear only in previews, never on the home page');
 assert.ok(!/waitlist/i.test(coachesHome), 'verify-build: home must not offer a waitlist');
-// The calculator's figures are identified as hypothetical, and its arithmetic toggle is gone.
-assert.ok(coachesHome.includes('>Hypothetical scenario<') && !coachesHome.includes('class="math"'), 'verify-build: the calculator must be labelled hypothetical and carry no arithmetic toggle');
-// The sample experience carries one discreet label and no other disclaimers; no invented proof.
-assert.ok((coachesHome.match(/>Sample experience</g) || []).length === 2, 'verify-build: each device must carry the "Sample experience" label');
+// Both sample demonstrations and the opportunity calculator were removed on December 22, 2026. No hypothetical revenue on the page.
+assert.ok(!/data-xp|data-demo|data-calc|Hypothetical scenario|Sample experience/.test(coachesHome), 'verify-build: the removed demonstrations and calculator must stay off the home page');
+assert.ok(!/\$\d/.test(homeText), 'verify-build: home must not show dollar amounts');
 assert.ok(!/scripted demonstration|Fictional brands|testimonial|accredited by/i.test(homeText), 'verify-build: home must not carry repeated disclaimers or invented proof');
 // The About section uses the founder's own photograph, never the earlier generated one.
 assert.ok(coachesHome.includes('src="/img/growth/founder.jpg"') && !/founder-placeholder/.test(coachesHome), 'verify-build: About must use the supplied founder photograph');
@@ -55,7 +52,7 @@ for (const [, file] of coachesHome.matchAll(/["(](\/img\/growth\/[^"')\s]+)/g)) 
 }
 {
   const fonts = [...coachesHome.matchAll(/url\("?\/fonts\/growth\/([^")]+)"?\)/g)].map((m) => m[1]);
-  assert.ok(fonts.length >= 11, 'verify-build: the home page must declare its self-hosted fonts');
+  assert.ok(fonts.length >= 3, 'verify-build: the home page must declare its self-hosted fonts');
   for (const font of fonts) assert.ok(existsSync(new URL(`../dist/fonts/growth/${font}`, import.meta.url)), `verify-build: the home font ${font} is missing`);
 }
 assert.ok(!/fonts\.googleapis|fonts\.gstatic/.test(coachesHome), 'verify-build: home fonts are self-hosted');
@@ -64,7 +61,7 @@ assert.ok(coachesHome.includes('https://www.sovrngrowth.com/img/growth/og.jpg'),
   const og = await sharp(new URL('../dist/img/growth/og.jpg', import.meta.url).pathname).metadata();
   assert.ok(og.width === 1200 && og.height === 630, 'verify-build: the home link-preview image must be 1200x630');
 }
-// No analytics or third-party script runs on the home page: nothing a visitor enters in the sample experience or the calculator leaves their browser.
+// No analytics or third-party script runs on the home page: nothing a visitor does here is sent anywhere.
 assert.ok(!/<script[^>]+src=/.test(coachesHome) && !/fetch\(|XMLHttpRequest|sendBeacon/.test(coachesHome), 'verify-build: the home page must not send visitor input anywhere');
 assert.ok(restorationHome.includes("Stop renting software that doesn't fit your shop."), 'verify-build: restoration home page missing');
 assert.ok(restorationHome.includes('href="/privacy/"') && restorationHome.includes('href="/terms/"'), 'verify-build: restoration home must link the privacy policy and terms');

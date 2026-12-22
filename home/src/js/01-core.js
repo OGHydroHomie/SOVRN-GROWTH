@@ -1,6 +1,5 @@
 /* ------------------------------------------------------------------
-   Core: helpers, the scroll engine, and the one piece of shared state
-   (the guest's week and answers) that every part of the page reads.
+   Core: helpers and the scroll engine that every part of the page reads.
    ------------------------------------------------------------------ */
 var S = (function () {
   'use strict';
@@ -61,34 +60,6 @@ var S = (function () {
     }, { rootMargin: margin || '0px 0px -18% 0px' });
     io.observe(el);
   };
-
-  /* Count a number up or down to a new value. Answers a change; never runs on its own. */
-  S.count = function (el, to, fmt, ms) {
-    var from = el._v == null ? to : el._v; el._v = to;
-    if (!S.motion || from === to) { el.textContent = fmt(to); return; }
-    var t0 = performance.now(), d = ms || 520; el._t = t0;
-    (function step(now) {
-      if (el._t !== t0) return;
-      var t = S.clamp((now - t0) / d, 0, 1);
-      el.textContent = fmt(from + (to - from) * S.out(t));
-      if (t < 1) requestAnimationFrame(step);
-    })(t0);
-  };
-
-  /* Shared state: one example brand and one guest, followed through the whole page.
-     v holds the visitor's own answers; sv holds the scripted guest's. Once the visitor answers
-     an example themselves, the page follows their answers and the script stops speaking for them. */
-  S.state = {
-    arch: 'coaching',
-    v: { freedom: { creating: 6, leading: 14, responding: 22, resting: 3 }, vitality: { barrier: null, days: [0, 0, 0, 0, 0, 0, 0] }, alignment: { pattern: null, word: null }, coaching: { reply: null } },
-    sv: { freedom: { creating: 0, leading: 0, responding: 0, resting: 0 }, vitality: { barrier: null, days: [0, 0, 0, 0, 0, 0, 0] }, alignment: { pattern: null, word: null }, coaching: { reply: null } },
-    mine: {}, goal: null, ready: null, share: false, shareMine: false, slot: null, took: false
-  };
-  S.vals = function (arch) { arch = arch || S.state.arch; return S.state.mine[arch] ? S.state.v[arch] : S.state.sv[arch]; };
-  S.path = function () { var r = S.state.ready; return r === 'now' ? 'talk' : r === 'months' ? 'offer' : r === 'exploring' ? 'guide' : null; };
-  var subs = [];
-  S.on = function (fn) { subs.push(fn); };
-  S.emit = function (what) { for (var i = 0; i < subs.length; i++) subs[i](what); };
 
   /* A pinned frame that is taller than a short window is scaled down to fit it, never cut off. */
   S.fit = function (el, pad) {
