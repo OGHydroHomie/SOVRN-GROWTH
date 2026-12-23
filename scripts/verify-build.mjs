@@ -5,30 +5,30 @@ import sharp from 'sharp';
 // Home page: the dental implant landing page copied from site-root/.
 const home = readFileSync(new URL('../dist/dental/index.html', import.meta.url), 'utf8');
 const restorationHome = readFileSync(new URL('../dist/restoration/index.html', import.meta.url), 'utf8');
-// Home page: SOVRN Growth, masterclass enrollment systems for transformational founders (source in home/).
+// Home page: SOVRN Growth fills a founder's next group with the people who already asked (source in home/).
 const coachesHome = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
 const homeText = coachesHome.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
 for (const line of [
-  'Intelligent acquisition for transformational founders',
-  'Turn more of the audience you’ve already earned into paying clients.',
-  'We build intelligent masterclass enrollment systems around your methodology, helping you attract, engage and convert more prospective students without demanding more of your time.',
-  'Your expertise. Multiplied.',
-  'See How It Works',
-  'Your audience shouldn’t have to buy before they feel your method work.',
-  'About SOVRN Growth',
+  'Fill your next group with the people who already asked about it.',
+  'They told you it was the money or the timing, because they like you. They’ll tell me the rest.',
+  'See how it works',
+  'First, I call ten of them and listen.',
+  'You ask them first, and I only call the ones who say yes.',
+  'Two promises, both in writing.',
+  'It’s live by January 8, or you get all your money back.',
   'I spent my career in rooms where a single conversation was worth millions.',
-  'Now I engineer the experiences that make those conversations possible.',
-  'AI should empower human connection, not replace it.',
+  'Let’s find out what stopped them.',
 ]) {
   assert.ok(homeText.includes(line), `verify-build: home is missing "${line}"`);
 }
 assert.ok(coachesHome.includes('<link rel="canonical" href="https://www.sovrngrowth.com/">'), 'verify-build: home must declare its canonical address');
 assert.ok(coachesHome.includes('href="/privacy/"') && coachesHome.includes('href="/terms/"'), 'verify-build: home must link the privacy policy and terms');
-// Fees, payment terms and guarantees stay on calls and in the agreement, never on the site.
+// Fees and payment terms stay on calls and in the agreement, never on the site. The two promises are on the page in the agreement's words.
 for (const price of ['$6,000', '$12,000', '$18,000', '$6K', '$12K', '$18K', 'per month', 'upfront', 'up front']) {
   assert.ok(!homeText.includes(price), `verify-build: home must not show ${price}`);
 }
 assert.ok(!/guarantee/i.test(coachesHome), 'verify-build: home must not mention a guarantee');
+assert.ok(!/masterclass|intelligent|\bAI\b|Bain|AWS/i.test(homeText), 'verify-build: the old masterclass offer and company names must stay off the home page');
 assert.ok(!/placeholder/i.test(coachesHome), 'verify-build: placeholders appear only in previews, never on the home page');
 assert.ok(!/waitlist/i.test(coachesHome), 'verify-build: home must not offer a waitlist');
 // Both sample demonstrations and the opportunity calculator were removed on December 22, 2026. No hypothetical revenue on the page.
@@ -41,7 +41,7 @@ assert.ok(coachesHome.includes('src="/img/growth/founder.jpg"') && !/founder-pla
 {
   const calendly = 'https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1';
   const books = [...coachesHome.matchAll(/<a [^>]*data-book[^>]*>/g)].map((m) => m[0]);
-  assert.ok(books.length >= 6 && books.every((a) => a.includes(`href="${calendly}?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=`)), 'verify-build: every home booking button must link straight to the Calendly event');
+  assert.ok(books.length >= 5 && books.every((a) => a.includes(`href="${calendly}?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=`)), 'verify-build: every home booking button must link straight to the Calendly event');
   for (const [, id] of coachesHome.matchAll(/href="#([^"]+)"/g)) {
     assert.ok(coachesHome.includes(`id="${id}"`), `verify-build: home links to #${id}, which does not exist`);
   }

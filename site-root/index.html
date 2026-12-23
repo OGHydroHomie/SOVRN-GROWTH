@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SOVRN Growth · Your expertise. Multiplied.</title>
-<meta name="description" content="We build intelligent masterclass enrollment systems around your methodology, helping you attract, engage and convert more prospective students without demanding more of your time.">
+<title>SOVRN Growth · Fill your next group</title>
+<meta name="description" content="I call the people who asked about your training and never joined, find out what stopped them, and build what brings the rest back.">
 <script>document.documentElement.className='js '+(matchMedia('(prefers-reduced-motion: reduce)').matches?'still':'motion');</script>
 <link rel="canonical" href="https://www.sovrngrowth.com/">
 <meta name="theme-color" content="#F2EBDD">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.sovrngrowth.com/">
 <meta property="og:site_name" content="SOVRN Growth">
-<meta property="og:title" content="Turn more of the audience you’ve already earned into paying clients.">
-<meta property="og:description" content="Intelligent masterclass enrollment systems for transformational founders. Your expertise. Multiplied.">
+<meta property="og:title" content="Fill your next group with the people who already asked about it.">
+<meta property="og:description" content="They told you it was the money or the timing. They’ll tell me the rest.">
 <meta property="og:image" content="https://www.sovrngrowth.com/img/growth/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -152,6 +152,8 @@ svg .light{fill:#fff}
 .hero-sub{font-size:clamp(1rem,1.2vw,1.125rem);line-height:1.55;max-width:33rem;color:var(--body);margin-bottom:2.1rem;text-wrap:pretty}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.9rem}
 .hero-own{font:italic 400 clamp(1.2rem,1.55vw,1.45rem)/1.25 var(--serif);letter-spacing:-.008em;margin-top:1.7rem}
+.hero-text{margin-top:1.2rem;font-size:1rem;line-height:1.5;color:var(--body)}
+.hero-text a{color:inherit;font-weight:600;text-decoration-thickness:1px;text-underline-offset:4px;white-space:nowrap;padding:.5rem 0}
 .btn-lg{min-height:62px;padding:.7rem 2.2rem;font-size:1.0625rem}
 
 /* The sun arrives quietly. Its light multiplies only as the visitor moves toward the experience below. */
@@ -181,164 +183,37 @@ svg .light{fill:#fff}
   .hero-cta .btn{flex:1 1 100%;max-width:26rem}
 }
 
-/* ii. How it works: the promise, the enrollment journey, and the way to a conversation. */
-.how{padding:clamp(32px,6vh,64px) 0 clamp(56px,9vh,96px)}
+/* ii. How it works: ten calls, one page and its emails, and the founder's yes. */
+.how{padding:clamp(32px,6vh,64px) 0 clamp(64px,11vh,120px)}
 .how-in{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1.2rem 3rem}
-.how-h{max-width:21ch}
-.how-p{max-width:25rem;color:var(--fog)}
-/* The whole enrollment journey, as one line of seven steps. */
-.flow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:clamp(28px,5vh,52px) 0 clamp(28px,5vh,48px);padding:0;list-style:none;counter-reset:f;border-top:1px solid var(--cream)}
-.flow li{position:relative;counter-increment:f;padding:1.05rem 1rem 0 0}
-.flow li::before{content:"";position:absolute;left:0;top:-4.5px;width:8px;height:8px;border-radius:50%;background:var(--cream)}
-.flow b{display:block;font:400 1.3rem/1.15 var(--serif);letter-spacing:-.012em;color:var(--cream)}
-.flow b::before{content:counter(f);display:block;margin-bottom:.45rem;font:600 .75rem/1 var(--sans);letter-spacing:0;color:var(--fog);font-variant-numeric:tabular-nums}
-.flow span{display:block;margin-top:.45rem;font-size:.875rem;line-height:1.45;color:var(--fog);text-wrap:pretty}
-@media (max-width:1099px){
-  .flow{grid-template-columns:minmax(0,1fr);border-top:0;border-left:1px solid var(--cream);margin-left:4px}
-  .flow li{display:grid;grid-template-columns:6.6rem minmax(0,1fr);column-gap:.9rem;align-items:baseline;padding:.5rem 0 .5rem 1.1rem}
-  .flow li::before{left:-4.5px;top:.95rem}
-  .flow b{font-size:1.15rem}
-  .flow b::before{display:inline;margin:0 .55rem 0 0}
-  .flow span{margin-top:0}
+.how-h{max-width:15ch}
+.how-p{max-width:24rem;font-size:clamp(1.0625rem,1.3vw,1.2rem);color:var(--body)}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,4vw,64px);margin:clamp(36px,7vh,72px) 0 clamp(36px,6vh,60px);padding:0;list-style:none;border-top:1px solid var(--ink-line)}
+.flow li{position:relative;padding:1.6rem 0 0}
+.flow li::before{content:"";position:absolute;left:0;top:-5.5px;width:11px;height:11px;border-radius:50%;background:var(--white)}
+.flow b{display:block;font:360 clamp(1.6rem,2.3vw,2.2rem)/1.08 var(--serif);letter-spacing:-.018em;color:var(--cream)}
+.flow span{display:block;margin-top:.7rem;max-width:22rem;font-size:1.0625rem;line-height:1.55;color:var(--body);text-wrap:pretty}
+@media (max-width:899px){
+  .flow{grid-template-columns:minmax(0,1fr);gap:1.9rem;border-top:0;border-left:1px solid var(--ink-line);margin-left:5px;padding-left:1.4rem}
+  .flow li{padding:0}
+  .flow li::before{left:calc(-1.4rem - 6px);top:.7rem}
+  .flow span{max-width:32rem}
   .how-book{width:100%;max-width:26rem}
 }
 
-/* The shift. A beam of daylight swings in across the dark, and under it one lamp becomes one sun. */
-.shift{position:relative;padding-bottom:clamp(24px,5vh,56px)}
+/* iii. Two promises. A beam of daylight swings in across the dark, and the words stand in it. */
+.vows{position:relative;padding-bottom:clamp(72px,12vh,136px)}
 .beam{position:relative;height:clamp(96px,20vh,200px);background:#000;margin-bottom:clamp(40px,6.5vh,72px)}
 .beam::before{content:"";position:absolute;inset:0 0 -1px 0;background:var(--cream);clip-path:polygon(0 100%,0 calc(100% - var(--r,1) * 22%),100% calc(100% - var(--r,1) * 100%),100% 100%)}
-.shift-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(18px,5vw,88px);align-items:end}
-.shift-head .body{padding-bottom:.35rem}
-
-.lamp{--t:1;padding-top:clamp(24px,4.5vh,48px)}
-
-/* The switch: two ways to grow, and the visitor chooses which one the drawing shows. */
-.sw{position:relative;display:grid;grid-template-columns:1fr 1fr;width:min(100%,34rem);margin:0 auto clamp(14px,2.6vh,28px);padding:4px;border:1.5px solid #000;border-radius:999px;background:var(--cream)}
-.sw-thumb{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:#000;transform:translateX(calc(var(--t) * 100%))}
-.sw button{position:relative;display:flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.45rem 1rem;border-radius:999px;font:600 .9375rem/1.2 var(--sans);text-align:center;color:#000;transition:color .3s}
-.sw button::before{content:"";flex:none;width:.6rem;height:.6rem;border-radius:50%;border:1.5px solid currentColor}
-.sw button[aria-pressed="true"]{color:var(--cream)}
-.sw button[aria-pressed="true"]::before{background:currentColor}
-.sw button[aria-pressed="false"]:hover{text-decoration:underline;text-underline-offset:4px}
-.sw button:focus-visible{outline:2px solid #000;outline-offset:3px}
-.no-js .sw{display:none}
-.lamp-art,.cmp{max-width:1100px;margin-left:auto;margin-right:auto}
-.lamp-svg{display:block;width:100%;height:auto;overflow:visible}
-.lamp-m{display:none}
-.room-dark{fill:#1E1C18}
-
-/* The comparison sits directly under the drawing and turns with it: the left column is the lamp, the right is the sun.
-   --t runs from 0 (founder-dependent) to 1 (intelligent); each row follows a beat after the one above. */
-.cmp{margin-top:clamp(6px,1.6vh,18px);border-top:1.5px solid #000}
-.cmp-head,.cmp-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.cmp-head > div{padding:1rem clamp(.9rem,2.4vw,2rem);font:600 .875rem/1.3 var(--sans)}
-.cmp-head > :first-child{color:rgb(0 0 0 / calc(1 - var(--t) * .5))}
-.cmp-head > :last-child{color:rgb(255 255 255 / calc(.4 + var(--t) * .6))}
-.cmp-row{--tr:clamp(0,calc(var(--t) * 1.6 - var(--n) * .2),1)}
-.cmp [role="cell"]{padding:1.05rem clamp(.9rem,2.4vw,2rem) 1.15rem;border-top:1px solid var(--cream-line);font:400 clamp(1.2rem,1.75vw,1.6rem)/1.18 var(--serif);letter-spacing:-.012em;text-wrap:balance}
-.cmp-row > :first-child{color:rgb(0 0 0 / calc(1 - var(--tr) * .56))}
-.cmp-head > :last-child,.cmp-row > :last-child{background:#000;color:var(--cream)}
-.cmp-row > :last-child{border-top-color:var(--ink-line);color:rgb(255 255 255 / calc(.34 + var(--tr) * .66))}
-
-@media (max-width:999px){
-  .lamp-d{display:none}
-  .lamp-m{display:block}
-  .shift-head{grid-template-columns:minmax(0,1fr)}
+.vow-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,6vw,104px);margin-top:clamp(32px,6vh,64px)}
+.vow-list > div{border-top:1.5px solid #000;padding-top:1.35rem}
+.vow-list dt{font:italic 360 clamp(1.9rem,3vw,2.9rem)/1.05 var(--serif);letter-spacing:-.022em}
+.vow-list dd{margin-top:.8rem;max-width:25ch;font:400 clamp(1.2rem,1.6vw,1.45rem)/1.4 var(--serif);color:var(--body)}
+.vow-fit{margin-top:clamp(36px,6vh,60px);max-width:38rem;color:var(--stone);text-wrap:pretty}
+@media (max-width:760px){
+  .vow-list{grid-template-columns:minmax(0,1fr);gap:2.2rem}
+  .vow-list dd{max-width:30rem}
 }
-@media (max-width:620px){
-  .cmp [role="cell"]{font-size:1.08rem;padding:.9rem .8rem 1rem}
-  .cmp-head > div{padding:.9rem .8rem;font-size:.8125rem;line-height:1.25}
-  .sw button{padding:.4rem .5rem;font-size:.8125rem;gap:.4rem;text-wrap:balance}
-  .sw button::before{display:none}
-}
-
-/* What we build. Daylight again. One drawing told in five beats: the words change on the left
-   while the staircase on the right repairs itself and comes to life. */
-.build{position:relative}
-.build-in{display:grid;grid-template-columns:minmax(0,4.7fr) minmax(0,7.3fr);gap:clamp(24px,3.5vw,56px);align-items:center}
-.build-art{margin-right:calc(var(--gutter) * -.6)}
-.beats{display:grid;gap:clamp(40px,7vh,72px)}
-.beat .body{margin-top:1.2rem;max-width:30rem}
-.beat .btn{margin-top:1.7rem}
-.beat-n{display:flex;align-items:center;gap:.7rem;margin-bottom:1.3rem;font:600 .875rem/1 var(--sans)}
-.beat-n i{display:grid;place-items:center;flex:none;min-width:2.1rem;height:2.1rem;padding:0 .5rem .1em;border:1.5px solid currentColor;border-radius:999px;font:italic 400 1rem/1 var(--serif)}
-.beat-h{font-size:clamp(1.8rem,3.05vw,2.95rem)}
-.beat-tag{margin-top:1.1rem;font:italic 400 1.4rem/1.2 var(--serif)}
-
-.stairs{display:block;width:100%;height:auto;overflow:visible}
-.st-cone{fill:#fff}
-.st-lamp{fill:#fff;stroke:#000;stroke-width:1.5}
-.st-ghost path{fill:none;stroke:#000;stroke-width:1.2;stroke-dasharray:3 4;vector-effect:non-scaling-stroke}
-.st-light{fill:#fff}
-.st-need{fill:none;stroke:#000;stroke-width:1.6;stroke-dasharray:5 5}
-.st-new{fill:#fff;stroke:#000;stroke-width:1.5}
-.st-num{font:italic 400 34px/1 var(--serif);fill:#fff}
-.st-num-k{fill:#000}
-.st-found{fill:#fff}
-.st-rail{fill:none;stroke:#fff;stroke-width:1.6;transition:stroke-width .6s var(--ease)}
-.stairs.is-one .st-rail{stroke-width:2.8}
-.st-node circle{fill:#fff}
-.st-ip rect,.st-ip path,.st-ip circle{fill:#fff;stroke:#000;stroke-width:1.5;stroke-linejoin:round}
-.st-string{fill:none;stroke:#000;stroke-width:1.2}
-.st-sail{fill:#fff;stroke:#000;stroke-width:1.5;stroke-linejoin:round}
-
-/* The system, part by part. Each chapter adds one; at the end the three close into a single piece. */
-.sys{display:flex;gap:6px;margin:0 0 clamp(22px,3.6vh,36px);padding:0;max-width:27rem;transition:gap .6s var(--ease)}
-.sys button{position:relative;flex:1 1 0;display:flex;align-items:center;gap:.5rem;min-width:0;min-height:44px;padding:.3rem .7rem;border:1.25px dashed rgb(0 0 0 / .45);font:600 .8125rem/1.1 var(--sans);color:rgb(0 0 0 / .6);text-align:left;cursor:pointer;transition:background-color .5s ease,color .5s ease,border-color .5s ease}
-.sys button:hover{border-style:solid;border-color:#000;color:#000}
-.sys i{flex:none;font:italic 400 1rem/1 var(--serif);min-width:1.1rem}
-.sys .is-on{border:1.25px solid #000;background:#000;color:var(--cream)}
-.sys .is-on:hover{color:var(--cream)}
-/* the chapter on screen: its part points down at the words it belongs to */
-.sys button[aria-pressed="true"]{border-style:solid;border-color:#000;color:#000}
-.sys button[aria-pressed="true"].is-on{color:var(--cream)}
-.sys button[aria-pressed="true"]::after{content:"";position:absolute;left:1.1rem;bottom:-9px;border:7px solid transparent;border-bottom:0;border-top-color:#000}
-.sys button:focus-visible{outline:2px solid #000;outline-offset:3px}
-.sys.is-one{gap:0}
-.no-js .sys{display:none}
-
-/* Without motion every beat is on the page, beside the finished drawing. */
-html:not(.motion) .build{padding:clamp(56px,9vh,110px) 0 0}
-html:not(.motion) .build-in{align-items:start}
-html:not(.motion) .build-art{position:sticky;top:24px}
-
-/* With motion the chapter is pinned for a short stretch and the beats take turns. */
-.motion .build-track{height:calc(100vh + 116vh)}
-.motion .build-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;align-content:center}
-.motion .build-fit{padding:20px 0}
-.motion .beats{gap:0}
-.motion .beat{grid-area:1 / 1;align-self:center;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .4s ease,transform .5s var(--ease),visibility 0s .4s}
-.motion .beat.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .55s ease .14s,transform .7s var(--ease) .14s,visibility 0s}
-
-@media (max-width:999px){
-  .build-in{grid-template-columns:minmax(0,1fr);gap:20px}
-  .build-art{order:-1;max-width:560px;width:100%;margin:0 auto}
-  html:not(.motion) .build-art{position:static}
-  .motion .beats{min-height:19.5rem}
-  .motion .beat{align-self:start}
-  .beat-h{font-size:clamp(1.6rem,6.2vw,2.2rem)}
-  .beat .body{margin-top:.9rem}
-  .beat-n{margin-bottom:.9rem}
-  .sys{margin-bottom:1.15rem;max-width:none}
-  .sys button{padding:.3rem .5rem;gap:.35rem;font-size:.75rem}
-  .st-rail{stroke-width:3.2}
-  .stairs.is-one .st-rail{stroke-width:4.6}
-  .st-num{font-size:44px}
-}
-
-/* The scope of the engagement, for those who want it. */
-.scope{padding-top:clamp(20px,4vh,44px);padding-bottom:clamp(72px,12vh,140px)}
-.scope-d{border-top:1.5px solid #000;border-bottom:1px solid var(--cream-line)}
-.scope-d summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0;cursor:pointer;font:600 .9375rem/1.2 var(--sans);list-style:none}
-.scope-d summary::-webkit-details-marker{display:none}
-.scope-d summary::after{content:"";flex:none;width:.65rem;height:.65rem;margin-right:.35rem;border-right:1.5px solid #000;border-bottom:1.5px solid #000;transform:translateY(-2px) rotate(45deg);transition:transform .3s var(--ease)}
-.scope-d[open] summary::after{transform:translateY(2px) rotate(-135deg)}
-.scope-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem clamp(24px,5vw,88px);padding:.5rem 0 1.9rem}
-.scope-list{display:grid;gap:.6rem;align-content:start}
-.scope-list li{position:relative;padding-left:1.5rem;font:400 clamp(1.15rem,1.5vw,1.3rem)/1.25 var(--serif);letter-spacing:-.01em}
-.scope-list li::before{content:"";position:absolute;left:0;top:.42em;width:.6rem;height:.6rem;border:1.5px solid #000;border-radius:50%}
-.scope-terms{display:grid;gap:.6rem;align-content:start;font-size:.9375rem;line-height:1.5;color:var(--body)}
-@media (max-width:760px){.scope-in{grid-template-columns:minmax(0,1fr)}}
 
 /* The founder. One portrait, his own words, and the creed. */
 .founder{padding:clamp(40px,6vh,80px) 0 max(110px,calc(12vw + 40px));border-top:1px solid var(--cream-line)}
@@ -383,17 +258,20 @@ html:not(.motion) .build-art{position:sticky;top:24px}
 .invite .body{margin-top:1.1rem;max-width:33rem}
 .invite-cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.9rem;margin-top:2rem}
 .invite-micro{margin-top:1.25rem;font-size:.875rem;color:var(--fog)}
+.invite-micro a{color:var(--cream);text-underline-offset:3px;white-space:nowrap;padding:.5rem 0}
 button.olink{cursor:pointer}
 
 .foot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:end;gap:1.1rem 2rem;margin-top:clamp(80px,13vh,150px);padding-top:1.5rem;padding-bottom:1.75rem;border-top:1px solid var(--ink-line);font-size:.8125rem;line-height:1.5;color:var(--fog)}
 .foot .brand{color:var(--cream);margin:0}
-.foot-links{display:flex;flex-wrap:wrap;gap:.3rem 1.3rem}
+.foot-links{display:flex;flex-wrap:wrap;gap:.3rem 1.3rem;margin-bottom:-.3rem}
+.foot-break{display:none}
 .foot-links a{text-decoration:none;padding:.3rem 0}
 .foot-links a:hover{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
 @media (max-width:999px){
   .invite-in{grid-template-columns:minmax(0,1fr)}
   .invite-art{max-width:min(84vw,460px);margin-bottom:8px}
   .foot{grid-template-columns:minmax(0,1fr)}
+  .foot-break{display:block;flex:0 0 100%;height:0}
 }
 
 /* The booking sheet. */
@@ -415,10 +293,10 @@ button.olink{cursor:pointer}
   </a>
   <nav class="nav-links" aria-label="Sections">
     <a href="#how">How it works</a>
-    <a href="#build">What we build</a>
-    <a href="#about">About</a>
+    <a href="#promises">Two promises</a>
+    <a href="#about">About me</a>
   </nav>
-  <a class="btn btn-solid btn-sm" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=nav" data-book>Book a Private Conversation</a>
+  <a class="btn btn-solid btn-sm" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=nav" data-book>Book a call</a>
 </header>
 
 <main>
@@ -429,147 +307,41 @@ button.olink{cursor:pointer}
     <svg class="scene scene-m" data-scene="m" viewBox="0 0 800 860" preserveAspectRatio="xMaxYMax meet" role="img" aria-label="One sun above a monumental wall with five round openings. A single figure stands on top of the wall. As the page moves on, the sun’s light passes through the openings and falls as separate pools on the ground, each holding a person."><defs><g id="hm-crowd"><g transform="translate(84 645.9) scale(0.546)" id="hm-f11" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(250 647.6) scale(0.541)" id="hm-f13" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(440 647) scale(0.5329999999999999)" id="hm-f15" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(612 642.4) scale(0.5379999999999999)" id="hm-f17" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(168 644.2) scale(0.518)" id="hm-f12" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(352 643.7) scale(0.569)" id="hm-f14" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(506 644) scale(0.521)" id="hm-f16" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(716 648.7) scale(0.5489999999999999)" id="hm-f18" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(126 665.9) scale(0.5660000000000001)" id="hm-f0" opacity="1"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(214 661.6) scale(0.583)" id="hm-f1" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(270 665.8) scale(0.575)" id="hm-f2" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(328 664.8) scale(0.589)" id="hm-f3" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(401 665.7) scale(0.586)" id="hm-f4" opacity="1"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(472 664.4) scale(0.598)" id="hm-f5" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(530 666.9) scale(0.598)" id="hm-f6" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(586 666.5) scale(0.586)" id="hm-f7" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(675 665.9) scale(0.5710000000000001)" id="hm-f8" opacity="1"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(760 666.7) scale(0.595)" id="hm-f9" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(40 665.5) scale(0.561)" id="hm-f10" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(150 679.2) scale(0.638)" id="hm-f19" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(372 678.6) scale(0.627)" id="hm-f21" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(560 683.1) scale(0.642)" id="hm-f23" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(730 681.2) scale(0.631)" id="hm-f25" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(300 683.4) scale(0.625)" id="hm-f20" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(450 681.4) scale(0.598)" id="hm-f22" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(640 680.4) scale(0.626)" id="hm-f24" opacity="0"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><clipPath id="hm-dark"><rect x="-20" y="300" width="840" height="230"/><polygon points="-20,528 -20,861 820,861 820,528"/></clipPath><clipPath id="hm-pools"><use href="#hm-pool0"/><use href="#hm-pool1"/><use href="#hm-pool2"/><use href="#hm-pool3"/><use href="#hm-pool4"/></clipPath></defs><g id="hm-sun" transform="translate(400 124)"><g class="sun-ring"><line x1="70" y1="0" x2="84" y2="0"/><line x1="69.7" y1="6.1" x2="76.7" y2="6.7"/><line x1="68.9" y1="12.2" x2="82.7" y2="14.6"/><line x1="67.6" y1="18.1" x2="74.4" y2="19.9"/><line x1="65.8" y1="23.9" x2="78.9" y2="28.7"/><line x1="63.4" y1="29.6" x2="69.8" y2="32.5"/><line x1="60.6" y1="35" x2="72.7" y2="42"/><line x1="57.3" y1="40.2" x2="63.1" y2="44.2"/><line x1="53.6" y1="45" x2="64.3" y2="54"/><line x1="49.5" y1="49.5" x2="54.4" y2="54.4"/><line x1="45" y1="53.6" x2="54" y2="64.3"/><line x1="40.2" y1="57.3" x2="44.2" y2="63.1"/><line x1="35" y1="60.6" x2="42" y2="72.7"/><line x1="29.6" y1="63.4" x2="32.5" y2="69.8"/><line x1="23.9" y1="65.8" x2="28.7" y2="78.9"/><line x1="18.1" y1="67.6" x2="19.9" y2="74.4"/><line x1="12.2" y1="68.9" x2="14.6" y2="82.7"/><line x1="6.1" y1="69.7" x2="6.7" y2="76.7"/><line x1="0" y1="70" x2="0" y2="84"/><line x1="-6.1" y1="69.7" x2="-6.7" y2="76.7"/><line x1="-12.2" y1="68.9" x2="-14.6" y2="82.7"/><line x1="-18.1" y1="67.6" x2="-19.9" y2="74.4"/><line x1="-23.9" y1="65.8" x2="-28.7" y2="78.9"/><line x1="-29.6" y1="63.4" x2="-32.5" y2="69.8"/><line x1="-35" y1="60.6" x2="-42" y2="72.7"/><line x1="-40.2" y1="57.3" x2="-44.2" y2="63.1"/><line x1="-45" y1="53.6" x2="-54" y2="64.3"/><line x1="-49.5" y1="49.5" x2="-54.4" y2="54.4"/><line x1="-53.6" y1="45" x2="-64.3" y2="54"/><line x1="-57.3" y1="40.2" x2="-63.1" y2="44.2"/><line x1="-60.6" y1="35" x2="-72.7" y2="42"/><line x1="-63.4" y1="29.6" x2="-69.8" y2="32.5"/><line x1="-65.8" y1="23.9" x2="-78.9" y2="28.7"/><line x1="-67.6" y1="18.1" x2="-74.4" y2="19.9"/><line x1="-68.9" y1="12.2" x2="-82.7" y2="14.6"/><line x1="-69.7" y1="6.1" x2="-76.7" y2="6.7"/><line x1="-70" y1="0" x2="-84" y2="0"/><line x1="-69.7" y1="-6.1" x2="-76.7" y2="-6.7"/><line x1="-68.9" y1="-12.2" x2="-82.7" y2="-14.6"/><line x1="-67.6" y1="-18.1" x2="-74.4" y2="-19.9"/><line x1="-65.8" y1="-23.9" x2="-78.9" y2="-28.7"/><line x1="-63.4" y1="-29.6" x2="-69.8" y2="-32.5"/><line x1="-60.6" y1="-35" x2="-72.7" y2="-42"/><line x1="-57.3" y1="-40.2" x2="-63.1" y2="-44.2"/><line x1="-53.6" y1="-45" x2="-64.3" y2="-54"/><line x1="-49.5" y1="-49.5" x2="-54.4" y2="-54.4"/><line x1="-45" y1="-53.6" x2="-54" y2="-64.3"/><line x1="-40.2" y1="-57.3" x2="-44.2" y2="-63.1"/><line x1="-35" y1="-60.6" x2="-42" y2="-72.7"/><line x1="-29.6" y1="-63.4" x2="-32.5" y2="-69.8"/><line x1="-23.9" y1="-65.8" x2="-28.7" y2="-78.9"/><line x1="-18.1" y1="-67.6" x2="-19.9" y2="-74.4"/><line x1="-12.2" y1="-68.9" x2="-14.6" y2="-82.7"/><line x1="-6.1" y1="-69.7" x2="-6.7" y2="-76.7"/><line x1="0" y1="-70" x2="0" y2="-84"/><line x1="6.1" y1="-69.7" x2="6.7" y2="-76.7"/><line x1="12.2" y1="-68.9" x2="14.6" y2="-82.7"/><line x1="18.1" y1="-67.6" x2="19.9" y2="-74.4"/><line x1="23.9" y1="-65.8" x2="28.7" y2="-78.9"/><line x1="29.6" y1="-63.4" x2="32.5" y2="-69.8"/><line x1="35" y1="-60.6" x2="42" y2="-72.7"/><line x1="40.2" y1="-57.3" x2="44.2" y2="-63.1"/><line x1="45" y1="-53.6" x2="54" y2="-64.3"/><line x1="49.5" y1="-49.5" x2="54.4" y2="-54.4"/><line x1="53.6" y1="-45" x2="64.3" y2="-54"/><line x1="57.3" y1="-40.2" x2="63.1" y2="-44.2"/><line x1="60.6" y1="-35" x2="72.7" y2="-42"/><line x1="63.4" y1="-29.6" x2="69.8" y2="-32.5"/><line x1="65.8" y1="-23.9" x2="78.9" y2="-28.7"/><line x1="67.6" y1="-18.1" x2="74.4" y2="-19.9"/><line x1="68.9" y1="-12.2" x2="82.7" y2="-14.6"/><line x1="69.7" y1="-6.1" x2="76.7" y2="-6.7"/></g><circle class="sun-disc" r="58"/></g><g class="rays-sky"><line id="hm-sky0" x1="336.8" y1="185.3" x2="218.6" y2="300"/><line id="hm-sky1" x1="359.7" y1="202.2" x2="309.3" y2="300"/><line id="hm-sky2" x1="400" y1="212" x2="400" y2="300"/><line id="hm-sky3" x1="440.3" y1="202.2" x2="490.7" y2="300"/><line id="hm-sky4" x1="463.2" y1="185.3" x2="581.4" y2="300"/></g><rect class="ink" x="-20" y="300" width="840" height="230"/><polygon class="ink" points="-20,528 -20,861 820,861 820,528"/><g class="light sc-oc"><circle cx="100" cy="415" r="56"/><circle cx="250" cy="415" r="56"/><circle cx="400" cy="415" r="56"/><circle cx="550" cy="415" r="56"/><circle cx="700" cy="415" r="56"/></g><g class="rays-wall"><line id="hm-wal0" x1="218.6" y1="300" x2="140.2" y2="376"/><line id="hm-wal1" x1="309.3" y1="300" x2="275.7" y2="365.2"/><line id="hm-wal2" x1="400" y1="300" x2="400" y2="359"/><line id="hm-wal3" x1="490.7" y1="300" x2="524.3" y2="365.2"/><line id="hm-wal4" x1="581.4" y1="300" x2="659.8" y2="376"/></g><g class="rays-fall" clip-path="url(#hm-dark)"><line id="hm-fal0" x1="59.8" y1="454" x2="-156.7" y2="664"/><line id="hm-fal1" x1="224.3" y1="464.8" x2="121.6" y2="664"/><line id="hm-fal2" x1="400" y1="471" x2="400" y2="664"/><line id="hm-fal3" x1="575.7" y1="464.8" x2="678.4" y2="664"/><line id="hm-fal4" x1="740.2" y1="454" x2="956.7" y2="664"/></g><g class="sc-lit" clip-path="url(#hm-dark)"><use href="#hm-crowd" class="light"/></g><g class="light sc-lit" clip-path="url(#hm-dark)"><ellipse id="hm-pool0" cx="-156.7" cy="664" rx="58" ry="16"/><ellipse id="hm-pool1" cx="121.6" cy="664" rx="58" ry="16"/><ellipse id="hm-pool2" cx="400" cy="664" rx="58" ry="16"/><ellipse id="hm-pool3" cx="678.4" cy="664" rx="58" ry="16"/><ellipse id="hm-pool4" cx="956.7" cy="664" rx="58" ry="16"/></g><g class="sc-lit" clip-path="url(#hm-pools)"><use href="#hm-crowd" class="ink"/></g><g class="ink founder"><g transform="translate(64 300) scale(0.36)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g></svg>
   </div>
   <div class="hero-copy">
-    <p class="hero-eyebrow rise">Intelligent acquisition for transformational founders</p>
-    <h1 class="hero-title"><span class="w" style="--i:0"><span>Turn</span></span> <span class="w" style="--i:1"><span>more</span></span> <span class="w" style="--i:2"><span>of</span></span> <span class="w" style="--i:3"><span>the</span></span> <span class="w" style="--i:4"><span>audience</span></span> <span class="w" style="--i:5"><span>you’ve</span></span> <span class="w" style="--i:6"><span>already</span></span> <span class="w" style="--i:7"><span>earned</span></span> <span class="w" style="--i:8"><span>into</span></span> <span class="w" style="--i:9"><span>paying</span></span> <span class="w" style="--i:10"><span>clients.</span></span></h1>
-    <p class="hero-sub rise" style="--d:1">We build intelligent masterclass enrollment systems around your methodology, helping you attract, engage and convert more prospective students without demanding more of your time.</p>
+    <p class="hero-eyebrow rise">For founders with a training to fill</p>
+    <h1 class="hero-title"><span class="w" style="--i:0"><span>Fill</span></span> <span class="w" style="--i:1"><span>your</span></span> <span class="w" style="--i:2"><span>next</span></span> <span class="w" style="--i:3"><span>group</span></span> <span class="w" style="--i:4"><span>with</span></span> <span class="w" style="--i:5"><span>the</span></span> <span class="w" style="--i:6"><span>people</span></span> <span class="w" style="--i:7"><span>who</span></span> <span class="w" style="--i:8"><span>already</span></span> <span class="w" style="--i:9"><span>asked</span></span> <span class="w" style="--i:10"><span>about</span></span> <span class="w" style="--i:11"><span>it.</span></span></h1>
+    <p class="hero-sub rise" style="--d:1">They asked, you talked, and they never joined. They told you it was the money or the timing, because they like you. They’ll tell me the rest.</p>
     <div class="hero-cta rise" style="--d:2">
-      <a class="btn btn-solid btn-lg" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=hero" data-book>Book a Private Conversation</a>
-      <a class="olink" href="#how"><span>See How It Works</span></a>
+      <a class="btn btn-solid btn-lg" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=hero" data-book>Book a call with me</a>
+      <a class="olink" href="#how"><span>See how it works</span></a>
     </div>
-    <p class="hero-own rise" style="--d:3">Your expertise. Multiplied.</p>
+    <p class="hero-text rise" style="--d:3">Or text me at <a href="sms:+19258185264">925-818-5264</a>.</p>
   </div>
 </section>
 
 <section class="how t-ink" id="how">
   <div class="wrap">
     <div class="how-in">
-      <h2 class="h2 how-h">Your audience shouldn’t have to buy <em>before</em> they feel your method work.</h2>
-      <p class="body how-p">One enrollment asset carries the whole masterclass journey, and it is ready again for your next campaign.</p>
+      <h2 class="h2 how-h">First, I call ten of them and listen.</h2>
+      <p class="body how-p">I don’t sell them anything. I only want to hear what stopped them.</p>
     </div>
-    <ol class="flow" aria-label="The masterclass enrollment journey your system supports">
-      <li><b>Attract</b><span>Your content, email, partnerships and referrals, with paid acquisition as an option.</span></li>
-      <li><b>Register</b><span>A meaningful reason to save a seat.</span></li>
-      <li><b>Attend</b><span>More chances to show up and take part.</span></li>
-      <li><b>Qualify</b><span>Personalized interactions that teach, and show who is ready.</span></li>
-      <li><b>Re-engage</b><span>Permission-based follow-up for the people who missed it.</span></li>
-      <li><b>Enroll</b><span>Qualified prospects reach your human enrollment team.</span></li>
-      <li><b>Measure</b><span>Performance read after each campaign, then improved.</span></li>
+    <ol class="flow" aria-label="How it works, in three steps">
+      <li><b>Ten calls</b><span>You ask them first, and I only call the ones who say yes. You get every answer in their own words.</span></li>
+      <li><b>One page and the emails</b><span>I write them from what those ten people said, to bring everyone else back before your group starts.</span></li>
+      <li><b>Your yes</b><span>You approve every word before it goes out, and every dollar of tuition is yours.</span></li>
     </ol>
-    <a class="btn btn-solid how-book" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=how-it-works" data-book>Book a Private Conversation</a>
+    <a class="btn btn-solid how-book" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=how-it-works" data-book>Book a call with me</a>
   </div>
 </section>
 
-<section class="shift t-cream" id="shift">
+<section class="vows t-cream" id="promises">
   <div class="beam" data-beam aria-hidden="true"></div>
-
-  <div class="wrap shift-head">
-    <h2 class="h2">Your impact shouldn’t be limited by the hours in your day.</h2>
-    <p class="body">Your expertise is valuable. But teaching, qualifying and following up with every new prospect shouldn’t depend entirely on you.</p>
-  </div>
-
-  <div class="wrap lamp" data-lamp>
-    <div class="sw" role="group" aria-label="Compare the two ways to grow" data-switch>
-      <i class="sw-thumb" aria-hidden="true"></i>
-      <button type="button" data-set="0" aria-pressed="false">Founder-dependent growth</button>
-      <button type="button" data-set="1" aria-pressed="true">Intelligent growth</button>
-    </div>
-
-    <div class="lamp-art">
-      <svg class="lamp-svg lamp-d" data-lamp-svg="d" viewBox="0 0 1200 470" role="img" aria-label="A long wall of arched rooms, each with a person inside. Under the old way a single lamp lights one room at a time. Under the new way one sun lights every room at once."><g id="ld-ring" transform="translate(600 78)"><g class="sun-ring"><line x1="46" y1="0" x2="56" y2="0"/><line x1="45.7" y1="5.2" x2="50.7" y2="5.7"/><line x1="44.8" y1="10.2" x2="54.6" y2="12.5"/><line x1="43.4" y1="15.2" x2="48.1" y2="16.8"/><line x1="41.4" y1="20" x2="50.5" y2="24.3"/><line x1="38.9" y1="24.5" x2="43.2" y2="27.1"/><line x1="36" y1="28.7" x2="43.8" y2="34.9"/><line x1="32.5" y1="32.5" x2="36.1" y2="36.1"/><line x1="28.7" y1="36" x2="34.9" y2="43.8"/><line x1="24.5" y1="38.9" x2="27.1" y2="43.2"/><line x1="20" y1="41.4" x2="24.3" y2="50.5"/><line x1="15.2" y1="43.4" x2="16.8" y2="48.1"/><line x1="10.2" y1="44.8" x2="12.5" y2="54.6"/><line x1="5.2" y1="45.7" x2="5.7" y2="50.7"/><line x1="0" y1="46" x2="0" y2="56"/><line x1="-5.2" y1="45.7" x2="-5.7" y2="50.7"/><line x1="-10.2" y1="44.8" x2="-12.5" y2="54.6"/><line x1="-15.2" y1="43.4" x2="-16.8" y2="48.1"/><line x1="-20" y1="41.4" x2="-24.3" y2="50.5"/><line x1="-24.5" y1="38.9" x2="-27.1" y2="43.2"/><line x1="-28.7" y1="36" x2="-34.9" y2="43.8"/><line x1="-32.5" y1="32.5" x2="-36.1" y2="36.1"/><line x1="-36" y1="28.7" x2="-43.8" y2="34.9"/><line x1="-38.9" y1="24.5" x2="-43.2" y2="27.1"/><line x1="-41.4" y1="20" x2="-50.5" y2="24.3"/><line x1="-43.4" y1="15.2" x2="-48.1" y2="16.8"/><line x1="-44.8" y1="10.2" x2="-54.6" y2="12.5"/><line x1="-45.7" y1="5.2" x2="-50.7" y2="5.7"/><line x1="-46" y1="0" x2="-56" y2="0"/><line x1="-45.7" y1="-5.2" x2="-50.7" y2="-5.7"/><line x1="-44.8" y1="-10.2" x2="-54.6" y2="-12.5"/><line x1="-43.4" y1="-15.2" x2="-48.1" y2="-16.8"/><line x1="-41.4" y1="-20" x2="-50.5" y2="-24.3"/><line x1="-38.9" y1="-24.5" x2="-43.2" y2="-27.1"/><line x1="-36" y1="-28.7" x2="-43.8" y2="-34.9"/><line x1="-32.5" y1="-32.5" x2="-36.1" y2="-36.1"/><line x1="-28.7" y1="-36" x2="-34.9" y2="-43.8"/><line x1="-24.5" y1="-38.9" x2="-27.1" y2="-43.2"/><line x1="-20" y1="-41.4" x2="-24.3" y2="-50.5"/><line x1="-15.2" y1="-43.4" x2="-16.8" y2="-48.1"/><line x1="-10.2" y1="-44.8" x2="-12.5" y2="-54.6"/><line x1="-5.2" y1="-45.7" x2="-5.7" y2="-50.7"/><line x1="0" y1="-46" x2="0" y2="-56"/><line x1="5.2" y1="-45.7" x2="5.7" y2="-50.7"/><line x1="10.2" y1="-44.8" x2="12.5" y2="-54.6"/><line x1="15.2" y1="-43.4" x2="16.8" y2="-48.1"/><line x1="20" y1="-41.4" x2="24.3" y2="-50.5"/><line x1="24.5" y1="-38.9" x2="27.1" y2="-43.2"/><line x1="28.7" y1="-36" x2="34.9" y2="-43.8"/><line x1="32.5" y1="-32.5" x2="36.1" y2="-36.1"/><line x1="36" y1="-28.7" x2="43.8" y2="-34.9"/><line x1="38.9" y1="-24.5" x2="43.2" y2="-27.1"/><line x1="41.4" y1="-20" x2="50.5" y2="-24.3"/><line x1="43.4" y1="-15.2" x2="48.1" y2="-16.8"/><line x1="44.8" y1="-10.2" x2="54.6" y2="-12.5"/><line x1="45.7" y1="-5.2" x2="50.7" y2="-5.7"/></g></g><g class="rays-sky"><line id="ld-sky0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="543.4" y1="103.4" x2="372.8" y2="180"/><line id="ld-sky1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="548.6" y1="112.6" x2="448.5" y2="180"/><line id="ld-sky2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="563" y1="127.8" x2="524.3" y2="180"/><line id="ld-sky3" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="600" y1="140" x2="600" y2="180"/><line id="ld-sky4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="637" y1="127.8" x2="675.7" y2="180"/><line id="ld-sky5" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="651.4" y1="112.6" x2="751.5" y2="180"/><line id="ld-sky6" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="656.6" y1="103.4" x2="827.2" y2="180"/></g><rect class="ink" x="40" y="180" width="1120" height="230"/><g class="rays-wall"><line id="ld-wal0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="372.8" y1="180" x2="150" y2="280"/><line id="ld-wal1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="448.5" y1="180" x2="300" y2="280"/><line id="ld-wal2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="524.3" y1="180" x2="450" y2="280"/><line id="ld-wal3" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="600" y1="180" x2="600" y2="280"/><line id="ld-wal4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="675.7" y1="180" x2="750" y2="280"/><line id="ld-wal5" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="751.5" y1="180" x2="900" y2="280"/><line id="ld-wal6" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="827.2" y1="180" x2="1050" y2="280"/></g><path class="room-dark" d="M104 410V326A46 46 0 0 1 196 326V410Z"/><path class="light" id="ld-lit0" d="M104 410V326A46 46 0 0 1 196 326V410Z"/><g class="ink"><g transform="translate(165 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M254 410V326A46 46 0 0 1 346 326V410Z"/><path class="light" id="ld-lit1" d="M254 410V326A46 46 0 0 1 346 326V410Z"/><g class="ink"><g transform="translate(315 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M404 410V326A46 46 0 0 1 496 326V410Z"/><path class="light" id="ld-lit2" d="M404 410V326A46 46 0 0 1 496 326V410Z"/><g class="ink"><g transform="translate(465 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M554 410V326A46 46 0 0 1 646 326V410Z"/><path class="light" id="ld-lit3" d="M554 410V326A46 46 0 0 1 646 326V410Z"/><g class="ink"><g transform="translate(615 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M704 410V326A46 46 0 0 1 796 326V410Z"/><path class="light" id="ld-lit4" d="M704 410V326A46 46 0 0 1 796 326V410Z"/><g class="ink"><g transform="translate(765 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M854 410V326A46 46 0 0 1 946 326V410Z"/><path class="light" id="ld-lit5" d="M854 410V326A46 46 0 0 1 946 326V410Z"/><g class="ink"><g transform="translate(915 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M1004 410V326A46 46 0 0 1 1096 326V410Z"/><path class="light" id="ld-lit6" d="M1004 410V326A46 46 0 0 1 1096 326V410Z"/><g class="ink"><g transform="translate(1065 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g class="ink" id="ld-founder" transform="translate(585 0)"><g transform="translate(0 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><circle id="ld-lamp" class="sun-disc" cx="600" cy="78" r="38"/></svg>
-      <svg class="lamp-svg lamp-m" data-lamp-svg="m" viewBox="0 0 760 470" role="img" aria-label="A long wall of arched rooms, each with a person inside. Under the old way a single lamp lights one room at a time. Under the new way one sun lights every room at once."><g id="lm-ring" transform="translate(380 78)"><g class="sun-ring"><line x1="46" y1="0" x2="56" y2="0"/><line x1="45.7" y1="5.2" x2="50.7" y2="5.7"/><line x1="44.8" y1="10.2" x2="54.6" y2="12.5"/><line x1="43.4" y1="15.2" x2="48.1" y2="16.8"/><line x1="41.4" y1="20" x2="50.5" y2="24.3"/><line x1="38.9" y1="24.5" x2="43.2" y2="27.1"/><line x1="36" y1="28.7" x2="43.8" y2="34.9"/><line x1="32.5" y1="32.5" x2="36.1" y2="36.1"/><line x1="28.7" y1="36" x2="34.9" y2="43.8"/><line x1="24.5" y1="38.9" x2="27.1" y2="43.2"/><line x1="20" y1="41.4" x2="24.3" y2="50.5"/><line x1="15.2" y1="43.4" x2="16.8" y2="48.1"/><line x1="10.2" y1="44.8" x2="12.5" y2="54.6"/><line x1="5.2" y1="45.7" x2="5.7" y2="50.7"/><line x1="0" y1="46" x2="0" y2="56"/><line x1="-5.2" y1="45.7" x2="-5.7" y2="50.7"/><line x1="-10.2" y1="44.8" x2="-12.5" y2="54.6"/><line x1="-15.2" y1="43.4" x2="-16.8" y2="48.1"/><line x1="-20" y1="41.4" x2="-24.3" y2="50.5"/><line x1="-24.5" y1="38.9" x2="-27.1" y2="43.2"/><line x1="-28.7" y1="36" x2="-34.9" y2="43.8"/><line x1="-32.5" y1="32.5" x2="-36.1" y2="36.1"/><line x1="-36" y1="28.7" x2="-43.8" y2="34.9"/><line x1="-38.9" y1="24.5" x2="-43.2" y2="27.1"/><line x1="-41.4" y1="20" x2="-50.5" y2="24.3"/><line x1="-43.4" y1="15.2" x2="-48.1" y2="16.8"/><line x1="-44.8" y1="10.2" x2="-54.6" y2="12.5"/><line x1="-45.7" y1="5.2" x2="-50.7" y2="5.7"/><line x1="-46" y1="0" x2="-56" y2="0"/><line x1="-45.7" y1="-5.2" x2="-50.7" y2="-5.7"/><line x1="-44.8" y1="-10.2" x2="-54.6" y2="-12.5"/><line x1="-43.4" y1="-15.2" x2="-48.1" y2="-16.8"/><line x1="-41.4" y1="-20" x2="-50.5" y2="-24.3"/><line x1="-38.9" y1="-24.5" x2="-43.2" y2="-27.1"/><line x1="-36" y1="-28.7" x2="-43.8" y2="-34.9"/><line x1="-32.5" y1="-32.5" x2="-36.1" y2="-36.1"/><line x1="-28.7" y1="-36" x2="-34.9" y2="-43.8"/><line x1="-24.5" y1="-38.9" x2="-27.1" y2="-43.2"/><line x1="-20" y1="-41.4" x2="-24.3" y2="-50.5"/><line x1="-15.2" y1="-43.4" x2="-16.8" y2="-48.1"/><line x1="-10.2" y1="-44.8" x2="-12.5" y2="-54.6"/><line x1="-5.2" y1="-45.7" x2="-5.7" y2="-50.7"/><line x1="0" y1="-46" x2="0" y2="-56"/><line x1="5.2" y1="-45.7" x2="5.7" y2="-50.7"/><line x1="10.2" y1="-44.8" x2="12.5" y2="-54.6"/><line x1="15.2" y1="-43.4" x2="16.8" y2="-48.1"/><line x1="20" y1="-41.4" x2="24.3" y2="-50.5"/><line x1="24.5" y1="-38.9" x2="27.1" y2="-43.2"/><line x1="28.7" y1="-36" x2="34.9" y2="-43.8"/><line x1="32.5" y1="-32.5" x2="36.1" y2="-36.1"/><line x1="36" y1="-28.7" x2="43.8" y2="-34.9"/><line x1="38.9" y1="-24.5" x2="43.2" y2="-27.1"/><line x1="41.4" y1="-20" x2="50.5" y2="-24.3"/><line x1="43.4" y1="-15.2" x2="48.1" y2="-16.8"/><line x1="44.8" y1="-10.2" x2="54.6" y2="-12.5"/><line x1="45.7" y1="-5.2" x2="50.7" y2="-5.7"/></g></g><g class="rays-sky"><line id="lm-sky0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="329.7" y1="114.3" x2="238.6" y2="180"/><line id="lm-sky1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="344.7" y1="129" x2="309.3" y2="180"/><line id="lm-sky2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="380" y1="140" x2="380" y2="180"/><line id="lm-sky3" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="415.3" y1="129" x2="450.7" y2="180"/><line id="lm-sky4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="430.3" y1="114.3" x2="521.4" y2="180"/></g><rect class="ink" x="20" y="180" width="720" height="230"/><g class="rays-wall"><line id="lm-wal0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="238.6" y1="180" x2="100" y2="280"/><line id="lm-wal1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="309.3" y1="180" x2="240" y2="280"/><line id="lm-wal2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="380" y1="180" x2="380" y2="280"/><line id="lm-wal3" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="450.7" y1="180" x2="520" y2="280"/><line id="lm-wal4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="521.4" y1="180" x2="660" y2="280"/></g><path class="room-dark" d="M56 410V324A44 44 0 0 1 144 324V410Z"/><path class="light" id="lm-lit0" d="M56 410V324A44 44 0 0 1 144 324V410Z"/><g class="ink"><g transform="translate(115 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M196 410V324A44 44 0 0 1 284 324V410Z"/><path class="light" id="lm-lit1" d="M196 410V324A44 44 0 0 1 284 324V410Z"/><g class="ink"><g transform="translate(255 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M336 410V324A44 44 0 0 1 424 324V410Z"/><path class="light" id="lm-lit2" d="M336 410V324A44 44 0 0 1 424 324V410Z"/><g class="ink"><g transform="translate(395 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M476 410V324A44 44 0 0 1 564 324V410Z"/><path class="light" id="lm-lit3" d="M476 410V324A44 44 0 0 1 564 324V410Z"/><g class="ink"><g transform="translate(535 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="room-dark" d="M616 410V324A44 44 0 0 1 704 324V410Z"/><path class="light" id="lm-lit4" d="M616 410V324A44 44 0 0 1 704 324V410Z"/><g class="ink"><g transform="translate(675 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g class="ink" id="lm-founder" transform="translate(365 0)"><g transform="translate(0 405) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><circle id="lm-lamp" class="sun-disc" cx="380" cy="78" r="38"/></svg>
-    </div>
-
-    <div class="cmp" role="table" aria-label="Founder-dependent growth compared with intelligent growth" data-cmp>
-      <div class="cmp-head" role="row">
-        <div role="columnheader">Founder-dependent growth</div>
-        <div role="columnheader">Intelligent growth</div>
-      </div>
-      <div class="cmp-row" role="row" style="--n:0">
-        <div role="cell">You explain your method.</div>
-        <div role="cell">Your audience experiences it.</div>
-      </div>
-      <div class="cmp-row" role="row" style="--n:1">
-        <div role="cell">Your team repeats the same conversations.</div>
-        <div role="cell">Your team focuses on the right conversations.</div>
-      </div>
-      <div class="cmp-row" role="row" style="--n:2">
-        <div role="cell"><span class="nb">Follow-up</span> requires constant attention.</div>
-        <div role="cell">Relevant <span class="nb">follow-up</span> continues automatically.</div>
-      </div>
-      <div class="cmp-row" role="row" style="--n:3">
-        <div role="cell">More growth demands more of you.</div>
-        <div role="cell">Growth scales through an asset you own.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="build t-cream" id="build" data-build>
-  <div class="build-track" data-build-track>
-  <div class="build-pin">
-    <div class="build-fit" data-fit>
-    <div class="wrap build-in">
-      <div class="build-copy">
-        <div class="sys is-one" role="group" aria-label="The three parts of your system. Choose one to see its chapter." data-sys>
-          <button type="button" class="is-on" data-go="1" aria-pressed="false"><i>I</i>Opportunity</button>
-          <button type="button" class="is-on" data-go="2" aria-pressed="false"><i>II</i>Experience</button>
-          <button type="button" class="is-on" data-go="3" aria-pressed="false"><i>III</i>Intelligence</button>
-        </div>
-        <div class="beats">
-          <div class="beat is-on" data-beat="0">
-            <h2 class="h2">Build a business that gives you more of your life back.</h2>
-            <p class="body">We turn your methodology into a masterclass enrollment system designed to grow revenue, reduce repetitive work and give your business an asset you own.</p>
-          </div>
-          <div class="beat" data-beat="1">
-            <p class="beat-n"><i>I</i>Discover the opportunity</p>
-            <h3 class="h2 beat-h">Find where revenue, time and potential customers are being lost.</h3>
-            <p class="body">We audit your existing enrollment journey and set the masterclass strategy around its most valuable opportunity.</p>
-          </div>
-          <div class="beat" data-beat="2">
-            <p class="beat-n"><i>II</i>Bring your method to life</p>
-            <h3 class="h2 beat-h">Give your audience an experience that could only come from you.</h3>
-            <p class="body">We create your personalized experience, or strengthen your existing masterclass, around your methodology, brand and offer.</p>
-            <p class="beat-tag">Your Living Methodology.</p>
-          </div>
-          <div class="beat" data-beat="3">
-            <p class="beat-n"><i>III</i>Make growth more intelligent</p>
-            <h3 class="h2 beat-h">Spend less time repeating yourself and more time doing the work that matters.</h3>
-            <p class="body">We connect education, qualification, booking, follow-up and measurement into one system you can run for every campaign.</p>
-          </div>
-          <div class="beat" data-beat="4">
-            <h3 class="h2">Your methodology. Your audience. Your system.</h3>
-            <p class="body">Built for your business. Yours to own.</p>
-            <a class="btn btn-solid" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=build" data-book>Book a Private Conversation</a>
-          </div>
-        </div>
-      </div>
-      <div class="build-art">
-        <svg class="stairs" viewBox="0 0 1000 720" role="img" aria-label="A staircase climbing toward the sun. One step was missing; it has been replaced by a white step, and people now climb the whole stair on their own while a figure on a floating island flies a kite."><g id="st-beam" opacity="0"><polygon class="st-cone" points="470,34 560,440 690,380"/><circle class="st-lamp" cx="470" cy="34" r="9"/></g><g id="st-sun" transform="translate(912 116)"><g id="st-ring" class="sun-ring"><line x1="54" y1="0" x2="65" y2="0"/><line x1="53.5" y1="7" x2="58.5" y2="7.7"/><line x1="52.2" y1="14" x2="62.8" y2="16.8"/><line x1="49.9" y1="20.7" x2="54.5" y2="22.6"/><line x1="46.8" y1="27" x2="56.3" y2="32.5"/><line x1="42.8" y1="32.9" x2="46.8" y2="35.9"/><line x1="38.2" y1="38.2" x2="46" y2="46"/><line x1="32.9" y1="42.8" x2="35.9" y2="46.8"/><line x1="27" y1="46.8" x2="32.5" y2="56.3"/><line x1="20.7" y1="49.9" x2="22.6" y2="54.5"/><line x1="14" y1="52.2" x2="16.8" y2="62.8"/><line x1="7" y1="53.5" x2="7.7" y2="58.5"/><line x1="0" y1="54" x2="0" y2="65"/><line x1="-7" y1="53.5" x2="-7.7" y2="58.5"/><line x1="-14" y1="52.2" x2="-16.8" y2="62.8"/><line x1="-20.7" y1="49.9" x2="-22.6" y2="54.5"/><line x1="-27" y1="46.8" x2="-32.5" y2="56.3"/><line x1="-32.9" y1="42.8" x2="-35.9" y2="46.8"/><line x1="-38.2" y1="38.2" x2="-46" y2="46"/><line x1="-42.8" y1="32.9" x2="-46.8" y2="35.9"/><line x1="-46.8" y1="27" x2="-56.3" y2="32.5"/><line x1="-49.9" y1="20.7" x2="-54.5" y2="22.6"/><line x1="-52.2" y1="14" x2="-62.8" y2="16.8"/><line x1="-53.5" y1="7" x2="-58.5" y2="7.7"/><line x1="-54" y1="0" x2="-65" y2="0"/><line x1="-53.5" y1="-7" x2="-58.5" y2="-7.7"/><line x1="-52.2" y1="-14" x2="-62.8" y2="-16.8"/><line x1="-49.9" y1="-20.7" x2="-54.5" y2="-22.6"/><line x1="-46.8" y1="-27" x2="-56.3" y2="-32.5"/><line x1="-42.8" y1="-32.9" x2="-46.8" y2="-35.9"/><line x1="-38.2" y1="-38.2" x2="-46" y2="-46"/><line x1="-32.9" y1="-42.8" x2="-35.9" y2="-46.8"/><line x1="-27" y1="-46.8" x2="-32.5" y2="-56.3"/><line x1="-20.7" y1="-49.9" x2="-22.6" y2="-54.5"/><line x1="-14" y1="-52.2" x2="-16.8" y2="-62.8"/><line x1="-7" y1="-53.5" x2="-7.7" y2="-58.5"/><line x1="0" y1="-54" x2="0" y2="-65"/><line x1="7" y1="-53.5" x2="7.7" y2="-58.5"/><line x1="14" y1="-52.2" x2="16.8" y2="-62.8"/><line x1="20.7" y1="-49.9" x2="22.6" y2="-54.5"/><line x1="27" y1="-46.8" x2="32.5" y2="-56.3"/><line x1="32.9" y1="-42.8" x2="35.9" y2="-46.8"/><line x1="38.2" y1="-38.2" x2="46" y2="-46"/><line x1="42.8" y1="-32.9" x2="46.8" y2="-35.9"/><line x1="46.8" y1="-27" x2="56.3" y2="-32.5"/><line x1="49.9" y1="-20.7" x2="54.5" y2="-22.6"/><line x1="52.2" y1="-14" x2="62.8" y2="-16.8"/><line x1="53.5" y1="-7" x2="58.5" y2="-7.7"/></g><circle class="sun-disc" r="46"/></g><g id="st-ghosts" class="st-ghost" opacity="0"><g transform="translate(714 310) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(806 248) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(900 248) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><path class="ink" d="M300 620V558H392V496H484V434H576H668V310H760V248H852H3200V720H0V620Z"/><rect id="st-light" class="st-light" x="576" y="372" width="92" height="62" opacity="0"/><rect id="st-need" class="st-need" x="577" y="373" width="90" height="60" opacity="0"/><g id="st-step"><rect class="st-new" x="576" y="372" width="92" height="62"/><text class="st-num st-num-k" x="622" y="415" text-anchor="middle">II</text></g><g id="st-base"><path id="st-base-l" class="st-rail" d="M40 654H1100" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/><path id="st-base-r" class="st-rail" d="M1100 654H3200"/><path class="st-rail" data-tick="300" d="M300 654v9"/><path class="st-rail" data-tick="392" d="M392 654v9"/><path class="st-rail" data-tick="484" d="M484 654v9"/><path class="st-rail" data-tick="576" d="M576 654v9"/><path class="st-rail" data-tick="668" d="M668 654v9"/><path class="st-rail" data-tick="760" d="M760 654v9"/><path class="st-rail" data-tick="852" d="M852 654v9"/><circle id="st-found" class="st-found" cx="622" cy="654" r="6"/><text id="st-n1" class="st-num" x="44" y="700">I</text></g><path id="st-rail" class="st-rail" d="M312 654V570H404V508H496V446H588V384H680V322H772V260H864H3200" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/><g id="st-nodes" class="st-node"><circle cx="312" cy="570" r="5"/><circle cx="496" cy="446" r="5"/><circle cx="680" cy="322" r="5"/><circle cx="880" cy="260" r="5"/></g><text id="st-n3" class="st-num" x="900" y="310">III</text><g id="st-ip" class="st-ip" opacity="0"><g data-ip><rect x="52" y="604" width="84" height="11"/></g><g data-ip><rect x="58" y="590" width="84" height="11" transform="rotate(-3 100 596)"/></g><g data-ip><rect x="50" y="576" width="84" height="11" transform="rotate(2 92 582)"/></g><g data-ip><path d="M150 615l25-50 25 50z"/></g><g data-ip><circle cx="108" cy="552" r="14"/></g></g><g id="st-queue" class="ink" opacity="0"><g transform="translate(232 620) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(276 620) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(346 558) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(438 496) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(498 434) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(530 434) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g><g transform="translate(560 434) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g id="st-held" opacity="0"><g class="ink"><g transform="translate(630 434) scale(0.6)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><circle class="st-lamp" cx="646" cy="396" r="6"/></g><g id="st-walk" class="ink"><g data-w transform="translate(36.1 620)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g data-w transform="translate(168 620)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g data-w transform="translate(302.8 574.4)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g data-w transform="translate(423.9 499)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g data-w transform="translate(530 434)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g data-w transform="translate(622 372)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g data-w transform="translate(714 310)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g data-w transform="translate(806 248)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g data-w transform="translate(912 248)"><g transform="translate(0 0) scale(0.56)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g></g><g id="st-isle"><path class="ink" d="M58 252H282A112 36 0 0 1 58 252Z"/><g class="ink"><g transform="translate(150 252) scale(0.58)"><path d="M0-100a9.4 9.4 0 1 1 0 18.8a9.4 9.4 0 1 1 0-18.8zM-12.5-74q12.5-7 25 0l-2.6 40h-19.8zM-9.4-34h7.2v34h-7.2zM2.2-34h7.2v34h-7.2z"/></g></g><g id="st-kite"><path class="st-string" d="M161 217Q226 206 300 124"/><path class="st-sail" d="M300 86l13 18-13 22-13-22z"/><path class="st-string" d="M300 126q8 10 0 18t0 16"/></g></g></svg>
-      </div>
-    </div>
-    </div>
-  </div>
-  </div>
-
-  <div class="wrap scope">
-    <details class="scope-d">
-      <summary>What your system includes</summary>
-      <div class="scope-in">
-        <ol class="scope-list">
-          <li>Masterclass acquisition and enrollment strategy</li>
-          <li>A personalized experience built around your intellectual property</li>
-          <li>Intelligent education, qualification and follow-up</li>
-          <li>Automated booking and consent-based re-engagement</li>
-          <li>Measurable enrollment performance</li>
-        </ol>
-        <ul class="scope-terms">
-          <li>One flagship offer and one primary acquisition journey.</li>
-          <li>No mandatory retainer.</li>
-          <li>You own the agreed deliverables.</li>
-          <li>The experience your customers meet is designed for you alone. Underneath, we use proven, reusable engineering and established platforms where they serve you.</li>
-        </ul>
-      </div>
-    </details>
+  <div class="wrap">
+    <h2 class="h2">Two promises, both in writing.</h2>
+    <dl class="vow-list">
+      <div><dt>It’s on time.</dt><dd>It’s live by January 8, or you get all your money back.</dd></div>
+      <div><dt>It pays for itself.</dt><dd>If new students haven’t covered my fee by the day you start, I keep working free until they have.</dd></div>
+    </dl>
+    <p class="vow-fit">It works best when about a hundred people have asked in the past two years, and your next group starts after January 8. If that isn’t you yet, I’ll tell you.</p>
   </div>
 </section>
 
@@ -579,26 +351,21 @@ button.olink{cursor:pointer}
       <div class="shot-frame"><img src="/img/growth/founder.jpg" width="928" height="1160" alt="Elijah Pitts, founder of SOVRN Growth" loading="lazy" decoding="async"></div>
     </figure>
     <div class="founder-copy">
-      <p class="eyebrow" id="about-h">About SOVRN Growth</p>
-      <h2 class="h2">I spent my career in rooms where a single conversation was worth millions.</h2>
-      <p class="founder-lead">Now I engineer the experiences that make those conversations possible.</p>
+      <h2 class="h2" id="about-h">I spent my career in rooms where a single conversation was worth millions.</h2>
+      <p class="founder-lead">The job was always hearing what someone wasn’t saying.</p>
       <div class="prose">
-        <p>From closing six and seven-figure deals to collaborating with teams at Bain &amp; Company, Google and AWS, my career took me inside ambitious businesses across healthcare, technology and private equity.</p>
-        <p>I advised founders, helped develop custom technology and infrastructure, and brought solutions to life.</p>
-        <p>But the most valuable thing I learned wasn’t how to sell technology.</p>
-        <p class="turn">It was how to understand people.</p>
-        <p>Every founder has a vision. What fascinated me was discovering what stood between that vision and reality and building the right solution to close that distance.</p>
-        <p>I founded SOVRN Growth to bring that understanding together with technology. To help people whose life’s work transforms others multiply their impact without sacrificing the freedom they built their businesses to create.</p>
-        <p>When you book a conversation, you speak directly with me.</p>
+        <p>The people who almost joined you won’t tell you why. They like you, and they don’t want to hurt your feelings.</p>
+        <p>They’ll tell a stranger who’s kind, who’s curious, and who isn’t selling them anything.</p>
+        <p>When you book a call, you talk with me. When I call your people, that’s me too.</p>
       </div>
-      <p class="sig">Elijah Pitts<span>Founder, SOVRN Growth</span></p>
-      <a class="btn btn-solid founder-book" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=founder" data-book>Book a Private Conversation</a>
+      <p class="sig">Elijah Pitts<span>Founder, SOVRN Growth, Austin</span></p>
+      <a class="btn btn-solid founder-book" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=founder" data-book>Book a call with me</a>
     </div>
   </div>
 
   <div class="wrap">
     <blockquote class="creed" data-creed>
-      <p>AI should empower human connection, not replace it.</p>
+      <p>People tell the truth to someone who listens.</p>
     </blockquote>
   </div>
 </section>
@@ -608,14 +375,13 @@ button.olink{cursor:pointer}
   <div class="wrap invite-in">
     <div class="invite-art" data-crown><svg class="crown" viewBox="0 0 1000 1000" role="img" aria-label="The same architecture seen from above: one sun at the centre, a ring of openings around it, and beyond them a ring of pools of light, each holding a person."><circle class="crown-wall" cx="500" cy="500" r="190"/><g class="crown-turn"><g transform="rotate(0 500 500)" class="petal" style="--i:0"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="114" r="6.5"/></g><g transform="rotate(20 500 500)" class="petal" style="--i:1"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="128" r="6.5"/></g><g transform="rotate(40 500 500)" class="petal" style="--i:2"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="142" r="6.5"/></g><g transform="rotate(60 500 500)" class="petal" style="--i:3"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="114" r="6.5"/></g><g transform="rotate(80 500 500)" class="petal" style="--i:4"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="128" r="6.5"/></g><g transform="rotate(100 500 500)" class="petal" style="--i:5"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="142" r="6.5"/></g><g transform="rotate(120 500 500)" class="petal" style="--i:6"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="114" r="6.5"/></g><g transform="rotate(140 500 500)" class="petal" style="--i:7"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="128" r="6.5"/></g><g transform="rotate(160 500 500)" class="petal" style="--i:8"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="142" r="6.5"/></g><g transform="rotate(180 500 500)" class="petal" style="--i:9"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="114" r="6.5"/></g><g transform="rotate(200 500 500)" class="petal" style="--i:10"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="128" r="6.5"/></g><g transform="rotate(220 500 500)" class="petal" style="--i:11"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="142" r="6.5"/></g><g transform="rotate(240 500 500)" class="petal" style="--i:12"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="114" r="6.5"/></g><g transform="rotate(260 500 500)" class="petal" style="--i:13"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="128" r="6.5"/></g><g transform="rotate(280 500 500)" class="petal" style="--i:14"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="142" r="6.5"/></g><g transform="rotate(300 500 500)" class="petal" style="--i:15"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="114" r="6.5"/></g><g transform="rotate(320 500 500)" class="petal" style="--i:16"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="128" r="6.5"/></g><g transform="rotate(340 500 500)" class="petal" style="--i:17"><line class="crown-ray" x1="500" y1="404" x2="500" y2="200"/><circle class="light" cx="500" cy="310" r="15"/><ellipse class="light" cx="500" cy="128" rx="27" ry="68"/><circle class="ink" cx="500" cy="142" r="6.5"/></g></g><g class="crown-sun" transform="translate(500 500)"><g class="sun-ring"><line x1="82" y1="0" x2="96" y2="0"/><line x1="81.7" y1="7.1" x2="88.7" y2="7.8"/><line x1="80.8" y1="14.2" x2="94.5" y2="16.7"/><line x1="79.2" y1="21.2" x2="86" y2="23"/><line x1="77.1" y1="28" x2="90.2" y2="32.8"/><line x1="74.3" y1="34.7" x2="80.7" y2="37.6"/><line x1="71" y1="41" x2="83.1" y2="48"/><line x1="67.2" y1="47" x2="72.9" y2="51"/><line x1="62.8" y1="52.7" x2="73.5" y2="61.7"/><line x1="58" y1="58" x2="62.9" y2="62.9"/><line x1="52.7" y1="62.8" x2="61.7" y2="73.5"/><line x1="47" y1="67.2" x2="51" y2="72.9"/><line x1="41" y1="71" x2="48" y2="83.1"/><line x1="34.7" y1="74.3" x2="37.6" y2="80.7"/><line x1="28" y1="77.1" x2="32.8" y2="90.2"/><line x1="21.2" y1="79.2" x2="23" y2="86"/><line x1="14.2" y1="80.8" x2="16.7" y2="94.5"/><line x1="7.1" y1="81.7" x2="7.8" y2="88.7"/><line x1="0" y1="82" x2="0" y2="96"/><line x1="-7.1" y1="81.7" x2="-7.8" y2="88.7"/><line x1="-14.2" y1="80.8" x2="-16.7" y2="94.5"/><line x1="-21.2" y1="79.2" x2="-23" y2="86"/><line x1="-28" y1="77.1" x2="-32.8" y2="90.2"/><line x1="-34.7" y1="74.3" x2="-37.6" y2="80.7"/><line x1="-41" y1="71" x2="-48" y2="83.1"/><line x1="-47" y1="67.2" x2="-51" y2="72.9"/><line x1="-52.7" y1="62.8" x2="-61.7" y2="73.5"/><line x1="-58" y1="58" x2="-62.9" y2="62.9"/><line x1="-62.8" y1="52.7" x2="-73.5" y2="61.7"/><line x1="-67.2" y1="47" x2="-72.9" y2="51"/><line x1="-71" y1="41" x2="-83.1" y2="48"/><line x1="-74.3" y1="34.7" x2="-80.7" y2="37.6"/><line x1="-77.1" y1="28" x2="-90.2" y2="32.8"/><line x1="-79.2" y1="21.2" x2="-86" y2="23"/><line x1="-80.8" y1="14.2" x2="-94.5" y2="16.7"/><line x1="-81.7" y1="7.1" x2="-88.7" y2="7.8"/><line x1="-82" y1="0" x2="-96" y2="0"/><line x1="-81.7" y1="-7.1" x2="-88.7" y2="-7.8"/><line x1="-80.8" y1="-14.2" x2="-94.5" y2="-16.7"/><line x1="-79.2" y1="-21.2" x2="-86" y2="-23"/><line x1="-77.1" y1="-28" x2="-90.2" y2="-32.8"/><line x1="-74.3" y1="-34.7" x2="-80.7" y2="-37.6"/><line x1="-71" y1="-41" x2="-83.1" y2="-48"/><line x1="-67.2" y1="-47" x2="-72.9" y2="-51"/><line x1="-62.8" y1="-52.7" x2="-73.5" y2="-61.7"/><line x1="-58" y1="-58" x2="-62.9" y2="-62.9"/><line x1="-52.7" y1="-62.8" x2="-61.7" y2="-73.5"/><line x1="-47" y1="-67.2" x2="-51" y2="-72.9"/><line x1="-41" y1="-71" x2="-48" y2="-83.1"/><line x1="-34.7" y1="-74.3" x2="-37.6" y2="-80.7"/><line x1="-28" y1="-77.1" x2="-32.8" y2="-90.2"/><line x1="-21.2" y1="-79.2" x2="-23" y2="-86"/><line x1="-14.2" y1="-80.8" x2="-16.7" y2="-94.5"/><line x1="-7.1" y1="-81.7" x2="-7.8" y2="-88.7"/><line x1="0" y1="-82" x2="0" y2="-96"/><line x1="7.1" y1="-81.7" x2="7.8" y2="-88.7"/><line x1="14.2" y1="-80.8" x2="16.7" y2="-94.5"/><line x1="21.2" y1="-79.2" x2="23" y2="-86"/><line x1="28" y1="-77.1" x2="32.8" y2="-90.2"/><line x1="34.7" y1="-74.3" x2="37.6" y2="-80.7"/><line x1="41" y1="-71" x2="48" y2="-83.1"/><line x1="47" y1="-67.2" x2="51" y2="-72.9"/><line x1="52.7" y1="-62.8" x2="61.7" y2="-73.5"/><line x1="58" y1="-58" x2="62.9" y2="-62.9"/><line x1="62.8" y1="-52.7" x2="73.5" y2="-61.7"/><line x1="67.2" y1="-47" x2="72.9" y2="-51"/><line x1="71" y1="-41" x2="83.1" y2="-48"/><line x1="74.3" y1="-34.7" x2="80.7" y2="-37.6"/><line x1="77.1" y1="-28" x2="90.2" y2="-32.8"/><line x1="79.2" y1="-21.2" x2="86" y2="-23"/><line x1="80.8" y1="-14.2" x2="94.5" y2="-16.7"/><line x1="81.7" y1="-7.1" x2="88.7" y2="-7.8"/></g><circle class="light" r="70"/></g></svg></div>
     <div class="invite-copy">
-      <p class="eyebrow">The invitation</p>
-      <h2 class="invite-h">Your expertise. <span>Multiplied.</span></h2>
-      <p class="invite-say">Your impact deserves to reach further than your calendar allows.</p>
-      <p class="body">Let’s explore how your methodology can become an intelligent acquisition system you own.</p>
+      <h2 class="invite-h">Let’s find out <span>what stopped them.</span></h2>
+      <p class="invite-say">Your next group may already be in your inbox.</p>
+      <p class="body">Tell me about your training and who’s asked. If I can help, I’ll tell you exactly how. If I can’t, I’ll tell you that too.</p>
       <div class="invite-cta">
-        <a class="btn btn-solid" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=invitation" data-book>Book a Private Conversation</a>
+        <a class="btn btn-solid" href="https://calendly.com/elijah-sovrngrowth/30-minute-intro-call-1?utm_source=sovrngrowth.com&amp;utm_medium=website&amp;utm_content=invitation" data-book>Book a call with me</a>
       </div>
-      <p class="invite-micro">30 minutes. Directly with Elijah. Nothing to prepare.</p>
+      <p class="invite-micro">30 minutes, directly with me. Or text me at <a href="sms:+19258185264">925-818-5264</a>.</p>
     </div>
   </div>
 
@@ -625,7 +391,9 @@ button.olink{cursor:pointer}
     </a>
     <p class="foot-legal">© 2026 SOVRN Growth, a trade name of Lux Eterna LLC. 110 N Interstate 35, Suite 315-1083, Round Rock, TX 78681</p>
     <p class="foot-links">
+      <a href="tel:+19258185264">925-818-5264</a>
       <a href="mailto:elijah@sovrngrowth.com">elijah@sovrngrowth.com</a>
+      <i class="foot-break" aria-hidden="true"></i>
       <a href="/privacy/">Privacy</a>
       <a href="/terms/">Terms</a>
     </p>
@@ -937,131 +705,6 @@ var S = (function () {
 })();
 
 /* ------------------------------------------------------------------
-   ii. The shift. One lamp carried from room to room becomes one sun
-   that lights every room. Geometry is shared with the build, which
-   prints the finished (new way) drawing into the page.
-   ------------------------------------------------------------------ */
-(function (root) {
-  'use strict';
-  var L = {
-    d: { id: 'ld', vb: [0, 0, 1200, 470], wall: [40, 180, 1120, 230], cx: [150, 300, 450, 600, 750, 900, 1050], hw: 46, sun: { x: 600, y: 78, r: 38 }, k: 3 },
-    m: { id: 'lm', vb: [0, 0, 760, 470], wall: [20, 180, 720, 230], cx: [100, 240, 380, 520, 660], hw: 44, sun: { x: 380, y: 78, r: 38 }, k: 2 }
-  };
-  var FLOOR = 410, APEX = 280;
-  function r1(n) { return Math.round(n * 10) / 10; }
-  function room(cx, hw) { return 'M' + (cx - hw) + ' ' + FLOOR + 'V' + (APEX + hw) + 'A' + hw + ' ' + hw + ' 0 0 1 ' + (cx + hw) + ' ' + (APEX + hw) + 'V' + FLOOR + 'Z'; }
-  function rayAt(g, i) { // from the rim of the sun, through the top of the wall, to the crown of the room
-    var s = g.sun, dx = g.cx[i] - s.x, dy = APEX - s.y, len = Math.sqrt(dx * dx + dy * dy), t = (g.wall[1] - s.y) / dy;
-    return { a: [s.x + dx / len * (s.r + 24), s.y + dy / len * (s.r + 24)], b: [s.x + dx * t, g.wall[1]], c: [g.cx[i], APEX] };
-  }
-
-  function markup(key) {
-    var SC = root.SOVRN_SCENE || require('./00-scene.js'), g = L[key], id = g.id, n = g.cx.length, i, s = '';
-    s += '<svg class="lamp-svg lamp-' + key + '" data-lamp-svg="' + key + '" viewBox="' + g.vb.join(' ') + '" role="img" aria-label="A long wall of arched rooms, each with a person inside. Under the old way a single lamp lights one room at a time. Under the new way one sun lights every room at once.">';
-    s += '<g id="' + id + '-ring" transform="translate(' + g.sun.x + ' ' + g.sun.y + ')"><g class="sun-ring">';
-    for (i = 0; i < 56; i++) { var a = i / 56 * Math.PI * 2, r0 = g.sun.r + 8, rb = g.sun.r + (i % 2 ? 13 : 18); s += '<line x1="' + r1(Math.cos(a) * r0) + '" y1="' + r1(Math.sin(a) * r0) + '" x2="' + r1(Math.cos(a) * rb) + '" y2="' + r1(Math.sin(a) * rb) + '"/>'; }
-    s += '</g></g><g class="rays-sky">';
-    for (i = 0; i < n; i++) { var R = rayAt(g, i); s += '<line id="' + id + '-sky' + i + '" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="' + r1(R.a[0]) + '" y1="' + r1(R.a[1]) + '" x2="' + r1(R.b[0]) + '" y2="' + r1(R.b[1]) + '"/>'; }
-    s += '</g><rect class="ink" x="' + g.wall[0] + '" y="' + g.wall[1] + '" width="' + g.wall[2] + '" height="' + g.wall[3] + '"/>';
-    s += '<g class="rays-wall">';
-    for (i = 0; i < n; i++) { var Q = rayAt(g, i); s += '<line id="' + id + '-wal' + i + '" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" x1="' + r1(Q.b[0]) + '" y1="' + r1(Q.b[1]) + '" x2="' + r1(Q.c[0]) + '" y2="' + r1(Q.c[1]) + '"/>'; }
-    s += '</g>';
-    for (i = 0; i < n; i++) {
-      s += '<path class="room-dark" d="' + room(g.cx[i], g.hw) + '"/><path class="light" id="' + id + '-lit' + i + '" d="' + room(g.cx[i], g.hw) + '"/>';
-      s += '<g class="ink">' + SC.person(g.cx[i] + 15, FLOOR - 5, 56) + '</g>';
-    }
-    s += '<g class="ink" id="' + id + '-founder" transform="translate(' + (g.cx[g.k] - 15) + ' 0)">' + SC.person(0, FLOOR - 5, 56) + '</g>';
-    s += '<circle id="' + id + '-lamp" class="sun-disc" cx="' + g.sun.x + '" cy="' + g.sun.y + '" r="' + g.sun.r + '"/>';
-    s += '</svg>';
-    return s;
-  }
-
-  if (typeof module !== 'undefined' && module.exports) { module.exports = { markup: markup }; return; }
-
-  /* ---------- on the page ---------- */
-  var box = S.$('[data-lamp]');
-  if (!box) return;
-  var svgs = { d: S.$('.lamp-d', box), m: S.$('.lamp-m', box) };
-  var btns = S.$$('[data-set]', box);
-  var t = S.motion ? 0 : 1, kf = 3, manual = null, onScreen = false, played = false;
-
-  function key() { return S.wide() ? 'd' : 'm'; }
-
-  function apply() {
-    var k = key(), g = L[k], id = g.id, svg = svgs[k], n = g.cx.length, i;
-    var q = function (name) { return svg.querySelector('#' + id + '-' + name); };
-    var kk = S.clamp(kf, 0, n - 1), lo = Math.floor(kk), hi = Math.min(n - 1, lo + 1), fx = S.lerp(g.cx[lo], g.cx[hi], kk - lo);
-    var a = S.inOut(S.map(t, 0, 0.42)), home = { x: fx - 2, y: FLOOR - 5 - 40 };
-    var lamp = q('lamp');
-    lamp.setAttribute('cx', r1(S.lerp(home.x, g.sun.x, a))); lamp.setAttribute('cy', r1(S.lerp(home.y, g.sun.y, a))); lamp.setAttribute('r', r1(S.lerp(6, g.sun.r, a)));
-    q('ring').style.opacity = S.map(t, 0.36, 0.5).toFixed(3);
-    q('founder').setAttribute('transform', 'translate(' + r1(fx - 15) + ' 0)');
-    var lit = 0;
-    for (i = 0; i < n; i++) {
-      var d = Math.abs(i - Math.round(kk)), rp = S.out(S.map(t, 0.4 + d * 0.035, 0.62 + d * 0.035));
-      q('sky' + i).setAttribute('stroke-dashoffset', (1 - S.map(rp, 0, 0.45)).toFixed(3));
-      q('wal' + i).setAttribute('stroke-dashoffset', (1 - S.map(rp, 0.45, 1)).toFixed(3));
-      var own = S.clamp(1 - Math.abs(i - kk) * 1.8, 0, 1) * (1 - S.map(t, 0.75, 0.95)), sun = S.map(t, 0.56 + d * 0.035, 0.7 + d * 0.035), v = Math.max(own, sun);
-      q('lit' + i).style.opacity = v.toFixed(3);
-      if (v > 0.5) lit++;
-    }
-    box.style.setProperty('--t', t.toFixed(3));   // the switch above and the comparison below turn with the drawing
-    btns.forEach(function (b) { b.setAttribute('aria-pressed', String((+b.getAttribute('data-set') === 1) === (t >= 0.5))); });
-  }
-
-  /* While the old way is on screen, the founder keeps walking: one room, then the next. */
-  var dir = 1, hopFrom = 3, hopTo = 3, hopStart = 0, raf = 0;
-  function ambient(now) {
-    raf = 0;
-    if (!onScreen) return;
-    var busy = false;
-    if (manual) { // animating towards a chosen side
-      var m = S.clamp((now - manual.t0) / (manual.ms || 1300), 0, 1);
-      t = S.lerp(manual.from, manual.to, S.inOut(m)); busy = m < 1;
-      if (!busy) manual.done = true;
-    }
-    if (t < 0.03 && S.motion) {
-      if (!hopStart) { hopStart = now + 900; hopFrom = hopTo = Math.round(kf); }
-      var e = (now - hopStart) / 800;
-      if (e >= 0) {
-        if (e <= 1) kf = S.lerp(hopFrom, hopTo, S.inOut(e));
-        if (e > 2.3) {
-          var n = L[key()].cx.length; hopFrom = hopTo;
-          if (hopFrom >= n - 1) dir = -1; else if (hopFrom <= 0) dir = 1;
-          hopTo = hopFrom + dir; hopStart = now;
-        }
-      }
-      busy = true;
-    } else { hopStart = 0; kf = Math.round(kf); }
-    apply();
-    if (busy) raf = requestAnimationFrame(ambient);
-  }
-  function wake() { if (!raf) raf = requestAnimationFrame(ambient); }
-
-  /* The visitor's own choice always wins, and it ends the opening play. */
-  btns.forEach(function (b) {
-    b.addEventListener('click', function () {
-      played = true;
-      var to = +b.getAttribute('data-set');
-      if (!S.motion) { t = to; apply(); return; }
-      manual = { from: t, to: to, t0: performance.now() }; wake();
-    });
-  });
-
-  if (!S.motion) { apply(); return; }
-
-  /* Once, as the drawing arrives: the old way holds for a moment, then the lamp becomes the sun. After that the switch is the visitor's. */
-  S.scene(S.$('.lamp-art', box), function (p) {
-    var was = onScreen; onScreen = p.enter > 0.02 && p.enter < 0.98;
-    if (!onScreen) return;
-    var mid = (p.h / 2 - p.y) / p.vh;                 // 0 when its centre is at the top of the screen, 1 at the bottom
-    if (!played && mid < 0.74) { played = true; manual = { from: 0, to: 1, t0: performance.now() + 900, ms: 2400 }; }
-    if (!was || manual) wake();
-  });
-  apply();
-})(typeof window !== 'undefined' ? window : globalThis);
-
-/* ------------------------------------------------------------------
    Small pieces of light that recur down the page: the navigation,
    the horizon between chapters, the beam of daylight, and the
    portrait opening like an oculus.
@@ -1111,173 +754,6 @@ var S = (function () {
     S.scene(f, function (t) { f.style.setProperty('--open', S.out(S.map(t.y + t.vh, t.vh * 0.08, t.vh * 0.62)).toFixed(3)); });
   });
 })();
-
-/* ------------------------------------------------------------------
-   What we build. One drawing, five beats: a staircase with a missing
-   step (the journey as it is), a beam that finds the gap (discover),
-   the founder's knowledge becoming the missing step (bring the method
-   to life), then the whole stair lit and climbing on its own while the
-   founder flies a kite (make growth more intelligent).
-   Geometry is shared with the build, which prints the finished drawing.
-   ------------------------------------------------------------------ */
-(function (root) {
-  'use strict';
-  var G = { ground: 620, x0: 300, W: 92, H: 62, n: 6, gap: 3, sun: { x: 912, y: 116, low: 302, r: 46 }, src: { x: 470, y: 34 }, isle: { x: 170, y: 252 }, kite: { x: 300, y: 104 } };
-  function r1(n) { return Math.round(n * 10) / 10; }
-  function topY(i) { return G.ground - G.H * (i + 1); }
-  function leftX(i) { return G.x0 + G.W * i; }
-  function midX(i) { return leftX(i) + G.W / 2; }
-  var NOTCH = { x: leftX(G.gap), y: topY(G.gap), cx: midX(G.gap), cy: topY(G.gap) + G.H / 2 };
-  /* Where a climber stands: along the ground, up each step, then across the terrace. */
-  var WAY = [[36, 620], [150, 620], [258, 620]];
-  for (var w = 0; w < G.n; w++) WAY.push([midX(w), topY(w)]);
-  WAY.push([912, topY(5)], [988, topY(5)]);
-  function at(u) { // u from 0 to 1 along the way; people stand, then step
-    var f = u * (WAY.length - 1), i = Math.min(WAY.length - 2, Math.floor(f)), t = f - i;
-    t = t < 0.55 ? 0 : (t - 0.55) / 0.45; t = t * t * (3 - 2 * t);
-    var a = WAY[i], b = WAY[i + 1], lift = a[1] !== b[1] ? Math.sin(t * Math.PI) * 14 : 0;
-    return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t - lift];
-  }
-  var N = 9, BASE = G.ground + 34, BASE_X0 = 40, BASE_X1 = 1100;
-
-  function markup() {
-    var SC = root.SOVRN_SCENE || require('./00-scene.js'), s = '', i;
-    var mass = 'M' + G.x0 + ' ' + G.ground;
-    for (i = 0; i < G.n; i++) { if (i !== G.gap) mass += 'V' + topY(i); mass += 'H' + leftX(i + 1); }
-    mass += 'H3200V720H0V' + G.ground + 'Z';
-    s += '<svg class="stairs" viewBox="0 0 1000 720" role="img" aria-label="A staircase climbing toward the sun. One step was missing; it has been replaced by a white step, and people now climb the whole stair on their own while a figure on a floating island flies a kite.">';
-    s += '<g id="st-beam" opacity="0"><polygon class="st-cone" points="470,34 560,440 690,380"/><circle class="st-lamp" cx="' + G.src.x + '" cy="' + G.src.y + '" r="9"/></g>';
-    s += '<g id="st-sun" transform="translate(' + G.sun.x + ' ' + G.sun.y + ')"><g id="st-ring" class="sun-ring">';
-    for (i = 0; i < 48; i++) { var a = i / 48 * Math.PI * 2, r0 = G.sun.r + 8, rb = G.sun.r + (i % 2 ? 13 : 19); s += '<line x1="' + r1(Math.cos(a) * r0) + '" y1="' + r1(Math.sin(a) * r0) + '" x2="' + r1(Math.cos(a) * rb) + '" y2="' + r1(Math.sin(a) * rb) + '"/>'; }
-    s += '</g><circle class="sun-disc" r="' + G.sun.r + '"/></g>';
-    // people who never arrived: outlines on the steps beyond the gap
-    s += '<g id="st-ghosts" class="st-ghost" opacity="0">' + SC.person(midX(4), topY(4), 56) + SC.person(midX(5), topY(5), 56) + SC.person(900, topY(5), 56) + '</g>';
-    s += '<path class="ink" d="' + mass + '"/>';
-    s += '<rect id="st-light" class="st-light" x="' + NOTCH.x + '" y="' + NOTCH.y + '" width="' + G.W + '" height="' + G.H + '" opacity="0"/>';
-    s += '<rect id="st-need" class="st-need" x="' + (NOTCH.x + 1) + '" y="' + (NOTCH.y + 1) + '" width="' + (G.W - 2) + '" height="' + (G.H - 2) + '" opacity="0"/>';
-    s += '<g id="st-step"><rect class="st-new" x="' + NOTCH.x + '" y="' + NOTCH.y + '" width="' + G.W + '" height="' + G.H + '"/><text class="st-num st-num-k" x="' + NOTCH.cx + '" y="' + (NOTCH.cy + 12) + '" text-anchor="middle">II</text></g>';
-    // the foundation: the journey measured from end to end, with the opening it found. Everything else is built on it.
-    s += '<g id="st-base"><path id="st-base-l" class="st-rail" d="M' + BASE_X0 + ' ' + BASE + 'H' + BASE_X1 + '" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/><path id="st-base-r" class="st-rail" d="M' + BASE_X1 + ' ' + BASE + 'H3200"/>';
-    for (i = 0; i <= G.n; i++) s += '<path class="st-rail" data-tick="' + leftX(i) + '" d="M' + leftX(i) + ' ' + BASE + 'v9"/>';
-    s += '<circle id="st-found" class="st-found" cx="' + NOTCH.cx + '" cy="' + BASE + '" r="6"/><text id="st-n1" class="st-num" x="' + (BASE_X0 + 4) + '" y="' + (BASE + 46) + '">I</text></g>';
-    // a line of light through the whole stair, once everything is connected
-    var rail = 'M312 ' + BASE;
-    for (i = 0; i < G.n; i++) rail += 'V' + (topY(i) + 12) + 'H' + (leftX(i + 1) + 12);
-    rail += 'H3200';
-    s += '<path id="st-rail" class="st-rail" d="' + rail + '" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/>';
-    s += '<g id="st-nodes" class="st-node">' + [0, 2, 4].map(function (k) { return '<circle cx="' + (leftX(k) + 12) + '" cy="' + (topY(k) + 12) + '" r="5"/>'; }).join('') + '<circle cx="880" cy="' + (topY(5) + 12) + '" r="5"/></g>';
-    s += '<text id="st-n3" class="st-num" x="900" y="' + (topY(5) + 62) + '">III</text>';
-    // the founder's knowledge, waiting on the ground: pages and frameworks
-    s += '<g id="st-ip" class="st-ip" opacity="0"><g data-ip><rect x="52" y="604" width="84" height="11"/></g><g data-ip><rect x="58" y="590" width="84" height="11" transform="rotate(-3 100 596)"/></g><g data-ip><rect x="50" y="576" width="84" height="11" transform="rotate(2 92 582)"/></g><g data-ip><path d="M150 615l25-50 25 50z"/></g><g data-ip><circle cx="108" cy="552" r="14"/></g></g>';
-    // the journey as it is: people gather below the gap; the founder stands at it with the only lamp
-    s += '<g id="st-queue" class="ink" opacity="0">' + [[232, 620], [276, 620], [midX(0), topY(0)], [midX(1), topY(1)], [498, topY(2)], [530, topY(2)], [560, topY(2)]].map(function (p) { return SC.person(p[0], p[1], 56); }).join('') + '</g>';
-    s += '<g id="st-held" opacity="0"><g class="ink">' + SC.person(630, topY(2), 60) + '</g><circle class="st-lamp" cx="646" cy="' + (topY(2) - 38) + '" r="6"/></g>';
-    s += '<g id="st-walk" class="ink">';
-    for (i = 0; i < N; i++) { var p = at((i + 0.5) / N); s += '<g data-w transform="translate(' + r1(p[0]) + ' ' + r1(p[1]) + ')">' + SC.person(0, 0, 56) + '</g>'; }
-    s += '</g>';
-    // the founder, free
-    s += '<g id="st-isle"><path class="ink" d="M58 ' + G.isle.y + 'H282A112 36 0 0 1 58 ' + G.isle.y + 'Z"/><g class="ink">' + SC.person(150, G.isle.y, 58) + '</g><g id="st-kite"><path class="st-string" d="M161 217Q226 206 ' + G.kite.x + ' ' + (G.kite.y + 20) + '"/><path class="st-sail" d="M' + G.kite.x + ' ' + (G.kite.y - 18) + 'l13 18-13 22-13-22z"/><path class="st-string" d="M' + G.kite.x + ' ' + (G.kite.y + 22) + 'q8 10 0 18t0 16"/></g></g>';
-    s += '</svg>';
-    return s;
-  }
-
-  if (typeof module !== 'undefined' && module.exports) { module.exports = { markup: markup }; return; }
-
-  /* ---------- on the page ---------- */
-  var S = root.S, box = S.$('[data-build]');
-  if (!box) return;
-  var track = S.$('[data-build-track]', box), svg = S.$('.stairs', box), beats = S.$$('.beat', box), dots = S.$$('[data-go]', box), fitEl = S.$('[data-fit]', box);
-  var q = function (id) { return svg.querySelector('#st-' + id); };
-  var el = { beam: q('beam'), cone: svg.querySelector('.st-cone'), sun: q('sun'), ring: q('ring'), ghosts: q('ghosts'), light: q('light'), need: q('need'), step: q('step'), rail: q('rail'), nodes: q('nodes'), ip: q('ip'), queue: q('queue'), held: q('held'), walk: q('walk'), isle: q('isle'), kite: q('kite') };
-  var ticks = S.$$('[data-tick]', svg), sys = S.$('[data-sys]', box), parts = sys ? S.$$('button', sys) : [];
-  el.baseL = q('base-l'); el.baseR = q('base-r'); el.found = q('found'); el.n1 = q('n1'); el.n3 = q('n3');
-  var ips = S.$$('[data-ip]', svg), walkers = S.$$('[data-w]', svg), IPHOME = [[94, 610], [100, 596], [92, 582], [175, 598], [108, 552]];
-  var p = 4, beat = -1, onScreen = false, raf = 0, clock = 0, last = 0;
-
-  function show(n, v) { n.setAttribute('opacity', v.toFixed(3)); }
-  function apply() {
-    var m = S.map, i;
-    // I. a beam swings along the journey and settles on the gap
-    var a = S.inOut(m(p, 0.3, 0.95)), tx = S.lerp(170, NOTCH.cx, a), ty = S.lerp(626, NOTCH.cy, a);
-    var dx = tx - G.src.x, dy = ty - G.src.y, len = Math.sqrt(dx * dx + dy * dy), nx = -dy / len * 62, ny = dx / len * 62, ex = G.src.x + dx * 1.16, ey = G.src.y + dy * 1.16;
-    el.cone.setAttribute('points', G.src.x + ',' + G.src.y + ' ' + r1(ex + nx) + ',' + r1(ey + ny) + ' ' + r1(ex - nx) + ',' + r1(ey - ny));
-    show(el.beam, m(p, 0.18, 0.45) * (1 - m(p, 2.45, 2.95)));
-    // ...and leaves the journey measured: the foundation everything else is built on
-    var reach = m(p, 0.3, 0.96), rx = S.lerp(BASE_X0, BASE_X1, reach);
-    el.baseL.setAttribute('stroke-dashoffset', (1 - reach).toFixed(3));
-    show(el.baseR, m(p, 0.9, 0.98));
-    for (i = 0; i < ticks.length; i++) show(ticks[i], m(rx, +ticks[i].getAttribute('data-tick') - 6, +ticks[i].getAttribute('data-tick') + 14));
-    show(el.found, m(p, 0.82, 0.96));
-    show(el.n1, m(p, 0.78, 0.96));
-    show(el.light, m(p, 0.82, 0.98) * (1 - m(p, 1.78, 1.96)));
-    show(el.need, m(p, 0.86, 0.98) * (1 - m(p, 1.78, 1.94)));
-    show(el.ghosts, (0.3 + 0.7 * m(p, 0.85, 1.1)) * (1 - m(p, 2.4, 2.75)));
-    // II. knowledge lifts off the ground and becomes the missing step
-    var g = S.inOut(m(p, 1.2, 1.9));
-    show(el.ip, 1 - m(p, 1.8, 1.94));
-    for (i = 0; i < ips.length; i++) {
-      var gi = S.clamp(g * 1.25 - i * 0.06, 0, 1), hx = IPHOME[i][0], hy = IPHOME[i][1];
-      var x = (NOTCH.cx - hx) * gi, y = (NOTCH.cy - hy) * gi - Math.sin(gi * Math.PI) * (120 + i * 16);
-      ips[i].setAttribute('transform', 'translate(' + r1(x) + ' ' + r1(y) + ') rotate(' + r1(gi * (i % 2 ? -50 : 40)) + ' ' + hx + ' ' + hy + ')');
-    }
-    show(el.step, m(p, 1.78, 1.96));
-    show(el.held, 1 - m(p, 1.6, 1.8));   // the method takes the founder's place at the gap
-    el.step.setAttribute('transform', 'translate(0 ' + r1((1 - S.out(m(p, 1.74, 1.98))) * -30) + ')');
-    // III. the stair is connected, people climb on their own, the sun comes up, the founder is elsewhere
-    el.rail.setAttribute('stroke-dashoffset', (1 - m(p, 2.4, 2.96)).toFixed(3));
-    show(el.nodes, m(p, 2.8, 2.98));
-    show(el.n3, m(p, 2.82, 2.97));
-    // each chapter adds one part; at the end the three close into a single system
-    if (sys) {
-      parts[0].classList.toggle('is-on', p > 0.9); parts[1].classList.toggle('is-on', p > 1.94); parts[2].classList.toggle('is-on', p > 2.94);
-      sys.classList.toggle('is-one', p > 3.5); svg.classList.toggle('is-one', p > 3.5);
-    }
-    show(el.queue, 1 - m(p, 2.4, 2.75));
-
-    show(el.walk, m(p, 2.55, 2.95));
-    el.sun.setAttribute('transform', 'translate(' + G.sun.x + ' ' + r1(S.lerp(G.sun.low, G.sun.y, S.inOut(m(p, 2.45, 3)))) + ')');
-    el.ring.style.opacity = m(p, 2.9, 3.2).toFixed(3);
-    show(el.isle, m(p, 2.75, 3.15));
-    el.isle.setAttribute('transform', 'translate(0 ' + r1((1 - S.out(m(p, 2.75, 3.3))) * 26) + ')');
-  }
-  function live(now) { // people keep climbing and the kite keeps flying while the finished stair is on screen
-    raf = 0;
-    if (!onScreen || p < 2.5) { last = 0; return; }
-    if (last) clock += Math.min(64, now - last); last = now;
-    for (var i = 0; i < walkers.length; i++) {
-      var pos = at(((i + 0.5) / N + clock / 26000) % 1);
-      walkers[i].setAttribute('transform', 'translate(' + r1(pos[0]) + ' ' + r1(pos[1]) + ')');
-    }
-    el.kite.setAttribute('transform', 'rotate(' + r1(Math.sin(clock / 1700) * 3.2) + ' 161 217)');
-    raf = requestAnimationFrame(live);
-  }
-  function setBeat(b) {
-    if (b === beat) return; beat = b;
-    beats.forEach(function (n, i) { n.classList.toggle('is-on', i === b); if ('inert' in n) n.inert = i !== b; });
-    dots.forEach(function (d) { d.setAttribute('aria-pressed', String(+d.getAttribute('data-go') === b)); });
-  }
-
-  var pinned = S.motion;
-  function fit() { if (pinned) S.fit(fitEl, 6); }
-  if (!pinned) {   // without motion every beat is simply on the page, under the finished drawing, and each part leads to its chapter
-    beats.forEach(function (n) { n.classList.add('is-on'); });
-    dots.forEach(function (d) { d.addEventListener('click', function () { var to = beats[+d.getAttribute('data-go')]; S.goTo(to.getBoundingClientRect().top + window.scrollY - 96); }); });
-    return;
-  }
-
-  S.scene(track, function (t) {
-    onScreen = t.enter > 0.02 && t.enter < 0.98;
-    p = t.pin * 4;
-    apply(); setBeat(Math.round(p));
-    if (onScreen && p >= 2.5 && !raf) raf = requestAnimationFrame(live);
-  });
-  dots.forEach(function (d) {
-    d.addEventListener('click', function () { S.goTo(track.getBoundingClientRect().top + window.scrollY + (track.offsetHeight - window.innerHeight) * +d.getAttribute('data-go') / 4); });
-  });
-  window.addEventListener('resize', fit);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
-  p = 0; apply(); setBeat(0); fit();
-})(typeof window !== 'undefined' ? window : globalThis);
 
 /* ------------------------------------------------------------------
    The founder's creed is inked word by word, and the closing

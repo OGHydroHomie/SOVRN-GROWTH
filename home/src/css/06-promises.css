@@ -1,0 +1,13 @@
+/* iii. Two promises. A beam of daylight swings in across the dark, and the words stand in it. */
+.vows{position:relative;padding-bottom:clamp(72px,12vh,136px)}
+.beam{position:relative;height:clamp(96px,20vh,200px);background:#000;margin-bottom:clamp(40px,6.5vh,72px)}
+.beam::before{content:"";position:absolute;inset:0 0 -1px 0;background:var(--cream);clip-path:polygon(0 100%,0 calc(100% - var(--r,1) * 22%),100% calc(100% - var(--r,1) * 100%),100% 100%)}
+.vow-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,6vw,104px);margin-top:clamp(32px,6vh,64px)}
+.vow-list > div{border-top:1.5px solid #000;padding-top:1.35rem}
+.vow-list dt{font:italic 360 clamp(1.9rem,3vw,2.9rem)/1.05 var(--serif);letter-spacing:-.022em}
+.vow-list dd{margin-top:.8rem;max-width:25ch;font:400 clamp(1.2rem,1.6vw,1.45rem)/1.4 var(--serif);color:var(--body)}
+.vow-fit{margin-top:clamp(36px,6vh,60px);max-width:38rem;color:var(--stone);text-wrap:pretty}
+@media (max-width:760px){
+  .vow-list{grid-template-columns:minmax(0,1fr);gap:2.2rem}
+  .vow-list dd{max-width:30rem}
+}

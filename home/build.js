@@ -30,16 +30,16 @@ const book = (place) => BOOKING + '?utm_source=sovrngrowth.com&amp;utm_medium=we
 // Fonts ship with the page; no outside font service.
 const css = read('src/fonts.local.css').replace(/url\("fonts\//g, 'url("' + FONTS) + list('src/css', '.css').map(read).join('\n');
 const SITE = 'https://www.sovrngrowth.com/';
-const TITLE = 'SOVRN Growth · Your expertise. Multiplied.';
-const DESC = 'We build intelligent masterclass enrollment systems around your methodology, helping you attract, engage and convert more prospective students without demanding more of your time.';
+const TITLE = 'SOVRN Growth · Fill your next group';
+const DESC = 'I call the people who asked about your training and never joined, find out what stopped them, and build what brings the rest back.';
 const headLinks = [
   '<link rel="canonical" href="' + SITE + '">',
   '<meta name="theme-color" content="#F2EBDD">',
   '<meta property="og:type" content="website">',
   '<meta property="og:url" content="' + SITE + '">',
   '<meta property="og:site_name" content="SOVRN Growth">',
-  '<meta property="og:title" content="Turn more of the audience you’ve already earned into paying clients.">',
-  '<meta property="og:description" content="Intelligent masterclass enrollment systems for transformational founders. Your expertise. Multiplied.">',
+  '<meta property="og:title" content="Fill your next group with the people who already asked about it.">',
+  '<meta property="og:description" content="They told you it was the money or the timing. They’ll tell me the rest.">',
   '<meta property="og:image" content="' + SITE + 'img/growth/og.jpg">',
   '<meta property="og:image:width" content="1200">',
   '<meta property="og:image:height" content="630">',

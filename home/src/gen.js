@@ -1,7 +1,5 @@
 // Build-time drawings. Everything here is printed into the page as static SVG.
 const scene = require('./js/00-scene.js');
-const lamp = require('./js/04-shift.js');
-const stairs = require('./js/08-build.js');
 
 const r1 = (n) => Math.round(n * 10) / 10;
 
@@ -29,8 +27,6 @@ function crown() {
 }
 
 module.exports = {
-  lamp: (key) => lamp.markup(key),
-  stairs: () => stairs.markup(),
   crown,
   person: (arg) => { const [x, y, h] = arg.split(',').map(Number); return scene.person(x, y, h); }
 };

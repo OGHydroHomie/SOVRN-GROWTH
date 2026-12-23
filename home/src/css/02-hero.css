@@ -12,6 +12,8 @@
 .hero-sub{font-size:clamp(1rem,1.2vw,1.125rem);line-height:1.55;max-width:33rem;color:var(--body);margin-bottom:2.1rem;text-wrap:pretty}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.9rem}
 .hero-own{font:italic 400 clamp(1.2rem,1.55vw,1.45rem)/1.25 var(--serif);letter-spacing:-.008em;margin-top:1.7rem}
+.hero-text{margin-top:1.2rem;font-size:1rem;line-height:1.5;color:var(--body)}
+.hero-text a{color:inherit;font-weight:600;text-decoration-thickness:1px;text-underline-offset:4px;white-space:nowrap;padding:.5rem 0}
 .btn-lg{min-height:62px;padding:.7rem 2.2rem;font-size:1.0625rem}
 
 /* The sun arrives quietly. Its light multiplies only as the visitor moves toward the experience below. */
